@@ -1,0 +1,841 @@
+Historial	History	Histórico	Historique	Verlauf	Cronologia
+Comandos	Commands	Comandos	Commandes	Befehle	Comandi
+Decodificar	Decode	Decodificar	Décoder	Dekodieren	Decodifica
+Codificar	Encode	Codificar	Encoder	Kodieren	Codifica
+Herramientas	Tools	Ferramentas	Outils	Werkzeuge	Strumenti
+Proyecto	Project	Projeto	Projet	Projekt	Progetto
+Ajustes	Settings	Ajustes	Réglages	Optionen	Opzioni
+Copiado. Se borrará solo del portapapeles	Copied. It will clear itself from the clipboard	Copiado. Será apagado sozinho da área de transferência	Copié. Il s'effacera tout seul du presse-papiers	Kopiert. Wird von selbst aus der Zwischenablage gelöscht	Copiato. Si cancellerà da solo dagli appunti
+Copiado	Copied	Copiado	Copié	Kopiert	Copiato
+Entrada borrada	Entry deleted	Entrada apagada	Entrée supprimée	Eintrag gelöscht	Voce eliminata
+Crea tu contraseña maestra	Create your master password	Crie sua senha mestra	Créez votre mot de passe maître	Lege dein Master-Passwort fest	Crea la tua password principale
+Cifra tu historial y tus proyectos. Si la olvidas, no se pueden recuperar.	It encrypts your history and projects. If you forget it, they can't be recovered.	Ela criptografa seu histórico e projetos. Se esquecer, não há como recuperá-los.	Il chiffre votre historique et vos projets. Oublié, rien n'est récupérable.	Es verschlüsselt Verlauf und Projekte. Ohne es sind sie verloren.	Cifra cronologia e progetti. Se la dimentichi, non si possono recuperare.
+Navaja está bloqueada	Navaja is locked	Navaja está bloqueada	Navaja est verrouillée	Navaja ist gesperrt	Navaja è bloccata
+Mientras tanto no se guarda lo que copias.	What you copy is not saved meanwhile.	Enquanto isso, o que você copia não é salvo.	En attendant, vos copies ne sont pas enregistrées.	Solange wird nichts Kopiertes gespeichert.	Nel frattempo ciò che copi non viene salvato.
+Contraseña	Password	Senha	Mot de passe	Passwort	Password
+Repite la contraseña	Repeat the password	Repita a senha	Répétez le mot de passe	Passwort wiederholen	Ripeti la password
+Crear bóveda	Create vault	Criar cofre	Créer le coffre	Tresor anlegen	Crea cassaforte
+Desbloquear	Unlock	Desbloquear	Déverrouiller	Entsperren	Sblocca
+Ocultar (Esc)	Hide (Esc)	Ocultar (Esc)	Masquer (Échap)	Ausblenden (Esc)	Nascondi (Esc)
+Salir (Ctrl+Q)	Quit (Ctrl+Q)	Sair (Ctrl+Q)	Quitter (Ctrl+Q)	Beenden (Strg+Q)	Esci (Ctrl+Q)
+Bloquear (Ctrl+L)	Lock (Ctrl+L)	Bloquear (Ctrl+L)	Verrouiller (Ctrl+L)	Sperren (Strg+L)	Blocca (Ctrl+L)
+Editar proyectos	Edit projects	Editar projetos	Modifier les projets	Projekte bearbeiten	Modifica progetti
+Proyecto activo: sus datos rellenan los comandos	Active project: its data fills in the commands	Projeto ativo: seus dados preenchem os comandos	Projet actif : ses données complètent les commandes	Aktives Projekt: seine Daten füllen die Befehle	Progetto attivo: i suoi dati completano i comandi
+Deshacer	Undo	Desfazer	Annuler	Rückgängig	Annulla
+Cerrar	Close	Fechar	Fermer	Schließen	Chiudi
+Navaja {} está disponible. ¿Quieres descargarla e instalarla?	Navaja {} is available. Download and install it?	Navaja {} está disponível. Quer baixar e instalar?	Navaja {} est disponible. La télécharger et l'installer ?	Navaja {} ist verfügbar. Herunterladen und installieren?	Navaja {} è disponibile. Vuoi scaricarla e installarla?
+Descargando la actualización: {} %	Downloading the update: {}%	Baixando a atualização: {}%	Téléchargement de la mise à jour : {} %	Update wird geladen: {} %	Scaricamento dell'aggiornamento: {}%
+Navaja {} está instalada. Reinicia para usarla.	Navaja {} is installed. Restart to use it.	Navaja {} está instalada. Reinicie para usá-la.	Navaja {} est installée. Redémarrez pour l'utiliser.	Navaja {} ist installiert. Zum Nutzen neu starten.	Navaja {} è installata. Riavvia per usarla.
+Ahora no	Not now	Agora não	Pas maintenant	Nicht jetzt	Non ora
+Novedades	What's new	Novidades	Nouveautés	Neuerungen	Novità
+Descargar y actualizar	Download and update	Baixar e atualizar	Télécharger et installer	Laden und installieren	Scarica e aggiorna
+Más tarde	Later	Mais tarde	Plus tard	Später	Più tardi
+Reiniciar ahora	Restart now	Reiniciar agora	Redémarrer	Jetzt neu starten	Riavvia ora
+Vista recortada. Al copiar se usa el texto completo.	Preview shortened. Copying uses the full text.	Visualização reduzida. Ao copiar, usa-se o texto completo.	Aperçu abrégé. La copie utilise le texte complet.	Gekürzte Ansicht. Kopiert wird der ganze Text.	Anteprima ridotta. La copia usa il testo completo.
+1 comando	1 command	1 comando	1 commande	1 Befehl	1 comando
+{} comandos	{} commands	{} comandos	{} commandes	{} Befehle	{} comandi
+Copiar	Copy	Copiar	Copier	Kopieren	Copia
+Flechas	Arrows	Setas	Flèches	Pfeile	Frecce
+Elegir	Choose	Escolher	Choisir	Auswählen	Scegli
+Rellenar datos	Fill in data	Preencher dados	Compléter	Daten ausfüllen	Compila i dati
+Ocultar	Hide	Ocultar	Masquer	Ausblenden	Nascondi
+Buscar por nombre, herramienta o categoría	Search by name, tool or category	Buscar por nome, ferramenta ou categoria	Chercher par nom, outil ou catégorie	Nach Name, Tool oder Kategorie suchen	Cerca per nome, strumento o categoria
+Nuevo comando	New command	Novo comando	Nouvelle commande	Neuer Befehl	Nuovo comando
+Todo	All	Tudo	Tout	Alle	Tutto
+Ningún comando coincide	No matching commands	Nenhum comando corresponde	Aucune commande trouvée	Kein passender Befehl	Nessun comando trovato
+Prueba con otra palabra o crea el tuyo.	Try another word or create your own.	Tente outra palavra ou crie o seu.	Essayez un autre mot ou créez la vôtre.	Versuche ein anderes Wort oder lege einen an.	Prova un'altra parola o creane uno tuo.
+Buscar en todas las categorías	Search all categories	Buscar em todas as categorias	Chercher dans toutes les catégories	In allen Kategorien suchen	Cerca in tutte le categorie
+Ver {} en Historial	See {} in History	Ver {} em Histórico	Voir {} dans Historique	{} im Verlauf ansehen	Vedi {} in Cronologia
+Abrir en Codificar	Open in Encode	Abrir em Codificar	Ouvrir dans Encoder	In Kodieren öffnen	Apri in Codifica
+Falta {}	Missing {}	Falta {}	Il manque {}	Es fehlt: {}	Manca {}
+Datos de {}	{} data	Dados de {}	Données de {}	Daten von {}	Dati di {}
+Se guarda en tu biblioteca	It is saved in your library	É salvo na sua biblioteca	Enregistrée dans votre bibliothèque	Wird in deiner Bibliothek gespeichert	Viene salvato nella tua libreria
+Nombre	Name	Nome	Nom	Name	Nome
+Categoría	Category	Categoria	Catégorie	Kategorie	Categoria
+Comando	Command	Comando	Commande	Befehl	Comando
+Escribe {{ip}}, {{dominio}} o cualquier otro nombre entre llaves para rellenarlo con los datos del proyecto.	Write {{ip}}, {{dominio}} or any other name in braces to fill it with project data.	Escreva {{ip}}, {{dominio}} ou outro nome entre chaves para preencher com os dados do projeto.	Écrivez {{ip}}, {{dominio}} ou un autre nom entre accolades pour utiliser les données du projet.	Schreibe {{ip}}, {{dominio}} oder einen anderen Namen in Klammern, um Projektdaten einzusetzen.	Scrivi {{ip}}, {{dominio}} o un altro nome tra graffe per usare i dati del progetto.
+Guardar comando	Save command	Salvar comando	Enregistrer	Befehl speichern	Salva comando
+Comando guardado	Command saved	Comando salvo	Commande enregistrée	Befehl gespeichert	Comando salvato
+Cancelar	Cancel	Cancelar	Annuler	Abbrechen	Annulla
+Propios	Mine	Próprios	Personnelles	Eigene	Personali
+La entrada supera los {} KB	The input is over {} KB	A entrada passa de {} KB	L'entrée dépasse {} Ko	Die Eingabe ist größer als {} KB	L'input supera {} KB
+Los mismos bytes en hex	The same bytes in hex	Os mesmos bytes em hex	Les mêmes octets en hexa	Dieselben Bytes in Hex	Gli stessi byte in hex
+{} (bytes en hex)	{} (bytes in hex)	{} (bytes em hex)	{} (octets en hexa)	{} (Bytes in Hex)	{} (byte in hex)
+Automático	Automatic	Automático	Automatique	Automatisch	Automatico
+Vaciar	Clear	Limpar	Vider	Leeren	Svuota
+Usar lo último copiado	Use last copied	Usar o último copiado	Dernière copie	Zuletzt Kopiertes	Usa l'ultima copia
+Buscar en {} operaciones	Search {} operations	Buscar em {} operações	Chercher ({} opérations)	{} Operationen durchsuchen	Cerca in {} operazioni
+Ninguna operación coincide	No matching operations	Nenhuma operação corresponde	Aucune opération trouvée	Keine passende Operation	Nessuna operazione trovata
+Pega aquí un JWT, Base64, URL, HTML, hex, Base32, binario, Morse o Gzip	Paste a JWT, Base64, URL, HTML, hex, Base32, binary, Morse or Gzip here	Cole aqui um JWT, Base64, URL, HTML, hex, Base32, binário, Morse ou Gzip	Collez ici un JWT, Base64, URL, HTML, hexa, Base32, binaire, Morse ou Gzip	Füge hier JWT, Base64, URL, HTML, Hex, Base32, Binär, Morse oder Gzip ein	Incolla qui un JWT, Base64, URL, HTML, hex, Base32, binario, Morse o Gzip
+Escribe o pega el texto	Type or paste the text	Escreva ou cole o texto	Tapez ou collez le texte	Text eingeben oder einfügen	Scrivi o incolla il testo
+No se pudo completar	Could not finish	Não foi possível concluir	Échec de l'opération	Hat nicht geklappt	Operazione non riuscita
+El resultado aparece aquí	The result appears here	O resultado aparece aqui	Le résultat s'affiche ici	Hier erscheint das Ergebnis	Il risultato appare qui
+El formato se detecta solo.	The format is detected for you.	O formato é detectado sozinho.	Le format est détecté tout seul.	Das Format wird automatisch erkannt.	Il formato viene rilevato da solo.
+Se actualiza mientras escribes.	It updates as you type.	Atualiza enquanto você escreve.	Il se met à jour pendant la saisie.	Aktualisiert sich beim Tippen.	Si aggiorna mentre scrivi.
+No reconozco este formato	I don't recognize this format	Não reconheço este formato	Format non reconnu	Format nicht erkannt	Formato non riconosciuto
+Comprueba que esté completo o elige la operación en la lista.	Check that it is complete or choose the operation in the list.	Verifique se está completo ou escolha a operação na lista.	Vérifiez qu'il est complet ou choisissez l'opération dans la liste.	Prüfe, ob alles da ist, oder wähle die Operation in der Liste.	Controlla che sia completo o scegli l'operazione nell'elenco.
+La entrada se ha leído como {}	The input was read as {}	A entrada foi lida como {}	L'entrée a été lue comme {}	Die Eingabe wurde als {} gelesen	L'input è stato letto come {}
+Usar como entrada	Use as input	Usar como entrada	Utiliser comme entrée	Als Eingabe verwenden	Usa come input
+(vacío)	(empty)	(vazio)	(vide)	(leer)	(vuoto)
+Contiene un secreto: {}	Contains a secret: {}	Contém um segredo: {}	Contient un secret : {}	Enthält ein Geheimnis: {}	Contiene un segreto: {}
+Leer la entrada como	Read the input as	Ler a entrada como	Lire l'entrée comme	Eingabe lesen als	Leggi l'input come
+Texto	Text	Texto	Texte	Text	Testo
+Valores habituales	Common values	Valores comuns	Valeurs courantes	Übliche Werte	Valori comuni
+{}, se borra en {}	{}, clears in {}	{}, apaga em {}	{}, effacé dans {}	{}, gelöscht in {}	{}, si cancella tra {}
+{}, no caduca	{}, never expires	{}, não expira	{}, n'expire pas	{}, läuft nicht ab	{}, non scade
+Fijados	Pinned	Fixados	Épinglés	Angeheftet	Fissati
+Recientes	Recent	Recentes	Récents	Neueste	Recenti
+1 entrada	1 entry	1 entrada	1 entrée	1 Eintrag	1 voce
+{} entradas	{} entries	{} entradas	{} entrées	{} Einträge	{} voci
+Mayús+Enter	Shift+Enter	Shift+Enter	Maj+Entrée	Umschalt+Enter	Maiusc+Invio
+Decodificado	Decoded	Decodificado	Décodé	Dekodiert	Decodificato
+Fijar	Pin	Fixar	Épingler	Anheften	Fissa
+Secreto	Secret	Segredo	Secret	Geheim	Segreto
+Borrar	Delete	Apagar	Effacer	Löschen	Elimina
+Buscar en lo que has copiado	Search what you have copied	Buscar no que você copiou	Chercher dans vos copies	Kopiertes durchsuchen	Cerca in ciò che hai copiato
+Secretos	Secrets	Segredos	Secrets	Geheime	Segreti
+Nada copiado coincide	Nothing copied matches	Nada copiado corresponde	Aucune copie trouvée	Nichts Kopiertes passt	Nessuna copia trovata
+Prueba con otra palabra.	Try another word.	Tente outra palavra.	Essayez un autre mot.	Versuche ein anderes Wort.	Prova un'altra parola.
+Ver {} en Comandos	See {} in Commands	Ver {} em Comandos	Voir {} dans Commandes	{} in Befehle ansehen	Vedi {} in Comandi
+Copia algo en cualquier programa	Copy something in any program	Copie algo em qualquer programa	Copiez quelque chose dans un programme	Kopiere etwas in einem Programm	Copia qualcosa in un programma
+Aparecerá aquí al instante, cifrado y listo para buscar.	It will appear here at once, encrypted and searchable.	Aparecerá aqui na hora, criptografado e pronto para buscar.	Cela apparaîtra ici aussitôt, chiffré et consultable.	Es erscheint sofort hier, verschlüsselt und durchsuchbar.	Apparirà qui subito, cifrato e pronto da cercare.
+Aún no has fijado nada	Nothing pinned yet	Você ainda não fixou nada	Rien d'épinglé pour l'instant	Noch nichts angeheftet	Non hai ancora fissato nulla
+Elige una entrada y pulsa Ctrl+P para tenerla siempre arriba.	Choose an entry and press Ctrl+P to keep it on top.	Escolha uma entrada e pressione Ctrl+P para mantê-la no topo.	Choisissez une entrée et appuyez sur Ctrl+P pour la garder en haut.	Wähle einen Eintrag und drücke Strg+P, damit er oben bleibt.	Scegli una voce e premi Ctrl+P per tenerla sempre in alto.
+No hay secretos en memoria	No secrets in memory	Não há segredos na memória	Aucun secret en mémoire	Keine Geheimnisse im Speicher	Nessun segreto in memoria
+Las contraseñas y tokens que copies estarán aquí hasta que caduquen.	Passwords and tokens you copy stay here until they expire.	As senhas e tokens que você copiar ficam aqui até expirarem.	Les mots de passe et jetons copiés restent ici jusqu'à expiration.	Kopierte Passwörter und Tokens bleiben hier, bis sie ablaufen.	Le password e i token che copi restano qui fino alla scadenza.
+Tapar	Hide	Esconder	Cacher	Verdecken	Copri
+Mostrar	Show	Mostrar	Afficher	Anzeigen	Mostra
+Soltar (Ctrl+P)	Unpin (Ctrl+P)	Soltar (Ctrl+P)	Détacher (Ctrl+P)	Lösen (Strg+P)	Sblocca dall'alto (Ctrl+P)
+Fijar (Ctrl+P)	Pin (Ctrl+P)	Fixar (Ctrl+P)	Épingler (Ctrl+P)	Anheften (Strg+P)	Fissa (Ctrl+P)
+No es un secreto (Ctrl+M)	Not a secret (Ctrl+M)	Não é um segredo (Ctrl+M)	Pas un secret (Ctrl+M)	Kein Geheimnis (Strg+M)	Non è un segreto (Ctrl+M)
+Marcar como secreto (Ctrl+M)	Mark as secret (Ctrl+M)	Marcar como segredo (Ctrl+M)	Marquer comme secret (Ctrl+M)	Als geheim markieren (Strg+M)	Segna come segreto (Ctrl+M)
+Abrir en Decodificar	Open in Decode	Abrir em Decodificar	Ouvrir dans Décoder	In Dekodieren öffnen	Apri in Decodifica
+Borrar (Ctrl+D)	Delete (Ctrl+D)	Apagar (Ctrl+D)	Effacer (Ctrl+D)	Löschen (Strg+D)	Elimina (Ctrl+D)
+1 carácter	1 character	1 caractere	1 caractère	1 Zeichen	1 carattere
+{} caracteres	{} characters	{} caracteres	{} caractères	{} Zeichen	{} caratteri
+Solo en memoria, nunca en el disco	Only in memory, never on disk	Só na memória, nunca no disco	En mémoire seulement, jamais sur disque	Nur im Speicher, nie auf der Festplatte	Solo in memoria, mai su disco
+Enlace	Link	Link	Lien	Link	Link
+Dirección IP	IP address	Endereço IP	Adresse IP	IP-Adresse	Indirizzo IP
+Texto codificado	Encoded text	Texto codificado	Texte encodé	Kodierter Text	Testo codificato
+Código	Code	Código	Code	Code	Codice
+ahora	now	agora	maintenant	jetzt	adesso
+hace {} min	{} min ago	há {} min	il y a {} min	vor {} Min.	{} min fa
+hace {} h	{} h ago	há {} h	il y a {} h	vor {} Std.	{} h fa
+ayer	yesterday	ontem	hier	gestern	ieri
+hace {} días	{} days ago	há {} dias	il y a {} jours	vor {} Tagen	{} giorni fa
+Tu IP	Your IP	Seu IP	Votre IP	Deine IP	Il tuo IP
+Tu puerto	Your port	Sua porta	Votre port	Dein Port	La tua porta
+Nombre del cliente o proyecto	Client or project name	Nome do cliente ou projeto	Nom du client ou du projet	Name von Kunde oder Projekt	Nome del cliente o progetto
+Crear proyecto	Create project	Criar projeto	Créer le projet	Projekt anlegen	Crea progetto
+Proyecto creado y activo	Project created and active	Projeto criado e ativo	Projet créé et actif	Projekt angelegt und aktiv	Progetto creato e attivo
+Estos datos rellenan los comandos. Se guardan cifrados.	This data fills in the commands. It is stored encrypted.	Estes dados preenchem os comandos. São salvos criptografados.	Ces données complètent les commandes. Elles sont chiffrées.	Diese Daten füllen die Befehle. Sie werden verschlüsselt gespeichert.	Questi dati completano i comandi. Sono salvati cifrati.
+Quitar	Remove	Remover	Retirer	Entfernen	Rimuovi
+Otro dato, por ejemplo token	Another field, such as token	Outro dado, por exemplo token	Autre donnée, par exemple token	Weiteres Feld, etwa token	Altro dato, ad esempio token
+Agregar dato	Add field	Adicionar dado	Ajouter	Feld hinzufügen	Aggiungi dato
+Eliminar proyecto	Delete project	Excluir projeto	Supprimer le projet	Projekt löschen	Elimina progetto
+Se borrarán todos sus datos.	All its data will be deleted.	Todos os dados serão apagados.	Toutes ses données seront supprimées.	Alle Daten werden gelöscht.	Tutti i suoi dati verranno eliminati.
+Proyecto eliminado	Project deleted	Projeto excluído	Projet supprimé	Projekt gelöscht	Progetto eliminato
+Conservar	Keep	Manter	Conserver	Behalten	Conserva
+Uso	Use	Uso	Utilisation	Nutzung	Uso
+Atajo cambiado	Shortcut changed	Atalho alterado	Raccourci modifié	Tastenkürzel geändert	Scorciatoia cambiata
+Pulsa la combinación, o Esc para cancelar	Press the combination, or Esc to cancel	Pressione a combinação, ou Esc para cancelar	Appuyez sur la combinaison, ou Échap pour annuler	Kombination drücken, Esc bricht ab	Premi la combinazione, o Esc per annullare
+Funciona desde cualquier programa	Works from any program	Funciona em qualquer programa	Fonctionne depuis tout programme	Funktioniert in jedem Programm	Funziona da qualsiasi programma
+Atajo para abrir Navaja	Shortcut to open Navaja	Atalho para abrir a Navaja	Raccourci pour ouvrir Navaja	Tastenkürzel für Navaja	Scorciatoia per aprire Navaja
+Esperando…	Waiting…	Aguardando…	En attente…	Warte…	In attesa…
+Cambiar	Change	Alterar	Modifier	Ändern	Cambia
+Ocultar al copiar	Hide after copying	Ocultar ao copiar	Masquer après la copie	Nach dem Kopieren ausblenden	Nascondi dopo la copia
+Vuelves al programa donde estabas	You return to the program you were in	Você volta ao programa onde estava	Retour au programme précédent	Du bist zurück im vorigen Programm	Torni al programma in cui eri
+Entradas que se conservan	Entries to keep	Entradas mantidas	Entrées conservées	Behaltene Einträge	Voci da conservare
+Sin contar las fijadas	Not counting pinned ones	Sem contar as fixadas	Sans compter les épinglées	Ohne die angehefteten	Escluse quelle fissate
+Privacidad	Privacy	Privacidade	Confidentialité	Privatsphäre	Privacy
+Borrar los secretos	Clear secrets	Apagar os segredos	Effacer les secrets	Geheimnisse löschen	Cancella i segreti
+Del historial y del portapapeles	From history and clipboard	Do histórico e da área de transferência	De l'historique et du presse-papiers	Aus Verlauf und Zwischenablage	Da cronologia e appunti
+tras 	after 	após 	après 	nach 	dopo 
+ segundos	 seconds	 segundos	 secondes	 Sekunden	 secondi
+ minutos	 minutes	 minutos	 minutes	 Minuten	 minuti
+Bloquear por inactividad	Lock when idle	Bloquear por inatividade	Verrouiller si inactif	Bei Inaktivität sperren	Blocca per inattività
+0 para no bloquear nunca	0 to never lock	0 para nunca bloquear	0 pour ne jamais verrouiller	0 bedeutet nie sperren	0 per non bloccare mai
+No aparece en capturas ni videollamadas	Invisible in screenshots and video calls	Não aparece em capturas nem videochamadas	Invisible sur les captures et en visio	Unsichtbar in Screenshots und Videoanrufen	Non appare in schermate e videochiamate
+Ocultar al compartir pantalla	Hide when sharing the screen	Ocultar ao compartilhar a tela	Masquer au partage d'écran	Beim Teilen des Bildschirms ausblenden	Nascondi durante la condivisione
+Aspecto	Appearance	Aparência	Apparence	Aussehen	Aspetto
+Tema	Theme	Tema	Thème	Design	Tema
+Los colores salen de tu fondo de pantalla	Colors come from your wallpaper	As cores vêm do seu papel de parede	Les couleurs viennent du fond d'écran	Die Farben kommen vom Hintergrundbild	I colori vengono dal tuo sfondo
+Auto	Auto	Auto	Auto	Auto	Auto
+Claro	Light	Claro	Clair	Hell	Chiaro
+Oscuro	Dark	Escuro	Sombre	Dunkel	Scuro
+Idioma	Language	Idioma	Langue	Sprache	Lingua
+Los nombres de las operaciones se quedan en inglés	Operation names stay in English	Os nomes das operações ficam em inglês	Les noms des opérations restent en anglais	Die Namen der Operationen bleiben englisch	I nomi delle operazioni restano in inglese
+El del sistema	System language	O do sistema	Celle du système	Systemsprache	Quella di sistema
+Animaciones	Animations	Animações	Animations	Animationen	Animazioni
+Se apagan si Windows las tiene apagadas	Off when Windows has them off	Desligadas se o Windows as desligar	Coupées si Windows les a coupées	Aus, wenn Windows sie abschaltet	Spente se Windows le ha spente
+Actualizaciones	Updates	Atualizações	Mises à jour	Updates	Aggiornamenti
+Solo consulta GitHub. Nada se descarga sin preguntarte	Only asks GitHub. Nothing downloads without asking you	Só consulta o GitHub. Nada é baixado sem perguntar	Interroge GitHub. Rien n'est téléchargé sans votre accord	Fragt nur GitHub. Ohne Rückfrage wird nichts geladen	Consulta solo GitHub. Nulla si scarica senza chiedere
+Buscar una vez al día	Check once a day	Buscar uma vez por dia	Vérifier une fois par jour	Einmal täglich suchen	Controlla una volta al giorno
+Consultando…	Checking…	Consultando…	Vérification…	Wird geprüft…	Controllo…
+Tienes la última versión	You have the latest version	Você tem a última versão	Vous avez la dernière version	Du hast die neueste Version	Hai l'ultima versione
+La versión {} está disponible	Version {} is available	A versão {} está disponível	La version {} est disponible	Version {} ist verfügbar	La versione {} è disponibile
+Versión {}	Version {}	Versão {}	Version {}	Version {}	Versione {}
+Buscar ahora	Check now	Buscar agora	Vérifier maintenant	Jetzt suchen	Controlla ora
+Buscar	Check	Buscar	Vérifier	Suchen	Controlla
+Archivos	Files	Arquivos	Fichiers	Dateien	File
+Carpeta de datos	Data folder	Pasta de dados	Dossier de données	Datenordner	Cartella dati
+Bóveda, comandos y ajustes	Vault, commands and settings	Cofre, comandos e ajustes	Coffre, commandes et réglages	Tresor, Befehle und Optionen	Cassaforte, comandi e opzioni
+Abrir	Open	Abrir	Ouvrir	Öffnen	Apri
+Biblioteca de comandos	Command library	Biblioteca de comandos	Bibliothèque de commandes	Befehlsbibliothek	Libreria dei comandi
+Vuelve a leer comandos.toml	Reads comandos.toml again	Lê comandos.toml novamente	Relit comandos.toml	Liest comandos.toml neu ein	Rilegge comandos.toml
+Recargar	Reload	Recarregar	Recharger	Neu laden	Ricarica
+Comandos recargados	Commands reloaded	Comandos recarregados	Commandes rechargées	Befehle neu geladen	Comandi ricaricati
+Navaja {}. Los cambios se guardan solos.	Navaja {}. Changes save themselves.	Navaja {}. As alterações são salvas sozinhas.	Navaja {}. Les changements s'enregistrent seuls.	Navaja {}. Änderungen werden automatisch gespeichert.	Navaja {}. Le modifiche si salvano da sole.
+Mayús	Shift	Shift	Maj	Umschalt	Maiusc
+Espacio	Space	Espaço	Espace	Leertaste	Spazio
+Subred	Subnet	Sub-rede	Sous-réseau	Subnetz	Sottorete
+Fecha Unix	Unix date	Data Unix	Date Unix	Unix-Zeit	Data Unix
+Extraer datos	Extract data	Extrair dados	Extraire	Extrahieren	Estrai dati
+Texto para calcular su hash, o un hash para identificarlo	Text to hash, or a hash to identify	Texto para calcular o hash, ou um hash para identificar	Texte à hacher, ou hash à identifier	Text zum Hashen oder ein Hash zum Erkennen	Testo di cui calcolare l'hash, o un hash da identificare
+Entre paréntesis, el modo de hashcat	Hashcat mode in parentheses	Entre parênteses, o modo do hashcat	Entre parenthèses, le mode hashcat	In Klammern der Hashcat-Modus	Tra parentesi, la modalità hashcat
+Parece {}	Looks like {}	Parece {}	Ressemble à {}	Sieht aus wie {}	Sembra {}
+NTLM (1000) o MD5 (0)	NTLM (1000) or MD5 (0)	NTLM (1000) ou MD5 (0)	NTLM (1000) ou MD5 (0)	NTLM (1000) oder MD5 (0)	NTLM (1000) o MD5 (0)
+{} bits de entropía, sin caracteres que se confundan	{} bits of entropy, no look-alike characters	{} bits de entropia, sem caracteres parecidos	{} bits d'entropie, sans caractères ambigus	{} Bit Entropie, ohne verwechselbare Zeichen	{} bit di entropia, senza caratteri ambigui
+Contraseña aleatoria	Random password	Senha aleatória	Mot de passe aléatoire	Zufälliges Passwort	Password casuale
+Generar otra	Generate another	Gerar outra	En générer un autre	Neu erzeugen	Generane un'altra
+Longitud	Length	Comprimento	Longueur	Länge	Lunghezza
+Incluir símbolos	Include symbols	Incluir símbolos	Inclure des symboles	Mit Sonderzeichen	Includi simboli
+Ahora	Now	Agora	Maintenant	Jetzt	Adesso
+Pega una respuesta, un log o un correo para sacar sus URL, IP, correos y dominios	Paste a response, log or email to pull out URLs, IPs, emails and domains	Cole uma resposta, log ou e-mail para extrair URL, IP, e-mails e domínios	Collez une réponse, un journal ou un e-mail pour en tirer URL, IP, adresses et domaines	Antwort, Log oder E-Mail einfügen, um URLs, IPs, Adressen und Domains zu finden	Incolla una risposta, un log o un'email per estrarre URL, IP, email e domini
+Neutralizar enlaces	Defang links	Neutralizar links	Neutraliser les liens	Links entschärfen	Neutralizza i link
+Neutralizar enlaces (hxxp, [.])	Defang links (hxxp, [.])	Neutralizar links (hxxp, [.])	Neutraliser les liens (hxxp, [.])	Links entschärfen (hxxp, [.])	Neutralizza i link (hxxp, [.])
+No hay URL, IP, correos ni dominios en este texto.	No URLs, IPs, emails or domains in this text.	Não há URL, IP, e-mails nem domínios neste texto.	Aucune URL, IP, adresse ni domaine dans ce texte.	Keine URLs, IPs, Adressen oder Domains in diesem Text.	Nessun URL, IP, email o dominio in questo testo.
+Red	Network	Rede	Réseau	Netz	Rete
+Máscara	Mask	Máscara	Masque	Maske	Maschera
+Primer host	First host	Primeiro host	Premier hôte	Erster Host	Primo host
+Último host	Last host	Último host	Dernier hôte	Letzter Host	Ultimo host
+Difusión	Broadcast	Broadcast	Diffusion	Broadcast	Broadcast
+Hosts	Hosts	Hosts	Hôtes	Hosts	Host
+Fecha UTC	UTC date	Data UTC	Date UTC	UTC-Datum	Data UTC
+Segundos Unix	Unix seconds	Segundos Unix	Secondes Unix	Unix-Sekunden	Secondi Unix
+Milisegundos	Milliseconds	Milissegundos	Millisecondes	Millisekunden	Millisecondi
+Correos	Emails	E-mails	Adresses e-mail	E-Mails	Email
+Dominios	Domains	Domínios	Domaines	Domains	Domini
+marcado a mano	marked by hand	marcado à mão	marqué à la main	von Hand markiert	segnato a mano
+clave privada	private key	chave privada	clé privée	privater Schlüssel	chiave privata
+clave AWS	AWS key	chave AWS	clé AWS	AWS-Schlüssel	chiave AWS
+token GitHub	GitHub token	token GitHub	jeton GitHub	GitHub-Token	token GitHub
+token GitLab	GitLab token	token GitLab	jeton GitLab	GitLab-Token	token GitLab
+token Slack	Slack token	token Slack	jeton Slack	Slack-Token	token Slack
+clave Google	Google key	chave Google	clé Google	Google-Schlüssel	chiave Google
+clave de API	API key	chave de API	clé d'API	API-Schlüssel	chiave API
+cabecera de sesión	session header	cabeçalho de sessão	en-tête de session	Sitzungs-Header	header di sessione
+token Bearer	Bearer token	token Bearer	jeton Bearer	Bearer-Token	token Bearer
+contraseña	password	senha	mot de passe	Passwort	password
+hash NTLM	NTLM hash	hash NTLM	hash NTLM	NTLM-Hash	hash NTLM
+URL con credenciales	URL with credentials	URL com credenciais	URL avec identifiants	URL mit Zugangsdaten	URL con credenziali
+JWT (firma sin verificar)	JWT (signature not verified)	JWT (assinatura não verificada)	JWT (signature non vérifiée)	JWT (Signatur nicht geprüft)	JWT (firma non verificata)
+Binario	Binary	Binário	Binaire	Binär	Binario
+No se pudo usar el atajo {}: {}. Elige otro en Ajustes.	Could not use the shortcut {}: {}. Choose another in Settings.	Não foi possível usar o atalho {}: {}. Escolha outro em Ajustes.	Raccourci {} inutilisable : {}. Choisissez-en un autre dans Réglages.	Tastenkürzel {} nicht nutzbar: {}. Wähle in den Optionen ein anderes.	Impossibile usare la scorciatoia {}: {}. Scegline un'altra in Opzioni.
+Revisa comandos.toml: {}	Check comandos.toml: {}	Revise comandos.toml: {}	Vérifiez comandos.toml : {}	Prüfe comandos.toml: {}	Controlla comandos.toml: {}
+La contraseña debe tener al menos {} caracteres	The password needs at least {} characters	A senha deve ter pelo menos {} caracteres	Le mot de passe doit avoir au moins {} caractères	Das Passwort braucht mindestens {} Zeichen	La password deve avere almeno {} caratteri
+Las contraseñas no coinciden	The passwords don't match	As senhas não coincidem	Les mots de passe diffèrent	Die Passwörter stimmen nicht überein	Le password non coincidono
+No se pudo abrir {}: {}	Could not open {}: {}	Não foi possível abrir {}: {}	Impossible d'ouvrir {} : {}	{} ließ sich nicht öffnen: {}	Impossibile aprire {}: {}
+No se pudo guardar el comando: {}	Could not save the command: {}	Não foi possível salvar o comando: {}	Commande non enregistrée : {}	Befehl nicht gespeichert: {}	Impossibile salvare il comando: {}
+No se pudieron guardar los ajustes. {}	Could not save the settings. {}	Não foi possível salvar os ajustes. {}	Réglages non enregistrés. {}	Optionen nicht gespeichert. {}	Impossibile salvare le opzioni. {}
+No se pudo generar la contraseña: {}	Could not generate the password: {}	Não foi possível gerar a senha: {}	Mot de passe non généré : {}	Passwort nicht erzeugt: {}	Impossibile generare la password: {}
+No se encontró la carpeta del usuario	User folder not found	Pasta do usuário não encontrada	Dossier utilisateur introuvable	Benutzerordner nicht gefunden	Cartella utente non trovata
+No se pudo copiar: {}	Could not copy: {}	Não foi possível copiar: {}	Copie impossible : {}	Kopieren fehlgeschlagen: {}	Impossibile copiare: {}
+portapapeles no disponible	clipboard unavailable	área de transferência indisponível	presse-papiers indisponible	Zwischenablage nicht verfügbar	appunti non disponibili
+Instancia única: {}	Single instance: {}	Instância única: {}	Instance unique : {}	Einzelinstanz: {}	Istanza unica: {}
+navaja.port dañado	navaja.port is damaged	navaja.port danificado	navaja.port endommagé	navaja.port ist beschädigt	navaja.port danneggiato
+Ya existe una bóveda en esa ruta	A vault already exists at that path	Já existe um cofre nesse caminho	Un coffre existe déjà à cet endroit	Dort gibt es schon einen Tresor	Esiste già una cassaforte in quel percorso
+No se pudo leer la bóveda: {}	Could not read the vault: {}	Não foi possível ler o cofre: {}	Lecture du coffre impossible : {}	Tresor nicht lesbar: {}	Impossibile leggere la cassaforte: {}
+El archivo no es una bóveda válida	The file is not a valid vault	O arquivo não é um cofre válido	Le fichier n'est pas un coffre valide	Die Datei ist kein gültiger Tresor	Il file non è una cassaforte valida
+Contraseña incorrecta o archivo dañado	Wrong password or damaged file	Senha incorreta ou arquivo danificado	Mot de passe erroné ou fichier endommagé	Falsches Passwort oder beschädigte Datei	Password errata o file danneggiato
+Contenido inválido: {}	Invalid content: {}	Conteúdo inválido: {}	Contenu invalide : {}	Ungültiger Inhalt: {}	Contenuto non valido: {}
+No se pudo guardar: {}	Could not save: {}	Não foi possível salvar: {}	Enregistrement impossible : {}	Speichern fehlgeschlagen: {}	Impossibile salvare: {}
+Escribe una red con su prefijo, por ejemplo 10.0.0.5/24	Write a network with its prefix, such as 10.0.0.5/24	Escreva uma rede com o prefixo, por exemplo 10.0.0.5/24	Écrivez un réseau avec son préfixe, par exemple 10.0.0.5/24	Netz mit Präfix eingeben, etwa 10.0.0.5/24	Scrivi una rete con il prefisso, ad esempio 10.0.0.5/24
+La dirección IPv4 no es válida	The IPv4 address is not valid	O endereço IPv4 não é válido	L'adresse IPv4 n'est pas valide	Die IPv4-Adresse ist ungültig	L'indirizzo IPv4 non è valido
+El prefijo debe estar entre 0 y 32	The prefix must be between 0 and 32	O prefixo deve estar entre 0 e 32	Le préfixe doit être entre 0 et 32	Das Präfix muss zwischen 0 und 32 liegen	Il prefisso deve essere tra 0 e 32
+Escribe segundos Unix o una fecha como 2026-12-26 18:30	Write Unix seconds or a date like 2026-12-26 18:30	Escreva segundos Unix ou uma data como 2026-12-26 18:30	Écrivez des secondes Unix ou une date comme 2026-12-26 18:30	Unix-Sekunden oder ein Datum wie 2026-12-26 18:30 eingeben	Scrivi secondi Unix o una data come 2026-12-26 18:30
+La fecha está fuera de rango	The date is out of range	A data está fora do intervalo	La date est hors limites	Das Datum liegt außerhalb des Bereichs	La data è fuori intervallo
+Esa fecha no existe	That date does not exist	Essa data não existe	Cette date n'existe pas	Dieses Datum gibt es nicht	Quella data non esiste
+No se pudo reemplazar el programa: {}	Could not replace the program: {}	Não foi possível substituir o programa: {}	Impossible de remplacer le programme : {}	Programm konnte nicht ersetzt werden: {}	Impossibile sostituire il programma: {}
+No se pudo consultar GitHub: {}	Could not reach GitHub: {}	Não foi possível consultar o GitHub: {}	GitHub injoignable : {}	GitHub nicht erreichbar: {}	Impossibile consultare GitHub: {}
+La respuesta de GitHub no es la esperada	Unexpected answer from GitHub	A resposta do GitHub não é a esperada	Réponse inattendue de GitHub	Unerwartete Antwort von GitHub	Risposta inattesa da GitHub
+La versión nueva no incluye un archivo para este sistema	The new version has no file for this system	A nova versão não inclui um arquivo para este sistema	La nouvelle version n'a pas de fichier pour ce système	Die neue Version hat keine Datei für dieses System	La nuova versione non include un file per questo sistema
+No se pudo descargar: {}	Could not download: {}	Não foi possível baixar: {}	Téléchargement impossible : {}	Download fehlgeschlagen: {}	Impossibile scaricare: {}
+La descarga no coincide con su huella SHA-256. No se ha instalado nada.	The download does not match its SHA-256 hash. Nothing was installed.	O download não corresponde ao hash SHA-256. Nada foi instalado.	Le téléchargement ne correspond pas à son empreinte SHA-256. Rien n'a été installé.	Der Download passt nicht zu seinem SHA-256-Hash. Nichts wurde installiert.	Il download non corrisponde al suo hash SHA-256. Nulla è stato installato.
+Formato de datos	Data format	Formato de dados	Format de données	Datenformat	Formato dati
+Cifrado	Encryption	Criptografia	Chiffrement	Verschlüsselung	Cifratura
+Compresión	Compression	Compressão	Compression	Komprimierung	Compressione
+Texto y código	Text and code	Texto e código	Texte et code	Text und Code	Testo e codice
+Fechas	Dates	Datas	Dates	Datum	Date
+Bits y bytes	Bits and bytes	Bits e bytes	Bits et octets	Bits und Bytes	Bit e byte
+://	://	://	://	://	://
+http	http	http	http	http	http
+a	a	a	a	a	a
+b	b	b	b	b	b
+Alcance	Scope	Escopo	Portée	Umfang	Ambito
+Alfabeto	Alphabet	Alfabeto	Alphabet	Alphabet	Alfabeto
+Alfabeto cifrado	Cipher alphabet	Alfabeto cifrado	Alphabet chiffré	Geheimalphabet	Alfabeto cifrato
+Alfabeto original	Plain alphabet	Alfabeto original	Alphabet clair	Klaralphabet	Alfabeto originale
+Algoritmo	Algorithm	Algoritmo	Algorithme	Algorithmus	Algoritmo
+Alto	Height	Altura	Hauteur	Höhe	Altezza
+Ancho	Width	Largura	Largeur	Breite	Larghezza
+Base	Base	Base	Base	Basis	Base
+Bits por byte	Bits per byte	Bits por byte	Bits par octet	Bits pro Byte	Bit per byte
+Bits por palabra	Bits per word	Bits por palavra	Bits par mot	Bits pro Wort	Bit per parola
+Bloque (×100 kB)	Block (×100 kB)	Bloco (×100 kB)	Bloc (×100 ko)	Block (×100 kB)	Blocco (×100 kB)
+Bytes de la clave	Key bytes	Bytes da chave	Octets de la clé	Schlüsselbytes	Byte della chiave
+Bytes de la longitud	Length bytes	Bytes do comprimento	Octets de longueur	Längenbytes	Byte della lunghezza
+Bytes de muestra	Sample bytes	Bytes de amostra	Octets d'exemple	Probebytes	Byte di esempio
+Bytes del tipo	Type bytes	Bytes do tipo	Octets du type	Typbytes	Byte del tipo
+Bytes máximos por valor	Max bytes per value	Máximo de bytes por valor	Octets max. par valeur	Max. Bytes pro Wert	Byte massimi per valore
+Bytes por línea	Bytes per line	Bytes por linha	Octets par ligne	Bytes pro Zeile	Byte per riga
+Bytes por palabra	Bytes per word	Bytes por palavra	Octets par mot	Bytes pro Wort	Byte per parola
+Cabecera	Header	Cabeçalho	En-tête	Kopfzeile	Intestazione
+Carácter de ceros	Zero-group character	Caractere de zeros	Caractère des zéros	Zeichen für Nullen	Carattere per gli zeri
+Clave	Key	Chave	Clé	Schlüssel	Chiave
+Clave (KEK)	Key (KEK)	Chave (KEK)	Clé (KEK)	Schlüssel (KEK)	Chiave (KEK)
+Clave secreta	Secret key	Chave secreta	Clé secrète	Geheimer Schlüssel	Chiave segreta
+Codificación	Encoding	Codificação	Encodage	Kodierung	Codifica dei caratteri
+Codificar todo	Encode everything	Codificar tudo	Tout encoder	Alles kodieren	Codifica tutto
+Comentario	Comment	Comentário	Commentaire	Kommentar	Commento
+Comillas	Quotes	Aspas	Guillemets	Anführungszeichen	Virgolette
+Compatible con ES6	ES6 compatible	Compatível com ES6	Compatible ES6	ES6-kompatibel	Compatibile con ES6
+Compatible con JSON	JSON compatible	Compatível com JSON	Compatible JSON	JSON-kompatibel	Compatibile con JSON
+Completar palabras	Pad words	Completar palavras	Compléter les mots	Wörter auffüllen	Completa le parole
+Con signo	Signed	Com sinal	Signé	Mit Vorzeichen	Con segno
+Conservar lo demás	Keep the rest	Manter o resto	Garder le reste	Rest behalten	Conserva il resto
+Conservar nulos	Keep nulls	Manter nulos	Garder les nuls	Nullbytes behalten	Conserva i nulli
+Contador	Counter	Contador	Compteur	Zähler	Contatore
+Convertir	Convert	Converter	Convertir	Umwandeln	Converti
+Convertir a	Convert to	Converter para	Convertir en	Umwandeln in	Converti in
+Convertir todo	Convert everything	Converter tudo	Tout convertir	Alles umwandeln	Converti tutto
+Datos asociados	Associated data	Dados associados	Données associées	Zusatzdaten	Dati associati
+Datos asociados (AAD)	Associated data (AAD)	Dados associados (AAD)	Données associées (AAD)	Zusatzdaten (AAD)	Dati associati (AAD)
+Desplazamiento	Shift	Deslocamento	Décalage	Verschiebung	Spostamento
+Empaquetado	Packed	Compactado	Compacté	Gepackt	Compatto
+Entrada	Input	Entrada	Entrée	Eingabe	Input
+Espacios entre bytes	Spaces between bytes	Espaços entre bytes	Espaces entre octets	Leerzeichen zwischen Bytes	Spazi tra i byte
+Esquema	Scheme	Esquema	Schéma	Schema	Schema
+Etiqueta GCM	GCM tag	Etiqueta GCM	Étiquette GCM	GCM-Tag	Tag GCM
+Firma	Signature	Assinatura	Signature	Signatur	Firma
+Forma	Form	Forma	Forme	Form	Forma
+Formato	Format	Formato	Format	Format	Formato
+Formato UNIX	UNIX format	Formato UNIX	Format UNIX	UNIX-Format	Formato UNIX
+Formato de entrada	Input format	Formato de entrada	Format d'entrée	Eingabeformat	Formato di input
+Formato de salida	Output format	Formato de saída	Format de sortie	Ausgabeformat	Formato di output
+Hex en mayúsculas	Uppercase hex	Hex em maiúsculas	Hexa en majuscules	Hex in Großbuchstaben	Hex maiuscolo
+IV	IV	IV	IV	IV	IV
+IV en la entrada	IV in the input	IV na entrada	IV dans l'entrée	IV in der Eingabe	IV nell'input
+IV en la salida	IV in the output	IV na saída	IV dans la sortie	IV in der Ausgabe	IV nell'output
+Ignorar mayúsculas	Ignore case	Ignorar maiúsculas	Ignorer la casse	Groß/klein egal	Ignora maiuscole
+Ignorar otros caracteres	Ignore other characters	Ignorar outros caracteres	Ignorer les autres caractères	Andere Zeichen ignorieren	Ignora altri caratteri
+Incluir delimitadores	Include delimiters	Incluir delimitadores	Inclure les délimiteurs	Mit Trennzeichen	Includi delimitatori
+Incluir la longitud final	Include final length	Incluir o tamanho final	Inclure la longueur finale	Endlänge anzeigen	Includi lunghezza finale
+Inicio de la muestra	Sample offset	Início da amostra	Début de l'extrait	Beginn der Probe	Inizio dell'esempio
+Invertir	Invert	Inverter	Inverser	Umkehren	Inverti
+JSON válido	Valid JSON	JSON válido	JSON valide	Gültiges JSON	JSON valido
+Longitud BER	BER length	Comprimento BER	Longueur BER	BER-Länge	Lunghezza BER
+Longitud del IV	IV length	Comprimento do IV	Longueur de l'IV	IV-Länge	Lunghezza dell'IV
+Mayúsculas	Uppercase	Maiúsculas	Majuscules	Großbuchstaben	Maiuscole
+Minúsculas	Lowercase	Minúsculas	Minuscules	Kleinbuchstaben	Minuscole
+Modo	Mode	Modo	Mode	Modus	Modalità
+Modo estricto	Strict mode	Modo estrito	Mode strict	Strenger Modus	Modalità rigorosa
+Mostrar la clave	Show the key	Mostrar a chave	Afficher la clé	Schlüssel anzeigen	Mostra la chiave
+Mostrar la fecha	Show the date	Mostrar a data	Afficher la date	Datum anzeigen	Mostra la data
+Mostrar la parte variable	Show the variable part	Mostrar a parte variável	Afficher la partie variable	Variablen Teil anzeigen	Mostra la parte variabile
+Mostrar posiciones	Show offsets	Mostrar posições	Afficher les positions	Positionen anzeigen	Mostra le posizioni
+Nombre de dominio	Domain name	Nome de domínio	Nom de domaine	Domainname	Nome di dominio
+Nombre del archivo	File name	Nome do arquivo	Nom du fichier	Dateiname	Nome del file
+Nonce	Nonce	Nonce	Nonce	Nonce	Nonce
+Números	Numbers	Números	Chiffres	Ziffern	Numeri
+Orden de bytes	Byte order	Ordem dos bytes	Ordre des octets	Byte-Reihenfolge	Ordine dei byte
+Palabras descartadas	Dropped words	Palavras descartadas	Mots ignorés	Verworfene Wörter	Parole scartate
+Posiciones	Positions	Posições	Positions	Stellen	Posizioni
+Posición inicial	Starting position	Posição inicial	Position initiale	Startposition	Posizione iniziale
+Prefijo	Prefix	Prefixo	Préfixe	Präfix	Prefisso
+Prefijo (HRP)	Prefix (HRP)	Prefixo (HRP)	Préfixe (HRP)	Präfix (HRP)	Prefisso (HRP)
+Primera fila como cabecera	First row as header	Primeira linha como cabeçalho	Première ligne en en-tête	Erste Zeile als Kopf	Prima riga come intestazione
+Puntos	Dots	Pontos	Points	Punkte	Punti
+Relleno	Padding	Preenchimento	Remplissage	Auffüllung	Riempimento
+Rondas	Rounds	Rodadas	Tours	Runden	Round
+Sal	Salt	Sal	Sel	Salt	Salt
+Salida	Output	Saída	Sortie	Ausgabe	Output
+Salida en hex	Hex output	Saída em hex	Sortie en hexa	Hex-Ausgabe	Output in hex
+Sentido	Direction	Sentido	Sens	Richtung	Direzione
+Separador	Delimiter	Separador	Séparateur	Trennzeichen	Separatore
+Separador de celdas	Cell delimiter	Separador de células	Séparateur de cellules	Zellentrenner	Separatore di celle
+Separador de filas	Row delimiter	Separador de linhas	Séparateur de lignes	Zeilentrenner	Separatore di righe
+Separador de letras	Letter delimiter	Separador de letras	Séparateur de lettres	Buchstabentrenner	Separatore di lettere
+Separador de palabras	Word delimiter	Separador de palavras	Séparateur de mots	Worttrenner	Separatore di parole
+Sin equivalente	No equivalent	Sem equivalente	Sans équivalent	Ohne Entsprechung	Senza equivalente
+Solo identificadores	Identifiers only	Só identificadores	Identifiants seuls	Nur Kennungen	Solo identificatori
+Símbolos	Symbols	Símbolos	Symboles	Symbole	Simboli
+Tamaño	Size	Tamanho	Taille	Größe	Dimensione
+Tamaño original	Original size	Tamanho original	Taille d'origine	Originalgröße	Dimensione originale
+Texto conocido	Known text	Texto conhecido	Texte connu	Bekannter Text	Testo noto
+Tipo	Type	Tipo	Type	Typ	Tipo
+Unidad	Unit	Unidade	Unité	Einheit	Unità
+Versión	Version	Versão	Version	Version	Versione
+«+» es un espacio	“+” is a space	“+” é um espaço	« + » est une espace	„+“ ist ein Leerzeichen	«+» è uno spazio
+Reconocimiento	Recon	Reconhecimento	Reconnaissance	Aufklärung	Ricognizione
+DNS	DNS	DNS	DNS	DNS	DNS
+Web	Web	Web	Web	Web	Web
+Inyección	Injection	Injeção	Injection	Injection	Injection
+TLS	TLS	TLS	TLS	TLS	TLS
+Contraseñas	Passwords	Senhas	Mots de passe	Passwörter	Password
+Red interna	Internal network	Rede interna	Réseau interne	Internes Netz	Rete interna
+Active Directory	Active Directory	Active Directory	Active Directory	Active Directory	Active Directory
+Linux	Linux	Linux	Linux	Linux	Linux
+Windows	Windows	Windows	Windows	Windows	Windows
+Transferencia	File transfer	Transferência	Transfert	Übertragung	Trasferimento
+Pivoting	Pivoting	Pivoting	Pivoting	Pivoting	Pivoting
+Nube	Cloud	Nuvem	Cloud	Cloud	Cloud
+Móvil	Mobile	Móvel	Mobile	Mobil	Mobile
+Wi-Fi	Wi-Fi	Wi-Fi	Wi-Fi	WLAN	Wi-Fi
+Utilidades	Utilities	Utilitários	Utilitaires	Hilfsmittel	Utilità
+Reverse shells	Reverse shells	Reverse shells	Reverse shells	Reverse Shells	Reverse shell
+Bind shells	Bind shells	Bind shells	Bind shells	Bind Shells	Bind shell
+Escucha	Listeners	Escuta	Écoute	Listener	Ascolto
+MSFVenom	MSFVenom	MSFVenom	MSFVenom	MSFVenom	MSFVenom
+ip	IP	IP	IP	IP	IP
+puerto	port	porta	port	Port	porta
+puerto_web	web port	porta web	port web	Web-Port	porta web
+dominio	domain	domínio	domaine	Domain	dominio
+red	network	rede	réseau	Netz	rete
+url	URL	URL	URL	URL	URL
+wordlist	wordlist	wordlist	wordlist	Wortliste	wordlist
+base	base	base	base	Basis	base
+tabla	table	tabela	table	Tabelle	tabella
+archivo	file	arquivo	fichier	Datei	file
+token	token	token	jeton	Token	token
+n	n	n	n	n	n
+lhost	lhost	lhost	lhost	lhost	lhost
+lport	lport	lport	lport	lport	lport
+modo	mode	modo	mode	Modus	modalità
+formato	format	formato	format	Format	formato
+usuario	user	usuário	utilisateur	Benutzer	utente
+patron	pattern	padrão	motif	Muster	schema
+hash	hash	hash	hash	Hash	hash
+clave	password	senha	mot de passe	Passwort	password
+recurso	share	compartilhamento	partage	Freigabe	condivisione
+comunidad	community	comunidade	communauté	Community	community
+interfaz	interface	interface	interface	Schnittstelle	interfaccia
+ruta	path	caminho	chemin	Pfad	percorso
+filas	rows	linhas	lignes	Zeilen	righe
+columnas	columns	colunas	colonnes	Spalten	colonne
+servicio	service	serviço	service	Dienst	servizio
+perfil	profile	perfil	profil	Profil	profilo
+destino	target	destino	cible	Ziel	destinazione
+bucket	bucket	bucket	bucket	Bucket	bucket
+imagen	image	imagem	image	Image	immagine
+paquete	package	pacote	paquet	Paket	pacchetto
+canal	channel	canal	canal	Kanal	canale
+bssid	BSSID	BSSID	BSSID	BSSID	BSSID
+programa	program	programa	programme	Programm	programma
+sesion	session	sessão	session	Sitzung	sessione
+shell	shell	shell	shell	Shell	shell
+payload	payload	payload	payload	Payload	payload
+La entrada no es válida para esta operación	The input is not valid for this operation	A entrada não é válida para esta operação	Entrée non valide pour cette opération	Eingabe für diese Operation ungültig	Input non valido per questa operazione
+BSON necesita un objeto JSON	BSON needs a JSON object	BSON precisa de um objeto JSON	BSON exige un objet JSON	BSON braucht ein JSON-Objekt	BSON richiede un oggetto JSON
+COBS no admite bytes nulos	COBS does not allow null bytes	COBS não admite bytes nulos	COBS n'accepte pas d'octets nuls	COBS erlaubt keine Nullbytes	COBS non ammette byte nulli
+Cabecera desconocida: {}	Unknown header: {}	Cabeçalho desconhecido: {}	En-tête inconnu : {}	Unbekannter Header: {}	Intestazione sconosciuta: {}
+Carácter fuera del alfabeto: {}	Character outside the alphabet: {}	Caractere fora do alfabeto: {}	Caractère hors alphabet : {}	Zeichen nicht im Alphabet: {}	Carattere fuori dall'alfabeto: {}
+Carácter no válido '{}' en la posición {}	Invalid character '{}' at position {}	Caractere inválido '{}' na posição {}	Caractère non valide '{}' à la position {}	Ungültiges Zeichen '{}' an Position {}	Carattere non valido '{}' alla posizione {}
+Compresión Avro no admitida: {}	Unsupported Avro compression: {}	Compressão Avro não suportada: {}	Compression Avro non prise en charge : {}	Avro-Komprimierung nicht unterstützt: {}	Compressione Avro non supportata: {}
+Código no válido: {}	Invalid code: {}	Código inválido: {}	Code non valide : {}	Ungültiger Code: {}	Codice non valido: {}
+Datos {} dañados o incompletos: {}	{} data damaged or incomplete: {}	Dados {} danificados ou incompletos: {}	Données {} endommagées ou incomplètes : {}	{}-Daten beschädigt oder unvollständig: {}	Dati {} danneggiati o incompleti: {}
+Dirección no válida: {}	Invalid address: {}	Endereço inválido: {}	Adresse non valide : {}	Ungültige Adresse: {}	Indirizzo non valido: {}
+Dígito fuera de la base	Digit outside the base	Dígito fora da base	Chiffre hors de la base	Ziffer außerhalb der Basis	Cifra fuori dalla base
+El IV debe medir 8 bytes y la entrada, un múltiplo de 8 a partir de 16	The IV must be 8 bytes and the input a multiple of 8, from 16 up	O IV deve ter 8 bytes e a entrada, um múltiplo de 8 a partir de 16	L'IV doit faire 8 octets et l'entrée un multiple de 8, dès 16	IV: 8 Bytes, Eingabe: Vielfaches von 8 ab 16	L'IV deve essere di 8 byte e l'input un multiplo di 8 da 16 in su
+El IV debe medir 8 bytes y la entrada, un múltiplo de 8 a partir de 24	The IV must be 8 bytes and the input a multiple of 8, from 24 up	O IV deve ter 8 bytes e a entrada, um múltiplo de 8 a partir de 24	L'IV doit faire 8 octets et l'entrée un multiple de 8, dès 24	IV: 8 Bytes, Eingabe: Vielfaches von 8 ab 24	L'IV deve essere di 8 byte e l'input un multiplo di 8 da 24 in su
+El IV debe medir {} bytes, no {}	The IV must be {} bytes, not {}	O IV deve ter {} bytes, não {}	L'IV doit faire {} octets, pas {}	Der IV muss {} Bytes lang sein, nicht {}	L'IV deve essere di {} byte, non {}
+El IV recuperado no coincide: revisa la clave	The recovered IV does not match: check the key	O IV recuperado não coincide: revise a chave	L'IV récupéré ne correspond pas : vérifiez la clé	Der gewonnene IV passt nicht: Schlüssel prüfen	L'IV recuperato non coincide: controlla la chiave
+El JSON no es válido: {}	The JSON is not valid: {}	O JSON não é válido: {}	JSON non valide : {}	Ungültiges JSON: {}	Il JSON non è valido: {}
+El Tar está incompleto	The Tar is incomplete	O Tar está incompleto	Le Tar est incomplet	Das Tar ist unvollständig	Il Tar è incompleto
+El YAML no es válido: {}	The YAML is not valid: {}	O YAML não é válido: {}	YAML non valide : {}	Ungültiges YAML: {}	Lo YAML non è valido: {}
+El Zip está cifrado: escribe la contraseña	The Zip is encrypted: type the password	O Zip está criptografado: digite a senha	Le Zip est chiffré : saisissez le mot de passe	Das Zip ist verschlüsselt: Passwort eingeben	Lo Zip è cifrato: scrivi la password
+El alfabeto debe tener {} caracteres distintos	The alphabet must have {} different characters	O alfabeto deve ter {} caracteres diferentes	L'alphabet doit avoir {} caractères différents	Das Alphabet braucht {} verschiedene Zeichen	L'alfabeto deve avere {} caratteri diversi
+El alfabeto debe tener {} caracteres, o {} con el de relleno	The alphabet must have {} characters, or {} with padding	O alfabeto deve ter {} caracteres, ou {} com o de preenchimento	L'alphabet doit avoir {} caractères, ou {} avec le remplissage	Das Alphabet braucht {} Zeichen, mit Füllzeichen {}	L'alfabeto deve avere {} caratteri, o {} con quello di riempimento
+El archivo Avro está dañado	The Avro file is damaged	O arquivo Avro está danificado	Le fichier Avro est endommagé	Die Avro-Datei ist beschädigt	Il file Avro è danneggiato
+El archivo está vacío	The archive is empty	O arquivo está vazio	L'archive est vide	Das Archiv ist leer	L'archivio è vuoto
+El bloque COBS está incompleto	The COBS block is incomplete	O bloco COBS está incompleto	Le bloc COBS est incomplet	Der COBS-Block ist unvollständig	Il blocco COBS è incompleto
+El cifrado AES de Zip no está admitido	Zip AES encryption is not supported	A criptografia AES de Zip não é suportada	Le chiffrement AES de Zip n'est pas pris en charge	AES-verschlüsselte Zips werden nicht unterstützt	La cifratura AES di Zip non è supportata
+El nonce debe medir {} bytes, no {}	The nonce must be {} bytes, not {}	O nonce deve ter {} bytes, não {}	Le nonce doit faire {} octets, pas {}	Die Nonce muss {} Bytes lang sein, nicht {}	Il nonce deve essere di {} byte, non {}
+El número VarInt es demasiado largo	The VarInt number is too long	O número VarInt é longo demais	Le nombre VarInt est trop long	Die VarInt-Zahl ist zu lang	Il numero VarInt è troppo lungo
+El número VarInt está incompleto	The VarInt number is incomplete	O número VarInt está incompleto	Le nombre VarInt est incomplet	Die VarInt-Zahl ist unvollständig	Il numero VarInt è incompleto
+El número es demasiado grande	The number is too big	O número é grande demais	Le nombre est trop grand	Die Zahl ist zu groß	Il numero è troppo grande
+El número no es válido en este formato	The number is not valid in this format	O número não é válido neste formato	Nombre non valide dans ce format	Die Zahl ist in diesem Format ungültig	Il numero non è valido in questo formato
+El prefijo (HRP) no es válido	The prefix (HRP) is not valid	O prefixo (HRP) não é válido	Le préfixe (HRP) n'est pas valide	Das Präfix (HRP) ist ungültig	Il prefisso (HRP) non è valido
+El relleno no es válido	The padding is not valid	O preenchimento não é válido	Le remplissage n'est pas valide	Die Auffüllung ist ungültig	Il riempimento non è valido
+El resultado supera los 8 MB	The result is over 8 MB	O resultado passa de 8 MB	Le résultat dépasse 8 Mo	Das Ergebnis ist größer als 8 MB	Il risultato supera 8 MB
+El resultado supera los 90 caracteres	The result is over 90 characters	O resultado passa de 90 caracteres	Le résultat dépasse 90 caractères	Das Ergebnis hat über 90 Zeichen	Il risultato supera 90 caratteri
+El texto cifrado debe ser múltiplo de {} bytes	The ciphertext must be a multiple of {} bytes	O texto cifrado deve ser múltiplo de {} bytes	Le texte chiffré doit être un multiple de {} octets	Der Geheimtext muss ein Vielfaches von {} Bytes sein	Il testo cifrato deve essere multiplo di {} byte
+El tipo o la longitud deben ocupar al menos un byte	Type or length must take at least one byte	O tipo ou o comprimento devem ocupar ao menos um byte	Le type ou la longueur doit occuper au moins un octet	Typ oder Länge müssen mindestens ein Byte belegen	Il tipo o la lunghezza devono occupare almeno un byte
+El valor de a debe ser coprimo con 26	The value of a must be coprime with 26	O valor de a deve ser coprimo com 26	La valeur de a doit être première avec 26	Der Wert a muss teilerfremd zu 26 sein	Il valore di a deve essere coprimo con 26
+Escribe la clave secreta	Type the secret key	Digite a chave secreta	Saisissez la clé secrète	Geheimen Schlüssel eingeben	Scrivi la chiave segreta
+Escribe solo ceros y unos	Write only zeros and ones	Escreva só zeros e uns	Écrivez uniquement des zéros et des uns	Nur Nullen und Einsen eingeben	Scrivi solo zeri e uni
+Escribe un OID, por ejemplo 1.2.840.113549	Write an OID, such as 1.2.840.113549	Escreva um OID, por exemplo 1.2.840.113549	Écrivez un OID, par exemple 1.2.840.113549	OID eingeben, etwa 1.2.840.113549	Scrivi un OID, ad esempio 1.2.840.113549
+Escribe un número	Write a number	Escreva um número	Écrivez un nombre	Zahl eingeben	Scrivi un numero
+Escribe un número entero	Write a whole number	Escreva um número inteiro	Écrivez un nombre entier	Ganze Zahl eingeben	Scrivi un numero intero
+Escribe un número entero positivo	Write a positive whole number	Escreva um número inteiro positivo	Écrivez un entier positif	Positive ganze Zahl eingeben	Scrivi un numero intero positivo
+Escribe una clave	Type a key	Digite uma chave	Saisissez une clé	Schlüssel eingeben	Scrivi una chiave
+Falta el cierre de {}	Missing the end of {}	Falta o fechamento de {}	Il manque la fin de {}	Ende von {} fehlt	Manca la chiusura di {}
+Falta el esquema	The schema is missing	Falta o esquema	Il manque le schéma	Das Schema fehlt	Manca lo schema
+Falta el final de una clave	The end of a key is missing	Falta o final de uma chave	Il manque la fin d'une clé	Das Ende eines Schlüssels fehlt	Manca la fine di una chiave
+Falta la etiqueta de 16 bytes	The 16-byte tag is missing	Falta a etiqueta de 16 bytes	Il manque l'étiquette de 16 octets	Das 16-Byte-Tag fehlt	Manca il tag di 16 byte
+Falta la tabla Huffman	The Huffman table is missing	Falta a tabela Huffman	Il manque la table de Huffman	Die Huffman-Tabelle fehlt	Manca la tabella Huffman
+Falta parte de un bloque	Part of a block is missing	Falta parte de um bloco	Il manque une partie d'un bloc	Ein Teil eines Blocks fehlt	Manca parte di un blocco
+Faltan los 10 bytes del IV	The 10 IV bytes are missing	Faltam os 10 bytes do IV	Il manque les 10 octets de l'IV	Die 10 IV-Bytes fehlen	Mancano i 10 byte dell'IV
+Fecha no reconocida. Prueba con 2026-01-31 14:30:00	Date not recognized. Try 2026-01-31 14:30:00	Data não reconhecida. Tente 2026-01-31 14:30:00	Date non reconnue. Essayez 2026-01-31 14:30:00	Datum nicht erkannt. Versuche 2026-01-31 14:30:00	Data non riconosciuta. Prova 2026-01-31 14:30:00
+Grupo de Base45 fuera de rango	Base45 group out of range	Grupo de Base45 fora do intervalo	Groupe Base45 hors limites	Base45-Gruppe außerhalb des Bereichs	Gruppo Base45 fuori intervallo
+Hay demasiados niveles anidados	Too many nested levels	Há níveis aninhados demais	Trop de niveaux imbriqués	Zu viele Verschachtelungen	Troppi livelli annidati
+Juego de caracteres desconocido	Unknown character set	Conjunto de caracteres desconhecido	Jeu de caractères inconnu	Unbekannter Zeichensatz	Set di caratteri sconosciuto
+Juego desconocido: {}	Unknown character set: {}	Conjunto desconhecido: {}	Jeu inconnu : {}	Unbekannter Zeichensatz: {}	Set sconosciuto: {}
+LS47 no incluye el carácter «{}»	LS47 does not include the character “{}”	LS47 não inclui o caractere “{}”	LS47 n'inclut pas le caractère « {} »	LS47 enthält das Zeichen „{}“ nicht	LS47 non include il carattere «{}»
+La base debe estar entre 2 y 36	The base must be between 2 and 36	A base deve estar entre 2 e 36	La base doit être entre 2 et 36	Die Basis muss zwischen 2 und 36 liegen	La base deve essere tra 2 e 36
+La cabecera debe ser un objeto JSON	The header must be a JSON object	O cabeçalho deve ser um objeto JSON	L'en-tête doit être un objet JSON	Der Header muss ein JSON-Objekt sein	L'intestazione deve essere un oggetto JSON
+La clave Fernet debe ser de 32 bytes en Base64 para URL	The Fernet key must be 32 bytes in URL-safe Base64	A chave Fernet deve ter 32 bytes em Base64 para URL	La clé Fernet doit faire 32 octets en Base64 pour URL	Der Fernet-Schlüssel muss 32 Bytes in URL-Base64 haben	La chiave Fernet deve essere di 32 byte in Base64 per URL
+La clave de AES debe medir 16, 24 o 32 bytes, no {}	The AES key must be 16, 24 or 32 bytes, not {}	A chave AES deve ter 16, 24 ou 32 bytes, não {}	La clé AES doit faire 16, 24 ou 32 octets, pas {}	Der AES-Schlüssel braucht 16, 24 oder 32 Bytes, nicht {}	La chiave AES deve essere di 16, 24 o 32 byte, non {}
+La clave de PRESENT debe medir 10 o 16 bytes, no {}	The PRESENT key must be 10 or 16 bytes, not {}	A chave PRESENT deve ter 10 ou 16 bytes, não {}	La clé PRESENT doit faire 10 ou 16 octets, pas {}	Der PRESENT-Schlüssel braucht 10 oder 16 Bytes, nicht {}	La chiave PRESENT deve essere di 10 o 16 byte, non {}
+La clave debe contener solo letras sin acento	The key must contain only unaccented letters	A chave deve conter só letras sem acento	La clé ne doit contenir que des lettres sans accent	Der Schlüssel darf nur Buchstaben ohne Akzent enthalten	La chiave deve contenere solo lettere senza accento
+La clave debe medir 16 bytes, no {}	The key must be 16 bytes, not {}	A chave deve ter 16 bytes, não {}	La clé doit faire 16 octets, pas {}	Der Schlüssel muss 16 Bytes lang sein, nicht {}	La chiave deve essere di 16 byte, non {}
+La clave debe medir 16 bytes, y el IV 8 o ninguno	The key must be 16 bytes, and the IV 8 or none	A chave deve ter 16 bytes, e o IV 8 ou nenhum	La clé doit faire 16 octets, et l'IV 8 ou aucun	Schlüssel: 16 Bytes, IV: 8 oder keine	La chiave deve essere di 16 byte e l'IV di 8 o nessuno
+La clave debe medir 16 o 32 bytes, no {}	The key must be 16 or 32 bytes, not {}	A chave deve ter 16 ou 32 bytes, não {}	La clé doit faire 16 ou 32 octets, pas {}	Der Schlüssel braucht 16 oder 32 Bytes, nicht {}	La chiave deve essere di 16 o 32 byte, non {}
+La clave debe medir entre 1 y 128 bytes	The key must be between 1 and 128 bytes	A chave deve ter entre 1 e 128 bytes	La clé doit faire entre 1 et 128 octets	Der Schlüssel muss 1 bis 128 Bytes haben	La chiave deve essere tra 1 e 128 byte
+La clave debe ser 2 o más, sin superar la longitud del texto, y el desplazamiento, positivo	The key must be 2 or more, up to the text length, and the offset positive	A chave deve ser 2 ou mais, até o tamanho do texto, e o deslocamento, positivo	La clé doit valoir 2 ou plus, sans dépasser le texte, et le décalage être positif	Schlüssel ab 2 bis zur Textlänge, Versatz positiv	La chiave deve essere almeno 2, entro la lunghezza del testo, e lo spostamento positivo
+La clave no puede medir {} bytes	The key cannot be {} bytes	A chave não pode ter {} bytes	La clé ne peut pas faire {} octets	Der Schlüssel darf nicht {} Bytes haben	La chiave non può essere di {} byte
+La clave puede medir 1 o 2 bytes	The key can be 1 or 2 bytes	A chave pode ter 1 ou 2 bytes	La clé peut faire 1 ou 2 octets	Der Schlüssel kann 1 oder 2 Bytes haben	La chiave può essere di 1 o 2 byte
+La clave y el nonce deben medir 16 bytes	The key and nonce must be 16 bytes	A chave e o nonce devem ter 16 bytes	La clé et le nonce doivent faire 16 octets	Schlüssel und Nonce müssen 16 Bytes haben	Chiave e nonce devono essere di 16 byte
+La entrada debe ser múltiplo de 4 bytes, con 8 como mínimo	The input must be a multiple of 4 bytes, at least 8	A entrada deve ser múltiplo de 4 bytes, com 8 no mínimo	L'entrée doit être un multiple de 4 octets, 8 au minimum	Die Eingabe muss ein Vielfaches von 4 Bytes sein, mindestens 8	L'input deve essere multiplo di 4 byte, minimo 8
+La entrada debe ser múltiplo de {} bytes	The input must be a multiple of {} bytes	A entrada deve ser múltiplo de {} bytes	L'entrée doit être un multiple de {} octets	Die Eingabe muss ein Vielfaches von {} Bytes sein	L'input deve essere multiplo di {} byte
+La entrada debe ser un objeto JSON	The input must be a JSON object	A entrada deve ser um objeto JSON	L'entrée doit être un objet JSON	Die Eingabe muss ein JSON-Objekt sein	L'input deve essere un oggetto JSON
+La entrada debe ser una lista JSON	The input must be a JSON list	A entrada deve ser uma lista JSON	L'entrée doit être une liste JSON	Die Eingabe muss eine JSON-Liste sein	L'input deve essere un elenco JSON
+La entrada es más corta que el IV	The input is shorter than the IV	A entrada é mais curta que o IV	L'entrée est plus courte que l'IV	Die Eingabe ist kürzer als der IV	L'input è più corto dell'IV
+La etiqueta GCM no coincide: revisa la clave, el IV y la etiqueta	The GCM tag does not match: check the key, IV and tag	A etiqueta GCM não coincide: revise a chave, o IV e a etiqueta	L'étiquette GCM ne correspond pas : vérifiez clé, IV et étiquette	Das GCM-Tag passt nicht: Schlüssel, IV und Tag prüfen	Il tag GCM non coincide: controlla chiave, IV e tag
+La etiqueta no coincide: revisa la clave, el nonce y los datos asociados	The tag does not match: check the key, nonce and associated data	A etiqueta não coincide: revise a chave, o nonce e os dados associados	L'étiquette ne correspond pas : vérifiez clé, nonce et données associées	Das Tag passt nicht: Schlüssel, Nonce und Zusatzdaten prüfen	Il tag non coincide: controlla chiave, nonce e dati associati
+La fecha está fuera de rango: revisa la unidad	The date is out of range: check the unit	A data está fora do intervalo: revise a unidade	La date est hors limites : vérifiez l'unité	Datum außerhalb des Bereichs: Einheit prüfen	La data è fuori intervallo: controlla l'unità
+La firma no coincide: revisa la clave	The signature does not match: check the key	A assinatura não coincide: revise a chave	La signature ne correspond pas : vérifiez la clé	Die Signatur passt nicht: Schlüssel prüfen	La firma non coincide: controlla la chiave
+La longitud del documento BSON no coincide	The BSON document length does not match	O comprimento do documento BSON não coincide	La longueur du document BSON ne correspond pas	Die Länge des BSON-Dokuments passt nicht	La lunghezza del documento BSON non coincide
+La longitud del programa SegWit no es válida	The SegWit program length is not valid	O comprimento do programa SegWit não é válido	La longueur du programme SegWit n'est pas valide	Ungültige Länge des SegWit-Programms	La lunghezza del programma SegWit non è valida
+La longitud no es múltiplo de 4	The length is not a multiple of 4	O comprimento não é múltiplo de 4	La longueur n'est pas un multiple de 4	Die Länge ist kein Vielfaches von 4	La lunghezza non è multipla di 4
+La palabra debe medir de 8 a 64 bits, en múltiplos de 8, y las rondas ir de 1 a 255	Words must be 8 to 64 bits, in multiples of 8, and rounds 1 to 255	A palavra deve ter de 8 a 64 bits, em múltiplos de 8, e as rodadas de 1 a 255	Mots de 8 à 64 bits, par multiples de 8, et 1 à 255 tours	Wörter: 8 bis 64 Bit in Achterschritten, Runden: 1 bis 255	Parole da 8 a 64 bit, a multipli di 8, e round da 1 a 255
+La suma corresponde a {}	The checksum corresponds to {}	A soma corresponde a {}	La somme correspond à {}	Die Prüfsumme gehört zu {}	Il checksum corrisponde a {}
+La suma de verificación no coincide	The checksum does not match	A soma de verificação não coincide	La somme de contrôle ne correspond pas	Die Prüfsumme passt nicht	Il checksum non coincide
+La tabla Huffman no es válida	The Huffman table is not valid	A tabela Huffman não é válida	La table de Huffman n'est pas valide	Die Huffman-Tabelle ist ungültig	La tabella Huffman non è valida
+La versión debe estar entre 0 y 16	The version must be between 0 and 16	A versão deve estar entre 0 e 16	La version doit être entre 0 et 16	Die Version muss zwischen 0 und 16 liegen	La versione deve essere tra 0 e 16
+Las claves no pueden contener bytes nulos	Keys cannot contain null bytes	As chaves não podem conter bytes nulos	Les clés ne peuvent pas contenir d'octets nuls	Schlüssel dürfen keine Nullbytes enthalten	Le chiavi non possono contenere byte nulli
+Las rondas deben estar entre 1 y 255	Rounds must be between 1 and 255	As rodadas devem estar entre 1 e 255	Les tours doivent être entre 1 et 255	Runden müssen zwischen 1 und 255 liegen	I round devono essere tra 1 e 255
+Longitud ASN.1 no admitida	Unsupported ASN.1 length	Comprimento ASN.1 não suportado	Longueur ASN.1 non prise en charge	ASN.1-Länge nicht unterstützt	Lunghezza ASN.1 non supportata
+Longitud no válida	Invalid length	Comprimento inválido	Longueur non valide	Ungültige Länge	Lunghezza non valida
+Los datos LZString están incompletos	The LZString data is incomplete	Os dados LZString estão incompletos	Les données LZString sont incomplètes	Die LZString-Daten sind unvollständig	I dati LZString sono incompleti
+Los datos comprimidos están incompletos	The compressed data is incomplete	Os dados comprimidos estão incompletos	Les données compressées sont incomplètes	Die komprimierten Daten sind unvollständig	I dati compressi sono incompleti
+Los datos comprimidos no son válidos	The compressed data is not valid	Os dados comprimidos não são válidos	Les données compressées ne sont pas valides	Die komprimierten Daten sind ungültig	I dati compressi non sono validi
+Los datos terminan antes de tiempo	The data ends too early	Os dados terminam antes da hora	Les données s'arrêtent trop tôt	Die Daten enden zu früh	I dati finiscono prima del previsto
+Los datos terminan antes de tiempo (posición {})	The data ends too early (position {})	Os dados terminam antes da hora (posição {})	Les données s'arrêtent trop tôt (position {})	Die Daten enden zu früh (Position {})	I dati finiscono prima del previsto (posizione {})
+Los dos alfabetos deben medir lo mismo ({} y {})	Both alphabets must have the same length ({} and {})	Os dois alfabetos devem ter o mesmo tamanho ({} e {})	Les deux alphabets doivent avoir la même taille ({} et {})	Beide Alphabete müssen gleich lang sein ({} und {})	I due alfabeti devono avere la stessa lunghezza ({} e {})
+Los valores a y b deben ser enteros	The values a and b must be whole numbers	Os valores a e b devem ser inteiros	Les valeurs a et b doivent être entières	Die Werte a und b müssen ganzzahlig sein	I valori a e b devono essere interi
+Modo desconocido: {}	Unknown mode: {}	Modo desconhecido: {}	Mode inconnu : {}	Unbekannter Modus: {}	Modalità sconosciuta: {}
+Método de compresión no admitido: {}	Unsupported compression method: {}	Método de compressão não suportado: {}	Méthode de compression non prise en charge : {}	Komprimierung nicht unterstützt: {}	Metodo di compressione non supportato: {}
+No es Bech32	This is not Bech32	Não é Bech32	Ce n'est pas du Bech32	Das ist kein Bech32	Non è Bech32
+No es LZMA válido: {}	Not valid LZMA: {}	Não é LZMA válido: {}	LZMA non valide : {}	Kein gültiges LZMA: {}	LZMA non valido: {}
+No es un Tar válido	Not a valid Tar	Não é um Tar válido	Tar non valide	Kein gültiges Tar	Tar non valido
+No es un archivo Avro	Not an Avro file	Não é um arquivo Avro	Ce n'est pas un fichier Avro	Keine Avro-Datei	Non è un file Avro
+No es un número entero en base {}	Not a whole number in base {}	Não é um número inteiro na base {}	Ce n'est pas un entier en base {}	Keine ganze Zahl zur Basis {}	Non è un numero intero in base {}
+No es un token Fernet	Not a Fernet token	Não é um token Fernet	Ce n'est pas un jeton Fernet	Kein Fernet-Token	Non è un token Fernet
+No es una contraseña CTX1	Not a CTX1 password	Não é uma senha CTX1	Ce n'est pas un mot de passe CTX1	Kein CTX1-Passwort	Non è una password CTX1
+No es una dirección válida	Not a valid address	Não é um endereço válido	Adresse non valide	Keine gültige Adresse	Non è un indirizzo valido
+No es {} válido: {}	Not valid {}: {}	Não é {} válido: {}	{} non valide : {}	Kein gültiges {}: {}	{} non valido: {}
+No hay un guion codificado	No encoded script found	Não há um script codificado	Aucun script encodé	Kein kodiertes Skript gefunden	Nessuno script codificato
+No se pudo descifrar: revisa la clave	Could not decrypt: check the key	Não foi possível descriptografar: revise a chave	Déchiffrement impossible : vérifiez la clé	Entschlüsseln fehlgeschlagen: Schlüssel prüfen	Impossibile decifrare: controlla la chiave
+No se pueden mezclar mayúsculas y minúsculas	Upper and lower case cannot be mixed	Não se pode misturar maiúsculas e minúsculas	Majuscules et minuscules ne peuvent pas être mélangées	Groß- und Kleinschreibung nicht mischen	Non si possono mescolare maiuscole e minuscole
+Número no válido: {}	Invalid number: {}	Número inválido: {}	Nombre non valide : {}	Ungültige Zahl: {}	Numero non valido: {}
+Referencia AMF3 no válida	Invalid AMF3 reference	Referência AMF3 inválida	Référence AMF3 non valide	Ungültige AMF3-Referenz	Riferimento AMF3 non valido
+Se esperaba «{}» en la posición {}	Expected “{}” at position {}	Esperava-se “{}” na posição {}	« {} » attendu à la position {}	„{}“ an Position {} erwartet	Atteso «{}» alla posizione {}
+Sin relleno, la entrada debe ser múltiplo de {} bytes	Without padding, the input must be a multiple of {} bytes	Sem preenchimento, a entrada deve ser múltiplo de {} bytes	Sans remplissage, l'entrée doit être un multiple de {} octets	Ohne Auffüllung muss die Eingabe ein Vielfaches von {} Bytes sein	Senza riempimento, l'input deve essere multiplo di {} byte
+Sobra texto al final	Extra text at the end	Sobra texto no final	Texte en trop à la fin	Überflüssiger Text am Ende	Testo in eccesso alla fine
+Sobran {} bytes al final	{} extra bytes at the end	Sobram {} bytes no final	{} octets en trop à la fin	{} überflüssige Bytes am Ende	{} byte in eccesso alla fine
+Solo admite caracteres de un byte	Only single-byte characters are allowed	Só admite caracteres de um byte	Caractères d'un octet uniquement	Nur Ein-Byte-Zeichen erlaubt	Ammette solo caratteri di un byte
+Solo se admiten HS256, HS384, HS512 y None	Only HS256, HS384, HS512 and None are supported	Só HS256, HS384, HS512 e None são suportados	Seuls HS256, HS384, HS512 et None sont pris en charge	Nur HS256, HS384, HS512 und None werden unterstützt	Sono supportati solo HS256, HS384, HS512 e None
+Tamaño de bloque no válido: {}	Invalid block size: {}	Tamanho de bloco inválido: {}	Taille de bloc non valide : {}	Ungültige Blockgröße: {}	Dimensione di blocco non valida: {}
+Texto con longitud no válida	Text with an invalid length	Texto com comprimento inválido	Texte de longueur non valide	Text mit ungültiger Länge	Testo di lunghezza non valida
+Tipo AMF0 desconocido: {}	Unknown AMF0 type: {}	Tipo AMF0 desconhecido: {}	Type AMF0 inconnu : {}	Unbekannter AMF0-Typ: {}	Tipo AMF0 sconosciuto: {}
+Tipo AMF3 desconocido: {}	Unknown AMF3 type: {}	Tipo AMF3 desconhecido: {}	Type AMF3 inconnu : {}	Unbekannter AMF3-Typ: {}	Tipo AMF3 sconosciuto: {}
+Tipo Avro desconocido: {}	Unknown Avro type: {}	Tipo Avro desconhecido: {}	Type Avro inconnu : {}	Unbekannter Avro-Typ: {}	Tipo Avro sconosciuto: {}
+Tipo BSON no admitido: {}	Unsupported BSON type: {}	Tipo BSON não suportado: {}	Type BSON non pris en charge : {}	BSON-Typ nicht unterstützt: {}	Tipo BSON non supportato: {}
+Tipo PHP desconocido: {}	Unknown PHP type: {}	Tipo PHP desconhecido: {}	Type PHP inconnu : {}	Unbekannter PHP-Typ: {}	Tipo PHP sconosciuto: {}
+Tipo desconocido {} en la posición {}	Unknown type {} at position {}	Tipo desconhecido {} na posição {}	Type inconnu {} à la position {}	Unbekannter Typ {} an Position {}	Tipo sconosciuto {} alla posizione {}
+Tipo desconocido: {}	Unknown type: {}	Tipo desconhecido: {}	Type inconnu : {}	Unbekannter Typ: {}	Tipo sconosciuto: {}
+Todos los números deben estar entre 1 y 26	All numbers must be between 1 and 26	Todos os números devem estar entre 1 e 26	Tous les nombres doivent être entre 1 et 26	Alle Zahlen müssen zwischen 1 und 26 liegen	Tutti i numeri devono essere tra 1 e 26
+Un JWT tiene tres partes separadas por puntos	A JWT has three parts separated by dots	Um JWT tem três partes separadas por pontos	Un JWT a trois parties séparées par des points	Ein JWT hat drei durch Punkte getrennte Teile	Un JWT ha tre parti separate da punti
+Un elemento ASN.1 se sale de su contenedor	An ASN.1 element runs past its container	Um elemento ASN.1 sai do seu contêiner	Un élément ASN.1 dépasse son conteneur	Ein ASN.1-Element ragt über seinen Container hinaus	Un elemento ASN.1 esce dal suo contenitore
+Un nombre NetBIOS tiene 16 caracteres como máximo	A NetBIOS name has at most 16 characters	Um nome NetBIOS tem no máximo 16 caracteres	Un nom NetBIOS a 16 caractères au plus	Ein NetBIOS-Name hat höchstens 16 Zeichen	Un nome NetBIOS ha al massimo 16 caratteri
+Una sesión de Flask tiene tres partes: datos, fecha y firma	A Flask session has three parts: data, date and signature	Uma sessão Flask tem três partes: dados, data e assinatura	Une session Flask a trois parties : données, date et signature	Eine Flask-Session hat drei Teile: Daten, Datum und Signatur	Una sessione Flask ha tre parti: dati, data e firma
+Unión no válida	Invalid union	União inválida	Union non valide	Ungültige Union	Unione non valida
+{} no es un carácter de Base92	{} is not a Base92 character	{} não é um caractere de Base92	{} n'est pas un caractère Base92	{} ist kein Base92-Zeichen	{} non è un carattere Base92
+{} no pertenece a este esquema	{} does not belong to this scheme	{} não pertence a este esquema	{} n'appartient pas à ce schéma	{} gehört nicht zu diesem Schema	{} non appartiene a questo schema
+No se pudo descifrar: revisa la clave, el IV y el modo	Could not decrypt: check the key, IV and mode	Não foi possível descriptografar: revise a chave, o IV e o modo	Déchiffrement impossible : vérifiez clé, IV et mode	Entschlüsseln fehlgeschlagen: Schlüssel, IV und Modus prüfen	Impossibile decifrare: controlla chiave, IV e modalità
+Punycode no válido	Invalid Punycode	Punycode inválido	Punycode non valide	Ungültiges Punycode	Punycode non valido
+No es un Zip válido	Not a valid Zip	Não é um Zip válido	Zip non valide	Kein gültiges Zip	Zip non valido
+Contraseña incorrecta	Wrong password	Senha incorreta	Mot de passe erroné	Falsches Passwort	Password errata
+El CRC no coincide	The CRC does not match	O CRC não coincide	Le CRC ne correspond pas	Der CRC passt nicht	Il CRC non coincide
+Los datos LZString no son válidos	The LZString data is not valid	Os dados LZString não são válidos	Les données LZString ne sont pas valides	Die LZString-Daten sind ungültig	I dati LZString non sono validi
+El texto Rison no es válido	The Rison text is not valid	O texto Rison não é válido	Texte Rison non valide	Ungültiger Rison-Text	Il testo Rison non è valido
+Nmap: solo hosts activos	Nmap: live hosts only	Nmap: só hosts ativos	Nmap : hôtes actifs seulement	Nmap: nur aktive Hosts	Nmap: solo host attivi
+Nmap: scripts de vulnerabilidades	Nmap: vulnerability scripts	Nmap: scripts de vulnerabilidades	Nmap : scripts de vulnérabilités	Nmap: Schwachstellen-Skripte	Nmap: script di vulnerabilità
+Nmap: puertos abiertos en una línea	Nmap: open ports on one line	Nmap: portas abertas em uma linha	Nmap : ports ouverts sur une ligne	Nmap: offene Ports in einer Zeile	Nmap: porte aperte su una riga
+Nmap: puertos TCP completos	Nmap: all TCP ports	Nmap: todas as portas TCP	Nmap : tous les ports TCP	Nmap: alle TCP-Ports	Nmap: tutte le porte TCP
+Nmap: servicios y scripts por defecto	Nmap: services and default scripts	Nmap: serviços e scripts padrão	Nmap : services et scripts par défaut	Nmap: Dienste und Standardskripte	Nmap: servizi e script predefiniti
+Nmap: UDP más comunes	Nmap: most common UDP ports	Nmap: UDP mais comuns	Nmap : UDP les plus courants	Nmap: häufigste UDP-Ports	Nmap: UDP più comuni
+Subfinder: subdominios	Subfinder: subdomains	Subfinder: subdomínios	Subfinder : sous-domaines	Subfinder: Subdomains	Subfinder: sottodomini
+httpx: hosts web activos	httpx: live web hosts	httpx: hosts web ativos	httpx : hôtes web actifs	httpx: aktive Webhosts	httpx: host web attivi
+Certificados: subdominios en crt.sh	Certificates: subdomains in crt.sh	Certificados: subdomínios em crt.sh	Certificats : sous-domaines sur crt.sh	Zertifikate: Subdomains in crt.sh	Certificati: sottodomini su crt.sh
+Masscan: rango completo	Masscan: whole range	Masscan: faixa completa	Masscan : plage complète	Masscan: ganzer Bereich	Masscan: intervallo completo
+RustScan: puertos y servicios	RustScan: ports and services	RustScan: portas e serviços	RustScan : ports et services	RustScan: Ports und Dienste	RustScan: porte e servizi
+Naabu: puertos de una lista	Naabu: ports for a host list	Naabu: portas de uma lista	Naabu : ports d'une liste	Naabu: Ports einer Liste	Naabu: porte di un elenco
+Amass: subdominios pasivos	Amass: passive subdomains	Amass: subdomínios passivos	Amass : sous-domaines passifs	Amass: passive Subdomains	Amass: sottodomini passivi
+Katana: rastrear el sitio	Katana: crawl the site	Katana: rastrear o site	Katana : explorer le site	Katana: Website crawlen	Katana: scansione del sito
+gau: URL históricas	gau: historical URLs	gau: URL históricas	gau : URL historiques	gau: historische URLs	gau: URL storici
+WhatWeb: tecnologías	WhatWeb: technologies	WhatWeb: tecnologias	WhatWeb : technologies	WhatWeb: Technologien	WhatWeb: tecnologie
+theHarvester: correos y hosts	theHarvester: emails and hosts	theHarvester: e-mails e hosts	theHarvester : e-mails et hôtes	theHarvester: E-Mails und Hosts	theHarvester: email e host
+Whois: datos del dominio	Whois: domain data	Whois: dados do domínio	Whois : données du domaine	Whois: Domaindaten	Whois: dati del dominio
+gowitness: capturas de una lista	gowitness: screenshots of a list	gowitness: capturas de uma lista	gowitness : captures d'une liste	gowitness: Screenshots einer Liste	gowitness: schermate di un elenco
+Shodan: buscar por dominio	Shodan: search by domain	Shodan: buscar por domínio	Shodan : recherche par domaine	Shodan: nach Domain suchen	Shodan: cerca per dominio
+DNS: todos los registros	DNS: all records	DNS: todos os registros	DNS : tous les enregistrements	DNS: alle Einträge	DNS: tutti i record
+DNS: transferencia de zona	DNS: zone transfer	DNS: transferência de zona	DNS : transfert de zone	DNS: Zonentransfer	DNS: trasferimento di zona
+DNS: SPF y DMARC	DNS: SPF and DMARC	DNS: SPF e DMARC	DNS : SPF et DMARC	DNS: SPF und DMARC	DNS: SPF e DMARC
+DNS: resolución inversa	DNS: reverse lookup	DNS: resolução reversa	DNS : résolution inverse	DNS: Rückwärtsauflösung	DNS: risoluzione inversa
+dnsx: resolver una lista	dnsx: resolve a list	dnsx: resolver uma lista	dnsx : résoudre une liste	dnsx: Liste auflösen	dnsx: risolvi un elenco
+Gobuster: subdominios por diccionario	Gobuster: subdomains by wordlist	Gobuster: subdomínios por dicionário	Gobuster : sous-domaines par dictionnaire	Gobuster: Subdomains per Wortliste	Gobuster: sottodomini da dizionario
+dnsrecon: enumeración estándar	dnsrecon: standard enumeration	dnsrecon: enumeração padrão	dnsrecon : énumération standard	dnsrecon: Standard-Enumeration	dnsrecon: enumerazione standard
+ffuf: directorios	ffuf: directories	ffuf: diretórios	ffuf : répertoires	ffuf: Verzeichnisse	ffuf: directory
+ffuf: virtual hosts	ffuf: virtual hosts	ffuf: virtual hosts	ffuf : hôtes virtuels	ffuf: virtuelle Hosts	ffuf: host virtuali
+ffuf: parámetros GET	ffuf: GET parameters	ffuf: parâmetros GET	ffuf : paramètres GET	ffuf: GET-Parameter	ffuf: parametri GET
+ffuf: valores de un POST	ffuf: POST values	ffuf: valores de um POST	ffuf : valeurs d'un POST	ffuf: POST-Werte	ffuf: valori di un POST
+ffuf: extensiones de un archivo	ffuf: file extensions	ffuf: extensões de um arquivo	ffuf : extensions d'un fichier	ffuf: Dateiendungen	ffuf: estensioni di un file
+Gobuster: directorios con extensiones	Gobuster: directories with extensions	Gobuster: diretórios com extensões	Gobuster : répertoires avec extensions	Gobuster: Verzeichnisse mit Endungen	Gobuster: directory con estensioni
+feroxbuster: recursivo	feroxbuster: recursive	feroxbuster: recursivo	feroxbuster : récursif	feroxbuster: rekursiv	feroxbuster: ricorsivo
+dirsearch: directorios	dirsearch: directories	dirsearch: diretórios	dirsearch : répertoires	dirsearch: Verzeichnisse	dirsearch: directory
+Nikto: revisión del servidor	Nikto: server review	Nikto: revisão do servidor	Nikto : examen du serveur	Nikto: Serverprüfung	Nikto: controllo del server
+Nuclei: severidad media o superior	Nuclei: medium severity or higher	Nuclei: severidade média ou superior	Nuclei : gravité moyenne ou plus	Nuclei: ab mittlerem Schweregrad	Nuclei: gravità media o superiore
+Nuclei: solo CVE	Nuclei: CVEs only	Nuclei: só CVE	Nuclei : CVE seulement	Nuclei: nur CVEs	Nuclei: solo CVE
+sqlmap: desde petición guardada	sqlmap: from a saved request	sqlmap: de uma requisição salva	sqlmap : depuis une requête enregistrée	sqlmap: aus gespeicherter Anfrage	sqlmap: da richiesta salvata
+sqlmap: URL con parámetros	sqlmap: URL with parameters	sqlmap: URL com parâmetros	sqlmap : URL avec paramètres	sqlmap: URL mit Parametern	sqlmap: URL con parametri
+sqlmap: extraer una tabla	sqlmap: dump a table	sqlmap: extrair uma tabela	sqlmap : extraire une table	sqlmap: Tabelle auslesen	sqlmap: estrai una tabella
+dalfox: XSS reflejado	dalfox: reflected XSS	dalfox: XSS refletido	dalfox : XSS réfléchi	dalfox: reflektiertes XSS	dalfox: XSS riflesso
+Arjun: parámetros ocultos	Arjun: hidden parameters	Arjun: parâmetros ocultos	Arjun : paramètres cachés	Arjun: versteckte Parameter	Arjun: parametri nascosti
+curl: cabeceras de respuesta	curl: response headers	curl: cabeçalhos de resposta	curl : en-têtes de réponse	curl: Antwort-Header	curl: header di risposta
+curl: a través de Burp	curl: through Burp	curl: através do Burp	curl : via Burp	curl: über Burp	curl: attraverso Burp
+curl: prueba de CORS	curl: CORS test	curl: teste de CORS	curl : test CORS	curl: CORS-Test	curl: test CORS
+curl: métodos permitidos	curl: allowed methods	curl: métodos permitidos	curl : méthodes autorisées	curl: erlaubte Methoden	curl: metodi consentiti
+curl: medir cada fase	curl: time each phase	curl: medir cada fase	curl : mesurer chaque phase	curl: jede Phase messen	curl: misura ogni fase
+curl: forzar la IP de un host	curl: force a host's IP	curl: forçar o IP de um host	curl : forcer l'IP d'un hôte	curl: Host-IP erzwingen	curl: forza l'IP di un host
+curl: subir un archivo	curl: upload a file	curl: enviar um arquivo	curl : envoyer un fichier	curl: Datei hochladen	curl: carica un file
+curl: petición JSON con token	curl: JSON request with token	curl: requisição JSON com token	curl : requête JSON avec jeton	curl: JSON-Anfrage mit Token	curl: richiesta JSON con token
+GraphQL: introspección	GraphQL: introspection	GraphQL: introspecção	GraphQL : introspection	GraphQL: Introspektion	GraphQL: introspezione
+git-dumper: repositorio expuesto	git-dumper: exposed repository	git-dumper: repositório exposto	git-dumper : dépôt exposé	git-dumper: offenes Repository	git-dumper: repository esposto
+jwt_tool: revisar un token	jwt_tool: test a token	jwt_tool: revisar um token	jwt_tool : tester un jeton	jwt_tool: Token prüfen	jwt_tool: controlla un token
+WPScan: plugins y usuarios	WPScan: plugins and users	WPScan: plugins e usuários	WPScan : extensions et utilisateurs	WPScan: Plugins und Benutzer	WPScan: plugin e utenti
+JoomScan: revisar Joomla	JoomScan: check Joomla	JoomScan: revisar Joomla	JoomScan : examiner Joomla	JoomScan: Joomla prüfen	JoomScan: controlla Joomla
+droopescan: revisar Drupal	droopescan: check Drupal	droopescan: revisar Drupal	droopescan : examiner Drupal	droopescan: Drupal prüfen	droopescan: controlla Drupal
+interactsh: recibir conexiones externas	interactsh: catch external callbacks	interactsh: receber conexões externas	interactsh : recevoir des connexions externes	interactsh: externe Rückrufe empfangen	interactsh: ricevi connessioni esterne
+SQLi: comprobación con comilla	SQLi: quote check	SQLi: teste com aspas	SQLi : test avec apostrophe	SQLi: Test mit Hochkomma	SQLi: verifica con apice
+SQLi: número de columnas	SQLi: number of columns	SQLi: número de colunas	SQLi : nombre de colonnes	SQLi: Anzahl der Spalten	SQLi: numero di colonne
+SQLi: UNION de prueba	SQLi: test UNION	SQLi: UNION de teste	SQLi : UNION de test	SQLi: Test-UNION	SQLi: UNION di prova
+SQLi: espera en MySQL	SQLi: delay in MySQL	SQLi: espera no MySQL	SQLi : délai MySQL	SQLi: Verzögerung in MySQL	SQLi: attesa in MySQL
+SQLi: espera en PostgreSQL	SQLi: delay in PostgreSQL	SQLi: espera no PostgreSQL	SQLi : délai PostgreSQL	SQLi: Verzögerung in PostgreSQL	SQLi: attesa in PostgreSQL
+SQLi: espera en SQL Server	SQLi: delay in SQL Server	SQLi: espera no SQL Server	SQLi : délai SQL Server	SQLi: Verzögerung in SQL Server	SQLi: attesa in SQL Server
+XSS: prueba básica	XSS: basic test	XSS: teste básico	XSS : test de base	XSS: einfacher Test	XSS: test di base
+XSS: atributo de imagen	XSS: image attribute	XSS: atributo de imagem	XSS : attribut d'image	XSS: Bildattribut	XSS: attributo di immagine
+XSS: SVG	XSS: SVG	XSS: SVG	XSS : SVG	XSS: SVG	XSS: SVG
+SSTI: detección en varios motores	SSTI: detection across engines	SSTI: detecção em vários motores	SSTI : détection multi-moteurs	SSTI: Erkennung für mehrere Engines	SSTI: rilevamento su più motori
+XXE: leer un archivo	XXE: read a file	XXE: ler um arquivo	XXE : lire un fichier	XXE: Datei lesen	XXE: leggi un file
+XXE: comprobación externa	XXE: external check	XXE: verificação externa	XXE : test externe	XXE: externer Test	XXE: verifica esterna
+LFI: ruta relativa	LFI: relative path	LFI: caminho relativo	LFI : chemin relatif	LFI: relativer Pfad	LFI: percorso relativo
+LFI: código fuente en PHP	LFI: PHP source code	LFI: código-fonte em PHP	LFI : code source PHP	LFI: PHP-Quellcode	LFI: codice sorgente PHP
+SSRF: metadatos de AWS	SSRF: AWS metadata	SSRF: metadados da AWS	SSRF : métadonnées AWS	SSRF: AWS-Metadaten	SSRF: metadati AWS
+SSRF: metadatos de Azure	SSRF: Azure metadata	SSRF: metadados do Azure	SSRF : métadonnées Azure	SSRF: Azure-Metadaten	SSRF: metadati Azure
+SSRF: metadatos de Google Cloud	SSRF: Google Cloud metadata	SSRF: metadados do Google Cloud	SSRF : métadonnées Google Cloud	SSRF: Google-Cloud-Metadaten	SSRF: metadati Google Cloud
+Comandos: separadores habituales	Commands: common separators	Comandos: separadores comuns	Commandes : séparateurs courants	Befehle: übliche Trenner	Comandi: separatori comuni
+Comandos: comprobación por DNS	Commands: check over DNS	Comandos: verificação por DNS	Commandes : test par DNS	Befehle: Test über DNS	Comandi: verifica via DNS
+CRLF: cabecera inyectada	CRLF: injected header	CRLF: cabeçalho injetado	CRLF : en-tête injecté	CRLF: eingeschleuster Header	CRLF: header iniettato
+NoSQL: saltar el acceso	NoSQL: login bypass	NoSQL: contornar o login	NoSQL : contourner la connexion	NoSQL: Login umgehen	NoSQL: aggira il login
+testssl: revisión completa	testssl: full review	testssl: revisão completa	testssl : examen complet	testssl: vollständige Prüfung	testssl: controllo completo
+OpenSSL: ver certificado	OpenSSL: view certificate	OpenSSL: ver certificado	OpenSSL : voir le certificat	OpenSSL: Zertifikat ansehen	OpenSSL: vedi certificato
+Nmap: cifrados admitidos	Nmap: supported ciphers	Nmap: cifras suportadas	Nmap : chiffrements acceptés	Nmap: unterstützte Cipher	Nmap: cifrari supportati
+sslscan: resumen	sslscan: summary	sslscan: resumo	sslscan : résumé	sslscan: Übersicht	sslscan: riepilogo
+OpenSSL: fechas del certificado	OpenSSL: certificate dates	OpenSSL: datas do certificado	OpenSSL : dates du certificat	OpenSSL: Zertifikatsdaten	OpenSSL: date del certificato
+OpenSSL: crear un certificado de prueba	OpenSSL: create a test certificate	OpenSSL: criar um certificado de teste	OpenSSL : créer un certificat de test	OpenSSL: Testzertifikat erstellen	OpenSSL: crea un certificato di prova
+Hashcat: diccionario	Hashcat: wordlist	Hashcat: dicionário	Hashcat : dictionnaire	Hashcat: Wortliste	Hashcat: dizionario
+Hashcat: diccionario con reglas	Hashcat: wordlist with rules	Hashcat: dicionário com regras	Hashcat : dictionnaire avec règles	Hashcat: Wortliste mit Regeln	Hashcat: dizionario con regole
+Hashcat: máscara de 8 caracteres	Hashcat: 8-character mask	Hashcat: máscara de 8 caracteres	Hashcat : masque de 8 caractères	Hashcat: Maske mit 8 Zeichen	Hashcat: maschera di 8 caratteri
+Hashcat: ver lo recuperado	Hashcat: show cracked	Hashcat: ver o recuperado	Hashcat : voir les résultats	Hashcat: Ergebnisse anzeigen	Hashcat: mostra i recuperati
+John: diccionario	John: wordlist	John: dicionário	John : dictionnaire	John: Wortliste	John: dizionario
+John: ver lo recuperado	John: show cracked	John: ver o recuperado	John : voir les résultats	John: Ergebnisse anzeigen	John: mostra i recuperati
+John: clave SSH protegida	John: protected SSH key	John: chave SSH protegida	John : clé SSH protégée	John: geschützter SSH-Schlüssel	John: chiave SSH protetta
+John: Zip protegido	John: protected Zip	John: Zip protegido	John : Zip protégé	John: geschütztes Zip	John: Zip protetto
+Hydra: SSH	Hydra: SSH	Hydra: SSH	Hydra : SSH	Hydra: SSH	Hydra: SSH
+Hydra: formulario web	Hydra: web form	Hydra: formulário web	Hydra : formulaire web	Hydra: Webformular	Hydra: modulo web
+CeWL: diccionario desde un sitio	CeWL: wordlist from a site	CeWL: dicionário a partir de um site	CeWL : dictionnaire depuis un site	CeWL: Wortliste aus Website	CeWL: dizionario da un sito
+Crunch: diccionario por patrón	Crunch: wordlist by pattern	Crunch: dicionário por padrão	Crunch : dictionnaire par motif	Crunch: Wortliste nach Muster	Crunch: dizionario da schema
+hashid: identificar un hash	hashid: identify a hash	hashid: identificar um hash	hashid : identifier un hash	hashid: Hash erkennen	hashid: identifica un hash
+NetExec: enumerar SMB	NetExec: enumerate SMB	NetExec: enumerar SMB	NetExec : énumérer SMB	NetExec: SMB aufzählen	NetExec: enumera SMB
+smbclient: listar recursos sin sesión	smbclient: list shares without login	smbclient: listar compartilhamentos sem sessão	smbclient : partages sans session	smbclient: Freigaben ohne Anmeldung	smbclient: condivisioni senza sessione
+ldapsearch: base del dominio	ldapsearch: domain base	ldapsearch: base do domínio	ldapsearch : base du domaine	ldapsearch: Domain-Basis	ldapsearch: base del dominio
+BloodHound: recolección remota	BloodHound: remote collection	BloodHound: coleta remota	BloodHound : collecte à distance	BloodHound: Remote-Sammlung	BloodHound: raccolta remota
+NetExec: probar credenciales en la red	NetExec: try credentials on the network	NetExec: testar credenciais na rede	NetExec : tester des identifiants	NetExec: Zugangsdaten im Netz testen	NetExec: prova credenziali in rete
+NetExec: política de contraseñas	NetExec: password policy	NetExec: política de senhas	NetExec : politique de mots de passe	NetExec: Passwortrichtlinie	NetExec: criteri password
+NetExec: equipos sin firma SMB	NetExec: hosts without SMB signing	NetExec: máquinas sem assinatura SMB	NetExec : hôtes sans signature SMB	NetExec: Hosts ohne SMB-Signatur	NetExec: host senza firma SMB
+NetExec: usuarios por RID	NetExec: users by RID	NetExec: usuários por RID	NetExec : utilisateurs par RID	NetExec: Benutzer per RID	NetExec: utenti per RID
+NetExec: WinRM	NetExec: WinRM	NetExec: WinRM	NetExec : WinRM	NetExec: WinRM	NetExec: WinRM
+NetExec: SQL Server	NetExec: SQL Server	NetExec: SQL Server	NetExec : SQL Server	NetExec: SQL Server	NetExec: SQL Server
+enum4linux-ng: enumeración completa	enum4linux-ng: full enumeration	enum4linux-ng: enumeração completa	enum4linux-ng : énumération complète	enum4linux-ng: volle Enumeration	enum4linux-ng: enumerazione completa
+smbclient: abrir un recurso	smbclient: open a share	smbclient: abrir um compartilhamento	smbclient : ouvrir un partage	smbclient: Freigabe öffnen	smbclient: apri una condivisione
+smbmap: permisos por recurso	smbmap: permissions per share	smbmap: permissões por compartilhamento	smbmap : droits par partage	smbmap: Rechte pro Freigabe	smbmap: permessi per condivisione
+rpcclient: usuarios sin sesión	rpcclient: users without login	rpcclient: usuários sem sessão	rpcclient : utilisateurs sans session	rpcclient: Benutzer ohne Anmeldung	rpcclient: utenti senza sessione
+SNMP: comunidades habituales	SNMP: common communities	SNMP: comunidades comuns	SNMP : communautés courantes	SNMP: übliche Communities	SNMP: community comuni
+SNMP: recorrer todo	SNMP: walk everything	SNMP: percorrer tudo	SNMP : tout parcourir	SNMP: alles abfragen	SNMP: percorri tutto
+NFS: recursos exportados	NFS: exported shares	NFS: recursos exportados	NFS : partages exportés	NFS: exportierte Freigaben	NFS: condivisioni esportate
+Responder: solo escuchar	Responder: listen only	Responder: só escutar	Responder : écoute seule	Responder: nur mithören	Responder: solo ascolto
+Responder: capturar autenticaciones	Responder: capture authentications	Responder: capturar autenticações	Responder : capturer les authentifications	Responder: Anmeldungen abfangen	Responder: cattura autenticazioni
+xfreerdp: escritorio remoto	xfreerdp: remote desktop	xfreerdp: área de trabalho remota	xfreerdp : bureau à distance	xfreerdp: Remotedesktop	xfreerdp: desktop remoto
+evil-winrm: consola remota	evil-winrm: remote console	evil-winrm: console remoto	evil-winrm : console distante	evil-winrm: Remote-Konsole	evil-winrm: console remota
+MySQL: conectar	MySQL: connect	MySQL: conectar	MySQL : se connecter	MySQL: verbinden	MySQL: connetti
+Redis: información del servidor	Redis: server information	Redis: informações do servidor	Redis : informations du serveur	Redis: Serverinformationen	Redis: informazioni sul server
+FTP: descarga anónima	FTP: anonymous download	FTP: download anônimo	FTP : téléchargement anonyme	FTP: anonymer Download	FTP: download anonimo
+Kerbrute: usuarios válidos	Kerbrute: valid users	Kerbrute: usuários válidos	Kerbrute : utilisateurs valides	Kerbrute: gültige Benutzer	Kerbrute: utenti validi
+Kerbrute: una contraseña contra varios usuarios	Kerbrute: one password, many users	Kerbrute: uma senha contra vários usuários	Kerbrute : un mot de passe, plusieurs utilisateurs	Kerbrute: ein Passwort, viele Benutzer	Kerbrute: una password su più utenti
+Impacket: AS-REP roasting	Impacket: AS-REP roasting	Impacket: AS-REP roasting	Impacket : AS-REP roasting	Impacket: AS-REP-Roasting	Impacket: AS-REP roasting
+Impacket: Kerberoasting	Impacket: Kerberoasting	Impacket: Kerberoasting	Impacket : Kerberoasting	Impacket: Kerberoasting	Impacket: Kerberoasting
+Impacket: secretsdump	Impacket: secretsdump	Impacket: secretsdump	Impacket : secretsdump	Impacket: secretsdump	Impacket: secretsdump
+Impacket: psexec	Impacket: psexec	Impacket: psexec	Impacket : psexec	Impacket: psexec	Impacket: psexec
+Impacket: wmiexec con hash	Impacket: wmiexec with hash	Impacket: wmiexec com hash	Impacket : wmiexec avec hash	Impacket: wmiexec mit Hash	Impacket: wmiexec con hash
+Impacket: pedir un TGT	Impacket: request a TGT	Impacket: pedir um TGT	Impacket : demander un TGT	Impacket: TGT anfordern	Impacket: richiedi un TGT
+Impacket: ntlmrelayx	Impacket: ntlmrelayx	Impacket: ntlmrelayx	Impacket : ntlmrelayx	Impacket: ntlmrelayx	Impacket: ntlmrelayx
+ldapdomaindump: volcado del directorio	ldapdomaindump: directory dump	ldapdomaindump: extração do diretório	ldapdomaindump : export de l'annuaire	ldapdomaindump: Verzeichnis auslesen	ldapdomaindump: dump della directory
+ldapsearch: usuarios con SPN	ldapsearch: users with SPN	ldapsearch: usuários com SPN	ldapsearch : utilisateurs avec SPN	ldapsearch: Benutzer mit SPN	ldapsearch: utenti con SPN
+Certipy: plantillas vulnerables	Certipy: vulnerable templates	Certipy: modelos vulneráveis	Certipy : modèles vulnérables	Certipy: verwundbare Vorlagen	Certipy: modelli vulnerabili
+bloodyAD: atributos con permiso de escritura	bloodyAD: writable attributes	bloodyAD: atributos com permissão de escrita	bloodyAD : attributs modifiables	bloodyAD: beschreibbare Attribute	bloodyAD: attributi scrivibili
+PowerView: cuentas de administración	PowerView: admin accounts	PowerView: contas de administração	PowerView : comptes d'administration	PowerView: Admin-Konten	PowerView: account di amministrazione
+nltest: controladores de dominio	nltest: domain controllers	nltest: controladores de domínio	nltest : contrôleurs de domaine	nltest: Domänencontroller	nltest: controller di dominio
+Sistema: versión y usuario	System: version and user	Sistema: versão e usuário	Système : version et utilisateur	System: Version und Benutzer	Sistema: versione e utente
+sudo: permisos del usuario	sudo: user permissions	sudo: permissões do usuário	sudo : droits de l'utilisateur	sudo: Rechte des Benutzers	sudo: permessi dell'utente
+SUID: binarios con el bit activo	SUID: binaries with the bit set	SUID: binários com o bit ativo	SUID : binaires avec le bit actif	SUID: Dateien mit gesetztem Bit	SUID: binari con il bit attivo
+Capabilities: binarios con privilegios	Capabilities: privileged binaries	Capabilities: binários com privilégios	Capabilities : binaires privilégiés	Capabilities: privilegierte Dateien	Capabilities: binari con privilegi
+Archivos: con permiso de escritura	Files: writable	Arquivos: com permissão de escrita	Fichiers : modifiables	Dateien: beschreibbar	File: scrivibili
+Cron: tareas programadas	Cron: scheduled tasks	Cron: tarefas agendadas	Cron : tâches planifiées	Cron: geplante Aufgaben	Cron: attività pianificate
+Puertos: a la escucha	Ports: listening	Portas: em escuta	Ports : en écoute	Ports: lauschend	Porte: in ascolto
+Procesos: de otros usuarios	Processes: from other users	Processos: de outros usuários	Processus : d'autres utilisateurs	Prozesse: anderer Benutzer	Processi: di altri utenti
+Credenciales: buscar en archivos	Credentials: search files	Credenciais: buscar em arquivos	Identifiants : chercher dans les fichiers	Zugangsdaten: Dateien durchsuchen	Credenziali: cerca nei file
+LinPEAS: enumeración local	LinPEAS: local enumeration	LinPEAS: enumeração local	LinPEAS : énumération locale	LinPEAS: lokale Enumeration	LinPEAS: enumerazione locale
+pspy: procesos en tiempo real	pspy: live processes	pspy: processos em tempo real	pspy : processus en direct	pspy: Prozesse in Echtzeit	pspy: processi in tempo reale
+Shell: mejorar a TTY	Shell: upgrade to TTY	Shell: melhorar para TTY	Shell : passer en TTY	Shell: zu TTY aufwerten	Shell: passa a TTY
+Shell: tamaño y colores	Shell: size and colors	Shell: tamanho e cores	Shell : taille et couleurs	Shell: Größe und Farben	Shell: dimensioni e colori
+Shell: terminal en modo raw	Shell: raw terminal mode	Shell: terminal em modo raw	Shell : terminal en mode raw	Shell: Terminal im Raw-Modus	Shell: terminale in modalità raw
+Sistema: resumen	System: summary	Sistema: resumo	Système : résumé	System: Übersicht	Sistema: riepilogo
+Usuario: privilegios y grupos	User: privileges and groups	Usuário: privilégios e grupos	Utilisateur : privilèges et groupes	Benutzer: Rechte und Gruppen	Utente: privilegi e gruppi
+Usuarios: administradores locales	Users: local administrators	Usuários: administradores locais	Utilisateurs : administrateurs locaux	Benutzer: lokale Administratoren	Utenti: amministratori locali
+Red: conexiones y procesos	Network: connections and processes	Rede: conexões e processos	Réseau : connexions et processus	Netz: Verbindungen und Prozesse	Rete: connessioni e processi
+Servicios: rutas sin comillas	Services: unquoted paths	Serviços: caminhos sem aspas	Services : chemins sans guillemets	Dienste: Pfade ohne Anführungszeichen	Servizi: percorsi senza virgolette
+Servicios: permisos de uno	Services: permissions of one	Serviços: permissões de um	Services : droits d'un service	Dienste: Rechte eines Dienstes	Servizi: permessi di uno
+Registro: instalar siempre con privilegios	Registry: always install elevated	Registro: instalar sempre com privilégios	Registre : toujours installer avec privilèges	Registry: immer mit Rechten installieren	Registro: installa sempre con privilegi
+Credenciales: guardadas en Windows	Credentials: saved in Windows	Credenciais: salvas no Windows	Identifiants : enregistrés dans Windows	Zugangsdaten: in Windows gespeichert	Credenziali: salvate in Windows
+Tareas: programadas con detalle	Tasks: scheduled, in detail	Tarefas: agendadas com detalhe	Tâches : planifiées, en détail	Aufgaben: geplant, im Detail	Attività: pianificate in dettaglio
+Parches: instalados	Patches: installed	Patches: instalados	Correctifs : installés	Patches: installiert	Patch: installate
+PowerShell: historial de consola	PowerShell: console history	PowerShell: histórico do console	PowerShell : historique de la console	PowerShell: Konsolenverlauf	PowerShell: cronologia della console
+Wi-Fi: claves guardadas	Wi-Fi: saved keys	Wi-Fi: senhas salvas	Wi-Fi : clés enregistrées	WLAN: gespeicherte Schlüssel	Wi-Fi: chiavi salvate
+WinPEAS: enumeración local	WinPEAS: local enumeration	WinPEAS: enumeração local	WinPEAS : énumération locale	WinPEAS: lokale Enumeration	WinPEAS: enumerazione locale
+Python: servidor con subida	Python: server with upload	Python: servidor com envio	Python : serveur avec envoi	Python: Server mit Upload	Python: server con upload
+Descargar con curl	Download with curl	Baixar com curl	Télécharger avec curl	Mit curl laden	Scarica con curl
+Descargar con wget	Download with wget	Baixar com wget	Télécharger avec wget	Mit wget laden	Scarica con wget
+Descargar con PowerShell	Download with PowerShell	Baixar com PowerShell	Télécharger avec PowerShell	Mit PowerShell laden	Scarica con PowerShell
+Impacket: servidor SMB	Impacket: SMB server	Impacket: servidor SMB	Impacket : serveur SMB	Impacket: SMB-Server	Impacket: server SMB
+Copiar desde SMB	Copy from SMB	Copiar do SMB	Copier depuis SMB	Von SMB kopieren	Copia da SMB
+netcat: recibir un archivo	netcat: receive a file	netcat: receber um arquivo	netcat : recevoir un fichier	netcat: Datei empfangen	netcat: ricevi un file
+netcat: enviar un archivo	netcat: send a file	netcat: enviar um arquivo	netcat : envoyer un fichier	netcat: Datei senden	netcat: invia un file
+SCP: traer un archivo	SCP: fetch a file	SCP: trazer um arquivo	SCP : récupérer un fichier	SCP: Datei holen	SCP: recupera un file
+rsync: copiar una carpeta	rsync: copy a folder	rsync: copiar uma pasta	rsync : copier un dossier	rsync: Ordner kopieren	rsync: copia una cartella
+SSH: túnel SOCKS	SSH: SOCKS tunnel	SSH: túnel SOCKS	SSH : tunnel SOCKS	SSH: SOCKS-Tunnel	SSH: tunnel SOCKS
+SSH: reenviar un puerto local	SSH: forward a local port	SSH: redirecionar uma porta local	SSH : rediriger un port local	SSH: lokalen Port weiterleiten	SSH: inoltra una porta locale
+SSH: reenviar un puerto remoto	SSH: forward a remote port	SSH: redirecionar uma porta remota	SSH : rediriger un port distant	SSH: entfernten Port weiterleiten	SSH: inoltra una porta remota
+SSH: saltar por otro equipo	SSH: jump through another host	SSH: saltar por outra máquina	SSH : rebondir par une autre machine	SSH: über anderen Host springen	SSH: passa da un altro host
+Chisel: servidor	Chisel: server	Chisel: servidor	Chisel : serveur	Chisel: Server	Chisel: server
+Chisel: cliente SOCKS inverso	Chisel: reverse SOCKS client	Chisel: cliente SOCKS reverso	Chisel : client SOCKS inversé	Chisel: Reverse-SOCKS-Client	Chisel: client SOCKS inverso
+Ligolo-ng: proxy	Ligolo-ng: proxy	Ligolo-ng: proxy	Ligolo-ng : proxy	Ligolo-ng: Proxy	Ligolo-ng: proxy
+Ligolo-ng: agente	Ligolo-ng: agent	Ligolo-ng: agente	Ligolo-ng : agent	Ligolo-ng: Agent	Ligolo-ng: agente
+sshuttle: red completa	sshuttle: whole network	sshuttle: rede completa	sshuttle : réseau complet	sshuttle: ganzes Netz	sshuttle: rete completa
+proxychains: Nmap por SOCKS	proxychains: Nmap over SOCKS	proxychains: Nmap por SOCKS	proxychains : Nmap via SOCKS	proxychains: Nmap über SOCKS	proxychains: Nmap via SOCKS
+socat: reenviar un puerto	socat: forward a port	socat: redirecionar uma porta	socat : rediriger un port	socat: Port weiterleiten	socat: inoltra una porta
+netsh: reenviar un puerto	netsh: forward a port	netsh: redirecionar uma porta	netsh : rediriger un port	netsh: Port weiterleiten	netsh: inoltra una porta
+AWS: identidad actual	AWS: current identity	AWS: identidade atual	AWS : identité actuelle	AWS: aktuelle Identität	AWS: identità attuale
+AWS: listar un bucket sin credenciales	AWS: list a bucket without credentials	AWS: listar um bucket sem credenciais	AWS : lister un bucket sans identifiants	AWS: Bucket ohne Zugangsdaten listen	AWS: elenca un bucket senza credenziali
+AWS: permisos del usuario	AWS: user permissions	AWS: permissões do usuário	AWS : droits de l'utilisateur	AWS: Rechte des Benutzers	AWS: permessi dell'utente
+Azure: cuenta y suscripciones	Azure: account and subscriptions	Azure: conta e assinaturas	Azure : compte et abonnements	Azure: Konto und Abonnements	Azure: account e sottoscrizioni
+Azure: recursos visibles	Azure: visible resources	Azure: recursos visíveis	Azure : ressources visibles	Azure: sichtbare Ressourcen	Azure: risorse visibili
+Google Cloud: identidad y proyectos	Google Cloud: identity and projects	Google Cloud: identidade e projetos	Google Cloud : identité et projets	Google Cloud: Identität und Projekte	Google Cloud: identità e progetti
+ScoutSuite: auditoría de AWS	ScoutSuite: AWS audit	ScoutSuite: auditoria da AWS	ScoutSuite : audit AWS	ScoutSuite: AWS-Audit	ScoutSuite: audit di AWS
+Prowler: auditoría de AWS	Prowler: AWS audit	Prowler: auditoria da AWS	Prowler : audit AWS	Prowler: AWS-Audit	Prowler: audit di AWS
+kubectl: qué puedo hacer	kubectl: what can I do	kubectl: o que posso fazer	kubectl : ce que je peux faire	kubectl: was darf ich	kubectl: cosa posso fare
+kubectl: secretos de todos los espacios	kubectl: secrets in all namespaces	kubectl: segredos de todos os namespaces	kubectl : secrets de tous les espaces	kubectl: Secrets aller Namespaces	kubectl: secret di tutti i namespace
+Trivy: vulnerabilidades de una imagen	Trivy: image vulnerabilities	Trivy: vulnerabilidades de uma imagem	Trivy : vulnérabilités d'une image	Trivy: Schwachstellen eines Images	Trivy: vulnerabilità di un'immagine
+Docker: contenedores y montajes	Docker: containers and mounts	Docker: contêineres e montagens	Docker : conteneurs et montages	Docker: Container und Mounts	Docker: container e mount
+adb: paquetes instalados	adb: installed packages	adb: pacotes instalados	adb : paquets installés	adb: installierte Pakete	adb: pacchetti installati
+adb: extraer un APK	adb: extract an APK	adb: extrair um APK	adb : extraire un APK	adb: APK extrahieren	adb: estrai un APK
+adb: proxy hacia Burp	adb: proxy to Burp	adb: proxy para o Burp	adb : proxy vers Burp	adb: Proxy zu Burp	adb: proxy verso Burp
+adb: quitar el proxy	adb: remove the proxy	adb: remover o proxy	adb : retirer le proxy	adb: Proxy entfernen	adb: rimuovi il proxy
+adb: registro de una app	adb: log of an app	adb: log de um app	adb : journal d'une app	adb: Log einer App	adb: log di un'app
+apktool: desempaquetar	apktool: unpack	apktool: desempacotar	apktool : décompresser	apktool: entpacken	apktool: spacchetta
+jadx: decompilar	jadx: decompile	jadx: descompilar	jadx : décompiler	jadx: dekompilieren	jadx: decompila
+Frida: procesos del dispositivo	Frida: device processes	Frida: processos do dispositivo	Frida : processus de l'appareil	Frida: Prozesse des Geräts	Frida: processi del dispositivo
+objection: explorar una app	objection: explore an app	objection: explorar um app	objection : explorer une app	objection: App untersuchen	objection: esplora un'app
+apksigner: verificar la firma	apksigner: verify the signature	apksigner: verificar a assinatura	apksigner : vérifier la signature	apksigner: Signatur prüfen	apksigner: verifica la firma
+airmon-ng: modo monitor	airmon-ng: monitor mode	airmon-ng: modo monitor	airmon-ng : mode moniteur	airmon-ng: Monitormodus	airmon-ng: modalità monitor
+airodump-ng: ver redes	airodump-ng: view networks	airodump-ng: ver redes	airodump-ng : voir les réseaux	airodump-ng: Netze anzeigen	airodump-ng: vedi le reti
+airodump-ng: capturar un handshake	airodump-ng: capture a handshake	airodump-ng: capturar um handshake	airodump-ng : capturer un handshake	airodump-ng: Handshake aufzeichnen	airodump-ng: cattura un handshake
+hcxpcapngtool: pasar a Hashcat	hcxpcapngtool: convert for Hashcat	hcxpcapngtool: passar para Hashcat	hcxpcapngtool : convertir pour Hashcat	hcxpcapngtool: für Hashcat umwandeln	hcxpcapngtool: converti per Hashcat
+Hashcat: WPA2	Hashcat: WPA2	Hashcat: WPA2	Hashcat : WPA2	Hashcat: WPA2	Hashcat: WPA2
+Servidor HTTP temporal	Temporary HTTP server	Servidor HTTP temporário	Serveur HTTP temporaire	Temporärer HTTP-Server	Server HTTP temporaneo
+Escucha con netcat	netcat listener	Escuta com netcat	Écoute avec netcat	netcat-Listener	Ascolto con netcat
+Hash SHA-256 de evidencias	SHA-256 hash of evidence	Hash SHA-256 de evidências	Hash SHA-256 des preuves	SHA-256-Hash der Beweise	Hash SHA-256 delle prove
+tcpdump: capturar un host	tcpdump: capture one host	tcpdump: capturar um host	tcpdump : capturer un hôte	tcpdump: einen Host mitschneiden	tcpdump: cattura un host
+tshark: peticiones HTTP	tshark: HTTP requests	tshark: requisições HTTP	tshark : requêtes HTTP	tshark: HTTP-Anfragen	tshark: richieste HTTP
+SSH: crear una clave	SSH: create a key	SSH: criar uma chave	SSH : créer une clé	SSH: Schlüssel erstellen	SSH: crea una chiave
+SearchSploit: buscar un programa	SearchSploit: search a program	SearchSploit: buscar um programa	SearchSploit : chercher un programme	SearchSploit: Programm suchen	SearchSploit: cerca un programma
+Binwalk: extraer un firmware	Binwalk: extract a firmware	Binwalk: extrair um firmware	Binwalk : extraire un firmware	Binwalk: Firmware entpacken	Binwalk: estrai un firmware
+ExifTool: metadatos	ExifTool: metadata	ExifTool: metadados	ExifTool : métadonnées	ExifTool: Metadaten	ExifTool: metadati
+Metasploit: buscar un módulo	Metasploit: search a module	Metasploit: buscar um módulo	Metasploit : chercher un module	Metasploit: Modul suchen	Metasploit: cerca un modulo
+tmux: sesión con registro	tmux: session with log	tmux: sessão com log	tmux : session avec journal	tmux: Sitzung mit Log	tmux: sessione con log
+script: grabar la terminal	script: record the terminal	script: gravar o terminal	script : enregistrer le terminal	script: Terminal aufzeichnen	script: registra il terminale
+jq: aplanar un JSON	jq: flatten a JSON	jq: achatar um JSON	jq : aplatir un JSON	jq: JSON abflachen	jq: appiattisci un JSON
+Escuchar en el objetivo: nc -e	Listen on the target: nc -e	Escutar no alvo: nc -e	Écouter sur la cible : nc -e	Auf dem Ziel lauschen: nc -e	Ascolta sul bersaglio: nc -e
+Escuchar en el objetivo: nc mkfifo	Listen on the target: nc mkfifo	Escutar no alvo: nc mkfifo	Écouter sur la cible : nc mkfifo	Auf dem Ziel lauschen: nc mkfifo	Ascolta sul bersaglio: nc mkfifo
+Escuchar en el objetivo: socat TTY	Listen on the target: socat TTY	Escutar no alvo: socat TTY	Écouter sur la cible : socat TTY	Auf dem Ziel lauschen: socat TTY	Ascolta sul bersaglio: socat TTY
+Escuchar en el objetivo: Python 3	Listen on the target: Python 3	Escutar no alvo: Python 3	Écouter sur la cible : Python 3	Auf dem Ziel lauschen: Python 3	Ascolta sul bersaglio: Python 3
+Conectar a una shell que escucha	Connect to a listening shell	Conectar a uma shell em escuta	Se connecter à un shell en écoute	Mit lauschender Shell verbinden	Connettiti a una shell in ascolto
+nc con historial de teclas	nc with key history	nc com histórico de teclas	nc avec historique	nc mit Eingabeverlauf	nc con cronologia dei tasti
+ncat	ncat	ncat	ncat	ncat	ncat
+ncat con TLS	ncat with TLS	ncat com TLS	ncat avec TLS	ncat mit TLS	ncat con TLS
+ncat por UDP	ncat over UDP	ncat por UDP	ncat en UDP	ncat über UDP	ncat via UDP
+OpenSSL con certificado propio	OpenSSL with its own certificate	OpenSSL com certificado próprio	OpenSSL avec certificat local	OpenSSL mit eigenem Zertifikat	OpenSSL con certificato proprio
+socat simple	simple socat	socat simples	socat simple	einfaches socat	socat semplice
+socat con TTY completa	socat with full TTY	socat com TTY completa	socat avec TTY complet	socat mit vollem TTY	socat con TTY completa
+rustcat	rustcat	rustcat	rustcat	rustcat	rustcat
+pwncat-cs	pwncat-cs	pwncat-cs	pwncat-cs	pwncat-cs	pwncat-cs
+Penelope	Penelope	Penelope	Penelope	Penelope	Penelope
+ConPtyShell	ConPtyShell	ConPtyShell	ConPtyShell	ConPtyShell	ConPtyShell
+PowerCat	PowerCat	PowerCat	PowerCat	PowerCat	PowerCat
+Metasploit: multi/handler	Metasploit: multi/handler	Metasploit: multi/handler	Metasploit : multi/handler	Metasploit: multi/handler	Metasploit: multi/handler
+Linux x64: shell ELF	Linux x64: ELF shell	Linux x64: shell ELF	Linux x64 : shell ELF	Linux x64: ELF-Shell	Linux x64: shell ELF
+Linux x64: Meterpreter ELF	Linux x64: Meterpreter ELF	Linux x64: Meterpreter ELF	Linux x64 : Meterpreter ELF	Linux x64: Meterpreter ELF	Linux x64: Meterpreter ELF
+Windows x64: shell EXE	Windows x64: EXE shell	Windows x64: shell EXE	Windows x64 : shell EXE	Windows x64: EXE-Shell	Windows x64: shell EXE
+Windows x64: Meterpreter EXE	Windows x64: Meterpreter EXE	Windows x64: Meterpreter EXE	Windows x64 : Meterpreter EXE	Windows x64: Meterpreter EXE	Windows x64: Meterpreter EXE
+Windows x64: Meterpreter HTTPS	Windows x64: Meterpreter HTTPS	Windows x64: Meterpreter HTTPS	Windows x64 : Meterpreter HTTPS	Windows x64: Meterpreter HTTPS	Windows x64: Meterpreter HTTPS
+Windows x64: biblioteca DLL	Windows x64: DLL library	Windows x64: biblioteca DLL	Windows x64 : bibliothèque DLL	Windows x64: DLL-Bibliothek	Windows x64: libreria DLL
+Windows x64: instalador MSI	Windows x64: MSI installer	Windows x64: instalador MSI	Windows x64 : installeur MSI	Windows x64: MSI-Installer	Windows x64: installer MSI
+macOS x64: shell Mach-O	macOS x64: Mach-O shell	macOS x64: shell Mach-O	macOS x64 : shell Mach-O	macOS x64: Mach-O-Shell	macOS x64: shell Mach-O
+PHP: Meterpreter	PHP: Meterpreter	PHP: Meterpreter	PHP : Meterpreter	PHP: Meterpreter	PHP: Meterpreter
+Java: JSP	Java: JSP	Java: JSP	Java : JSP	Java: JSP	Java: JSP
+Java: WAR para Tomcat	Java: WAR for Tomcat	Java: WAR para Tomcat	Java : WAR pour Tomcat	Java: WAR für Tomcat	Java: WAR per Tomcat
+Windows: ASPX para IIS	Windows: ASPX for IIS	Windows: ASPX para IIS	Windows : ASPX pour IIS	Windows: ASPX für IIS	Windows: ASPX per IIS
+Android: APK	Android: APK	Android: APK	Android : APK	Android: APK	Android: APK
+Python: shell	Python: shell	Python: shell	Python : shell	Python: Shell	Python: shell
+Nmap: solo puertos web	Nmap: web ports only	Nmap: só portas web	Nmap : ports web seulement	Nmap: nur Webports	Nmap: solo porte web

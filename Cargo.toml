@@ -1,0 +1,71 @@
+[package]
+name = "navaja"
+version = "0.4.0"
+edition = "2024"
+description = "Portapapeles cifrado, paleta de comandos y decodificador para pentesters"
+license = "MIT"
+repository = "https://github.com/TomGGB/Navaja"
+publish = false
+
+[dependencies]
+eframe = { version = "0.38", default-features = false, features = ["glow", "default_fonts", "x11"] }
+# Sin esto, Ctrl+C y Ctrl+V no funcionan dentro de los campos de texto.
+egui-winit = { version = "0.38", default-features = false, features = ["clipboard"] }
+global-hotkey = "0.11"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "bmp"] }
+md4 = "0.11"
+md-5 = "0.11"
+sha1 = "0.11"
+sha2 = "0.11"
+arboard = { version = "3.7", default-features = false, features = ["wayland-data-control"] }
+chacha20poly1305 = "0.11"
+argon2 = "0.6"
+zeroize = { version = "1.9", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+toml = "1"
+base64 = "0.22"
+regex = "1"
+getrandom = "0.4"
+directories = "6"
+# Cifrados y formatos de la pestaña Decodificar.
+aes = "0.9"
+des = "0.9"
+blowfish = "0.10"
+twofish = "0.8"
+sm4 = "0.6"
+rc2 = "0.9"
+flate2 = "1.1"
+bzip2 = "0.6"
+lzma-rs = "0.3"
+lz4_flex = { version = "1", default-features = false, features = ["std", "frame"] }
+encoding_rs = "0.8"
+serde_yaml_ng = "0.10"
+unicode-normalization = "0.1"
+sys-locale = "0.3"
+
+[target.'cfg(windows)'.dependencies]
+# En Windows, el TLS del sistema; en Linux, rustls.
+ureq = { version = "3", default-features = false, features = ["native-tls"] }
+windows-sys = { version = "0.61", features = ["Win32_System_DataExchange", "Win32_Foundation", "Win32_UI_WindowsAndMessaging"] }
+# La misma versión que usa eframe, para quitar el marco que Windows dibuja en la ventana.
+winit = { version = "0.30", default-features = false }
+
+[target.'cfg(not(windows))'.dependencies]
+ureq = { version = "3", default-features = false, features = ["rustls"] }
+
+# Argon2 sin optimizar tarda segundos: se optimiza también en debug.
+[profile.dev]
+debug = "line-tables-only"
+[profile.dev.package.argon2]
+opt-level = 3
+[profile.dev.package.blake2]
+opt-level = 3
+
+[lints.clippy]
+# `chunks_exact` se lee mejor cuando el tamaño es parte del formato.
+chunks_exact_to_as_chunks = "allow"
+
+[profile.release]
+strip = true
+lto = "thin"
