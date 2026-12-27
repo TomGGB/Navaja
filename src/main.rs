@@ -19,6 +19,8 @@ mod ui;
 mod update;
 mod vault;
 mod widgets;
+#[cfg(target_os = "linux")]
+mod x11;
 
 use eframe::egui;
 use std::sync::atomic::{AtomicBool, Ordering};
@@ -33,6 +35,11 @@ fn main() -> Result<(), String> {
     update::clean();
     let (cfg, cfg_error) = config::load();
     i18n::set(&cfg.idioma);
+    #[cfg(target_os = "linux")]
+    if std::env::var_os("DISPLAY").is_none_or(|d| d.is_empty()) {
+        eprintln!("{}", i18n::tr("Navaja necesita X11. En una sesión Wayland, instala o activa XWayland."));
+        std::process::exit(1);
+    }
     let mut core = core::Core::new(cfg.clone());
     core.error = cfg_error;
     let core = Arc::new(Mutex::new(core));
@@ -88,6 +95,11 @@ fn main() -> Result<(), String> {
             let worker = std::thread::spawn(move || core::worker(shared, rx, move || ctx.request_repaint()));
             let mut app = app::App::new(&cc.egui_ctx, core, tx, worker, toggle, dir, hotkeys);
             app.tray = tray;
+            #[cfg(target_os = "linux")]
+            {
+                app.x11 = x11::window(cc);
+                app.x11.into_iter().for_each(x11::skip_taskbar);
+            }
             Ok(Box::new(app))
         }),
     )

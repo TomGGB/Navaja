@@ -2010,7 +2010,7 @@ dependencies = [
 
 [[package]]
 name = "navaja"
-version = "0.5.0"
+version = "0.5.1"
 dependencies = [
  "aes",
  "arboard",
@@ -2032,6 +2032,7 @@ dependencies = [
  "lzma-rs",
  "md-5",
  "md4",
+ "raw-window-handle",
  "rc2",
  "regex",
  "rfd",
@@ -2051,6 +2052,7 @@ dependencies = [
  "ureq",
  "windows-sys 0.61.2",
  "winit",
+ "x11rb",
  "zeroize",
 ]
 

@@ -1,6 +1,6 @@
 [package]
 name = "navaja"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 description = "Portapapeles cifrado, paleta de comandos y decodificador para pentesters"
 license = "MIT"
@@ -59,6 +59,8 @@ tray-icon = { version = "0.29", default-features = false }
 [target.'cfg(not(windows))'.dependencies]
 ureq = { version = "3", default-features = false, features = ["rustls"] }
 rfd = { version = "0.18", default-features = false, features = ["xdg-portal"] }
+raw-window-handle = "0.6"
+x11rb = "0.13"
 # Habla con el escritorio por D-Bus: no necesita GTK.
 tray-icon = { version = "0.29", default-features = false, features = ["ksni"] }
 

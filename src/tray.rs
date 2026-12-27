@@ -95,7 +95,7 @@ impl Tray {
         } else if unlocked {
             tr("Guardando lo que copias")
         } else {
-            tr("Navaja está bloqueada")
+            tr("Bloqueada")
         };
         let _ = self.icon.set_tooltip(Some(format!("Navaja: {state}")));
     }

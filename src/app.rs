@@ -22,6 +22,8 @@ use zeroize::Zeroize;
 
 const MIN_PASS: usize = 10;
 const TOAST: Duration = Duration::from_millis(2500);
+/// En X11, el propio atajo captura el teclado y quita el foco un instante antes de llegar.
+const FOCUS_GRACE: Duration = Duration::from_millis(200);
 /// Más tiempo cuando ofrece deshacer.
 const TOAST_UNDO: Duration = Duration::from_secs(6);
 
@@ -97,6 +99,10 @@ pub struct App {
     tx: Sender<Msg>,
     worker: Option<JoinHandle<()>>,
     toggle: Arc<AtomicBool>,
+    /// Desde cuándo la ventana no tiene el foco.
+    lost_focus: Option<Instant>,
+    #[cfg(target_os = "linux")]
+    pub x11: Option<u32>,
     pub dir: PathBuf,
     pub hotkeys: Hotkeys,
     pub commands: Vec<Command>,
@@ -158,6 +164,9 @@ impl App {
             tx,
             worker: Some(worker),
             toggle,
+            lost_focus: None,
+            #[cfg(target_os = "linux")]
+            x11: None,
             dir,
             hotkeys,
             commands: vec![],
@@ -223,6 +232,27 @@ impl App {
         lock(&self.core).last_use = Instant::now();
         ctx.send_viewport_cmd(VC::Visible(true));
         ctx.send_viewport_cmd(VC::Focus);
+        #[cfg(target_os = "linux")]
+        if let Some(w) = self.x11 {
+            crate::x11::skip_taskbar(w);
+        }
+    }
+
+    /// Atajo global o segunda instancia: oculta la ventana si se está usando y, si no, la trae al frente.
+    fn attend_toggle(&mut self, ctx: &egui::Context) {
+        if ctx.input(|i| i.viewport().focused.unwrap_or(true)) {
+            self.lost_focus = None;
+        } else {
+            self.lost_focus.get_or_insert_with(Instant::now);
+        }
+        if self.toggle.swap(false, Ordering::SeqCst) {
+            let in_use = self.lost_focus.is_none_or(|t| t.elapsed() < FOCUS_GRACE);
+            if self.visible && in_use {
+                self.hide(ctx);
+            } else {
+                self.show(ctx);
+            }
+        }
     }
 
     pub fn hide(&mut self, ctx: &egui::Context) {
@@ -764,14 +794,7 @@ impl App {
 impl eframe::App for App {
     // También corre con la ventana oculta, así que aquí se atiende el atajo global.
     fn logic(&mut self, ctx: &egui::Context, _: &mut eframe::Frame) {
-        if self.toggle.swap(false, Ordering::SeqCst) {
-            let focused = ctx.input(|i| i.viewport().focused.unwrap_or(true));
-            if self.visible && focused {
-                self.hide(ctx);
-            } else {
-                self.show(ctx);
-            }
-        }
+        self.attend_toggle(ctx);
         for action in self.tray.as_ref().map(Tray::take).unwrap_or_default() {
             match action {
                 Action::Open => self.show(ctx),
@@ -1011,6 +1034,35 @@ mod tests {
             all.extend(job.join().unwrap().into_iter().map(|p| format!("{code} {} {p}", size.x)));
         }
         assert!(all.is_empty(), "{} problemas:\n{}", all.len(), all.join("\n"));
+    }
+
+    #[test]
+    fn el_atajo_alterna_aunque_quite_el_foco() {
+        let ctx = egui::Context::default();
+        let core = Arc::new(std::sync::Mutex::new(Core::new(config::Config::default())));
+        let (tx, rx) = std::sync::mpsc::channel();
+        let dir = std::env::temp_dir().join(format!("navaja-foco-{}", std::process::id()));
+        std::fs::create_dir_all(&dir).unwrap();
+        let hotkeys = Hotkeys { manager: Err(String::new()), current: None };
+        let worker = std::thread::spawn(move || drop(rx));
+        let mut app = App::new(&ctx, core, tx, worker, Default::default(), dir.clone(), hotkeys);
+        let mut frame = |focused: bool, pressed: bool| {
+            let mut input = egui::RawInput::default();
+            input.viewports.entry(egui::ViewportId::ROOT).or_default().focused = Some(focused);
+            app.toggle.store(pressed, Ordering::SeqCst);
+            let mut out = ctx.run_ui(input, |ui| app.attend_toggle(ui.ctx()));
+            out.textures_delta.clear();
+            app.visible
+        };
+        assert!(frame(true, false));
+        assert!(!frame(true, true), "con foco, oculta");
+        assert!(frame(false, true), "oculta, la muestra");
+        assert!(frame(true, false));
+        assert!(!frame(false, true), "el atajo quitó el foco: aun así, oculta");
+        std::thread::sleep(FOCUS_GRACE);
+        assert!(frame(false, true));
+        assert!(frame(false, true), "detrás de otra ventana, la trae al frente");
+        let _ = std::fs::remove_dir_all(&dir);
     }
 
     fn screens(code: &str, size: egui::Vec2, shots: Option<Shots>) -> Vec<String> {
