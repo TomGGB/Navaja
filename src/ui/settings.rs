@@ -1,4 +1,5 @@
 use crate::app::App;
+use crate::autostart;
 use crate::config::Tema;
 use crate::core::lock;
 use crate::i18n::{self, LANGS, message, tr, trf};
@@ -43,6 +44,17 @@ impl App {
                     let b = egui::Button::new(theme::strong(text, 14.0).color(color)).min_size(egui::vec2(190.0, 36.0));
                     if ui.add(b).on_hover_text(tr("Cambiar")).clicked() {
                         self.recording = true;
+                    }
+                });
+                let title = tr("Abrir al iniciar sesión");
+                setting(ui, icon::POWER, title, tr("Escribes la contraseña y queda lista"), |ui| {
+                    let mut on = autostart::enabled();
+                    let before = on;
+                    widgets::switch(ui, &mut on, title);
+                    if on != before
+                        && let Err(e) = autostart::set(on)
+                    {
+                        self.message = Some(e);
                     }
                 });
                 setting(ui, icon::COPY, tr("Ocultar al copiar"), tr("Vuelves al programa donde estabas"), |ui| {

@@ -1,6 +1,7 @@
 #![cfg_attr(all(windows, not(debug_assertions)), windows_subsystem = "windows")]
 
 mod app;
+mod autostart;
 mod commands;
 mod config;
 mod core;
@@ -26,6 +27,7 @@ fn main() -> Result<(), String> {
     let instance::Role::Primary(guard, listener, token) = instance::acquire(&dir)? else {
         return Ok(());
     };
+    std::sync::LazyLock::force(&autostart::EXE);
     update::clean();
     let (cfg, cfg_error) = config::load();
     i18n::set(&cfg.idioma);

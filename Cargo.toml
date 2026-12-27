@@ -1,6 +1,6 @@
 [package]
 name = "navaja"
-version = "0.4.0"
+version = "0.4.1"
 edition = "2024"
 description = "Portapapeles cifrado, paleta de comandos y decodificador para pentesters"
 license = "MIT"
@@ -47,7 +47,7 @@ sys-locale = "0.3"
 [target.'cfg(windows)'.dependencies]
 # En Windows, el TLS del sistema; en Linux, rustls.
 ureq = { version = "3", default-features = false, features = ["native-tls"] }
-windows-sys = { version = "0.61", features = ["Win32_System_DataExchange", "Win32_Foundation", "Win32_UI_WindowsAndMessaging"] }
+windows-sys = { version = "0.61", features = ["Win32_System_DataExchange", "Win32_Foundation", "Win32_System_Registry", "Win32_UI_WindowsAndMessaging"] }
 # La misma versión que usa eframe, para quitar el marco que Windows dibuja en la ventana.
 winit = { version = "0.30", default-features = false }
 

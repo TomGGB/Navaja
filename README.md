@@ -16,7 +16,7 @@ Abre la app, crea tu contraseña maestra y sigue trabajando. **Ctrl+Shift+Espaci
 | Decodificar (Ctrl+3) | Detecta el formato solo, o eliges entre 212 operaciones de CyberChef: codificación, cifrado, compresión, red, texto, fechas y bits |
 | Herramientas (Ctrl+4) | Hash, contraseñas, subredes, fechas Unix y extracción de URL, IP y correos |
 | Proyecto (Ctrl+5) | IP, dominio, credenciales y otros datos de cada cliente |
-| Ajustes (Ctrl+6) | Atajo, caducidad de secretos, bloqueo, privacidad, tema, idioma y actualizaciones |
+| Ajustes (Ctrl+6) | Atajo, inicio con el sistema, caducidad de secretos, bloqueo, privacidad, tema, idioma y actualizaciones |
 
 | Tecla | Acción |
 |---|---|

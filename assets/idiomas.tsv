@@ -839,3 +839,6 @@ Windows: ASPX para IIS	Windows: ASPX for IIS	Windows: ASPX para IIS	Windows : AS
 Android: APK	Android: APK	Android: APK	Android : APK	Android: APK	Android: APK
 Python: shell	Python: shell	Python: shell	Python : shell	Python: Shell	Python: shell
 Nmap: solo puertos web	Nmap: web ports only	Nmap: só portas web	Nmap : ports web seulement	Nmap: nur Webports	Nmap: solo porte web
+Abrir al iniciar sesión	Open at sign-in	Abrir ao iniciar sessão	Ouvrir à la connexion	Beim Anmelden öffnen	Apri all'accesso
+Escribes la contraseña y queda lista	Enter your password and it is ready	Digite a senha e ela fica pronta	Saisissez le mot de passe et c'est prêt	Passwort eingeben und loslegen	Inserisci la password ed è pronta
+No se pudo cambiar el inicio automático: {}	Could not change automatic start: {}	Não foi possível alterar o início automático: {}	Impossible de modifier le démarrage automatique : {}	Autostart konnte nicht geändert werden: {}	Impossibile modificare l'avvio automatico: {}
