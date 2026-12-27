@@ -842,3 +842,48 @@ Nmap: solo puertos web	Nmap: web ports only	Nmap: só portas web	Nmap : ports we
 Abrir al iniciar sesión	Open at sign-in	Abrir ao iniciar sessão	Ouvrir à la connexion	Beim Anmelden öffnen	Apri all'accesso
 Escribes la contraseña y queda lista	Enter your password and it is ready	Digite a senha e ela fica pronta	Saisissez le mot de passe et c'est prêt	Passwort eingeben und loslegen	Inserisci la password ed è pronta
 No se pudo cambiar el inicio automático: {}	Could not change automatic start: {}	Não foi possível alterar o início automático: {}	Impossible de modifier le démarrage automatique : {}	Autostart konnte nicht geändert werden: {}	Impossibile modificare l'avvio automatico: {}
+Abrir Navaja	Open Navaja	Abrir Navaja	Ouvrir Navaja	Navaja öffnen	Apri Navaja
+Pausar la captura	Pause capture	Pausar a captura	Mettre la capture en pause	Aufzeichnung pausieren	Metti in pausa la cattura
+Bloquear	Lock	Bloquear	Verrouiller	Sperren	Blocca
+Salir	Quit	Sair	Quitter	Beenden	Esci
+Captura en pausa	Capture paused	Captura em pausa	Capture en pause	Aufzeichnung pausiert	Cattura in pausa
+Guardando lo que copias	Saving what you copy	Salvando o que você copia	Enregistre ce que vous copiez	Speichert, was du kopierst	Salva ciò che copi
+Captura en pausa: lo que copies no se guarda	Capture paused: what you copy is not saved	Captura em pausa: o que você copiar não é salvo	Capture en pause : ce que vous copiez n'est pas enregistré	Aufzeichnung pausiert: Kopiertes wird nicht gespeichert	Cattura in pausa: ciò che copi non viene salvato
+Reanudar	Resume	Retomar	Reprendre	Fortsetzen	Riprendi
+Importar Nmap	Import Nmap	Importar Nmap	Importer Nmap	Nmap importieren	Importa Nmap
+Leyendo…	Reading…	Lendo…	Lecture…	Wird gelesen…	Lettura…
+El escaneo no tiene hosts activos	The scan has no active hosts	A varredura não tem hosts ativos	Le scan ne contient aucun hôte actif	Der Scan enthält keine aktiven Hosts	La scansione non ha host attivi
+El escaneo estaba incompleto: se importó hasta el último host	The scan was incomplete: imported up to the last host	A varredura estava incompleta: importado até o último host	Le scan était incomplet : importé jusqu'au dernier hôte	Der Scan war unvollständig: bis zum letzten Host importiert	La scansione era incompleta: importata fino all'ultimo host
+{} objetivos nuevos y {} actualizados	{} new targets and {} updated	{} alvos novos e {} atualizados	{} nouvelles cibles et {} mises à jour	{} neue Ziele und {} aktualisiert	{} nuovi obiettivi e {} aggiornati
+IP, hosts o redes	IPs, hosts or networks	IPs, hosts ou redes	IP, hôtes ou réseaux	IPs, Hosts oder Netze	IP, host o reti
+Agregar	Add	Adicionar	Ajouter	Hinzufügen	Aggiungi
+Quitar todos	Remove all	Remover todos	Tout retirer	Alle entfernen	Rimuovi tutti
+Copiar todas las direcciones	Copy all addresses	Copiar todos os endereços	Copier toutes les adresses	Alle Adressen kopieren	Copia tutti gli indirizzi
+Este proyecto no tiene objetivos	This project has no targets	Este projeto não tem alvos	Ce projet n'a pas de cibles	Dieses Projekt hat keine Ziele	Questo progetto non ha obiettivi
+Escribe una dirección, importa un XML de Nmap o suéltalo sobre la ventana.	Type an address, import an Nmap XML or drop it on the window.	Digite um endereço, importe um XML do Nmap ou solte-o na janela.	Saisissez une adresse, importez un XML Nmap ou déposez-le sur la fenêtre.	Adresse eingeben, Nmap-XML importieren oder auf das Fenster ziehen.	Scrivi un indirizzo, importa un XML di Nmap o trascinalo sulla finestra.
+Sin puertos conocidos	No known ports	Sem portas conhecidas	Aucun port connu	Keine bekannten Ports	Nessuna porta nota
+Elige un objetivo	Choose a target	Escolha um alvo	Choisir une cible	Ziel wählen	Scegli un obiettivo
+Sus datos pasarán a los comandos.	Its data will fill the commands.	Os dados dele vão para os comandos.	Ses données rempliront les commandes.	Seine Daten füllen die Befehle.	I suoi dati riempiranno i comandi.
+Objetivos quitados	Targets removed	Alvos removidos	Cibles retirées	Ziele entfernt	Obiettivi rimossi
+1 puerto abierto	1 open port	1 porta aberta	1 port ouvert	1 offener Port	1 porta aperta
+{} puertos abiertos	{} open ports	{} portas abertas	{} ports ouverts	{} offene Ports	{} porte aperte
+Comandos para {}	Commands for {}	Comandos para {}	Commandes pour {}	Befehle für {}	Comandi per {}
+Comandos para empezar	Commands to get started	Comandos para começar	Commandes pour commencer	Befehle für den Anfang	Comandi per iniziare
+Elige un puerto para ver sus comandos	Choose a port to see its commands	Escolha uma porta para ver os comandos	Choisissez un port pour voir ses commandes	Port wählen, um Befehle zu sehen	Scegli una porta per vedere i comandi
+Datos	Data	Dados	Données	Daten	Dati
+Objetivos	Targets	Alvos	Cibles	Ziele	Obiettivi
+Editar comando	Edit command	Editar comando	Modifier la commande	Befehl bearbeiten	Modifica comando
+Podrás volver al original cuando quieras	You can go back to the original anytime	Você pode voltar ao original quando quiser	Vous pourrez revenir à l'original à tout moment	Das Original lässt sich jederzeit wiederherstellen	Potrai tornare all'originale quando vuoi
+Quitar comando	Remove command	Remover comando	Retirer la commande	Befehl entfernen	Rimuovi comando
+Comando quitado	Command removed	Comando removido	Commande retirée	Befehl entfernt	Comando rimosso
+Volver al original	Back to original	Voltar ao original	Revenir à l'original	Original wiederherstellen	Torna all'originale
+Comando restaurado	Command restored	Comando restaurado	Commande restaurée	Befehl wiederhergestellt	Comando ripristinato
+Comandos quitados	Removed commands	Comandos removidos	Commandes retirées	Entfernte Befehle	Comandi rimossi
+Quitaste {} de los que trae Navaja	You removed {} of the built-in ones	Você removeu {} dos que vêm com a Navaja	Vous en avez retiré {} parmi ceux de Navaja	{} mitgelieferte entfernt	Ne hai rimossi {} di quelli inclusi
+Restaurar	Restore	Restaurar	Restaurer	Wiederherstellen	Ripristina
+Comandos restaurados	Commands restored	Comandos restaurados	Commandes restaurées	Befehle wiederhergestellt	Comandi ripristinati
+Ya hay un comando con ese nombre	There is already a command with that name	Já existe um comando com esse nome	Une commande porte déjà ce nom	Es gibt schon einen Befehl mit diesem Namen	Esiste già un comando con quel nome
+No se pudo leer el archivo: {}	Could not read the file: {}	Não foi possível ler o arquivo: {}	Impossible de lire le fichier : {}	Datei konnte nicht gelesen werden: {}	Impossibile leggere il file: {}
+El archivo es demasiado grande	The file is too large	O arquivo é grande demais	Le fichier est trop volumineux	Die Datei ist zu groß	Il file è troppo grande
+No es un XML de Nmap. Genera uno con nmap -oX	Not an Nmap XML. Create one with nmap -oX	Não é um XML do Nmap. Gere um com nmap -oX	Ce n'est pas un XML Nmap. Créez-en un avec nmap -oX	Kein Nmap-XML. Erstelle eins mit nmap -oX	Non è un XML di Nmap. Creane uno con nmap -oX
+El XML de Nmap está dañado o no tiene hosts	The Nmap XML is damaged or has no hosts	O XML do Nmap está danificado ou não tem hosts	Le XML Nmap est endommagé ou sans hôtes	Das Nmap-XML ist beschädigt oder ohne Hosts	L'XML di Nmap è danneggiato o senza host

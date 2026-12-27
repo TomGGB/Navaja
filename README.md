@@ -12,10 +12,10 @@ Abre la app, crea tu contraseña maestra y sigue trabajando. **Ctrl+Shift+Espaci
 | Pestaña | Para qué |
 |---|---|
 | Historial (Ctrl+1) | Lo que has copiado: buscar, fijar, marcar secretos, ver decodificado |
-| Comandos (Ctrl+2) | 295 plantillas en 20 categorías, rellenadas con el proyecto: reconocimiento, web, Active Directory, nube, reverse shells, escuchas… Puedes crear las tuyas |
+| Comandos (Ctrl+2) | 295 plantillas en 20 categorías, rellenadas con el proyecto: reconocimiento, web, Active Directory, nube, reverse shells, escuchas… Puedes crear, editar y quitar |
 | Decodificar (Ctrl+3) | Detecta el formato solo, o eliges entre 212 operaciones de CyberChef: codificación, cifrado, compresión, red, texto, fechas y bits |
 | Herramientas (Ctrl+4) | Hash, contraseñas, subredes, fechas Unix y extracción de URL, IP y correos |
-| Proyecto (Ctrl+5) | IP, dominio, credenciales y otros datos de cada cliente |
+| Proyecto (Ctrl+5) | IP, dominio, credenciales y otros datos de cada cliente, y sus objetivos: hosts y puertos que puedes importar de Nmap, con los comandos que van con cada puerto |
 | Ajustes (Ctrl+6) | Atajo, inicio con el sistema, caducidad de secretos, bloqueo, privacidad, tema, idioma y actualizaciones |
 
 | Tecla | Acción |
@@ -33,6 +33,8 @@ Un clic fuera de las islas oculta la ventana. Para moverla, arrastra cualquier z
 tamaño, arrastra los bordes. Los colores salen de tu fondo de pantalla (en Linux se usa un fondo propio).
 
 Navaja **copia** los comandos, nunca los ejecuta. Los valores se insertan tal cual, sin escapar comillas.
+
+El icono de la bandeja abre Navaja, pausa la captura, la bloquea o la cierra.
 
 Idiomas: español, inglés, portugués, francés, alemán e italiano. Por defecto usa el del sistema.
 

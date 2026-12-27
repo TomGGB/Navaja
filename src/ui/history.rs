@@ -126,7 +126,7 @@ impl App {
             ui,
             0.52,
             |ui| {
-                let (clicked, double) = widgets::list(ui, &rows, selected, scroll);
+                let (clicked, double) = widgets::list(ui, &rows, Some(selected), scroll);
                 picked = clicked;
                 copy.set(copy.get() | double);
             },

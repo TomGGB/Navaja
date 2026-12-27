@@ -4,11 +4,13 @@ mod decode;
 mod history;
 mod project;
 mod settings;
+mod targets;
 mod tools;
 
 pub use commands::NewCommand;
 pub use decode::Decoder;
 pub use history::HistoryFilter;
+pub use targets::Import;
 pub use tools::Tools;
 
 use crate::app::App;

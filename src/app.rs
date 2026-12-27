@@ -3,8 +3,10 @@ use crate::commands::{self, Command};
 use crate::core::{Msg, Shared, lock};
 use crate::glass::{self, Glass};
 use crate::i18n::{message, tr, trf};
+use crate::targets::Target;
 use crate::theme::{self, Palette, icon, pal};
-use crate::ui::{Decoder, HistoryFilter, NewCommand, Tools};
+use crate::tray::{Action, Tray};
+use crate::ui::{Decoder, HistoryFilter, Import, NewCommand, Tools};
 use crate::update::{self, State, Updater};
 use crate::vault::{Entry, Vault};
 use crate::{config, secrets, widgets};
@@ -74,11 +76,20 @@ impl Hotkeys {
     }
 }
 
+/// Lo que hace falta para deshacer un borrado.
+pub enum Undo {
+    Entry(usize, Entry),
+    /// Contenido anterior de `comandos.toml`.
+    Commands(String),
+    /// Proyecto y sus objetivos anteriores.
+    Targets(String, Vec<Target>),
+}
+
 struct Toast {
     text: String,
     born: Instant,
     until: Instant,
-    undo: Option<(usize, Entry)>,
+    undo: Option<Undo>,
 }
 
 pub struct App {
@@ -89,6 +100,8 @@ pub struct App {
     pub dir: PathBuf,
     pub hotkeys: Hotkeys,
     pub commands: Vec<Command>,
+    /// Comandos incluidos que el usuario quitó.
+    pub hidden: usize,
     pub tab: Tab,
     pub visible: bool,
     /// Pide enfocar el campo principal de la pestaña en el próximo cuadro.
@@ -105,6 +118,13 @@ pub struct App {
     pub tools: Tools,
     pub new_name: String,
     pub new_var: String,
+    pub new_target: String,
+    /// En Proyecto, muestra los objetivos en vez de los datos.
+    pub show_targets: bool,
+    pub importing: Option<Import>,
+    /// Pide abrir el diálogo de archivos en cuanto termine el cuadro.
+    pub pick: bool,
+    pub tray: Option<Tray>,
     pub confirm_delete: bool,
     pub recording: bool,
     pass: String,
@@ -141,6 +161,7 @@ impl App {
             dir,
             hotkeys,
             commands: vec![],
+            hidden: 0,
             tab: Tab::History,
             visible: true,
             focus: true,
@@ -156,6 +177,11 @@ impl App {
             tools: Tools::default(),
             new_name: String::new(),
             new_var: String::new(),
+            new_target: String::new(),
+            show_targets: false,
+            importing: None,
+            pick: false,
+            tray: None,
             confirm_delete: false,
             recording: false,
             pass: String::new(),
@@ -173,11 +199,13 @@ impl App {
     }
 
     pub fn reload(&mut self) {
-        match config::read_or_create(&self.dir, "comandos.toml", commands::TEMPLATE).and_then(|s| commands::library(&s))
+        match config::read_or_create(&self.dir, "comandos.toml", commands::TEMPLATE)
+            .and_then(|s| Ok((commands::library(&s)?, commands::hidden(&s))))
         {
-            Ok(c) => {
+            Ok((c, hidden)) => {
                 self.message = None;
                 self.commands = c;
+                self.hidden = hidden;
             }
             Err(e) => {
                 self.commands = commands::builtin();
@@ -242,12 +270,29 @@ impl App {
 
     pub fn delete(&mut self, id: u64) {
         let undo = lock(&self.core).delete(id);
-        self.toast = Some(Toast {
-            text: tr("Entrada borrada").into(),
-            born: Instant::now(),
-            until: Instant::now() + TOAST_UNDO,
-            undo,
-        });
+        if let Some((i, e)) = undo {
+            self.offer_undo(tr("Entrada borrada"), Undo::Entry(i, e));
+        }
+    }
+
+    pub fn offer_undo(&mut self, text: &str, undo: Undo) {
+        let now = Instant::now();
+        self.toast = Some(Toast { text: text.into(), born: now, until: now + TOAST_UNDO, undo: Some(undo) });
+    }
+
+    fn undo(&mut self, u: Undo) {
+        match u {
+            Undo::Entry(i, e) => lock(&self.core).restore(i, e),
+            Undo::Commands(file) => drop(self.save_commands(Ok(file))),
+            Undo::Targets(name, targets) => {
+                let mut c = lock(&self.core);
+                let projects = c.vault.as_mut().map(|v| &mut v.data.projects);
+                if let Some(p) = projects.and_then(|p| p.iter_mut().find(|p| p.name == name)) {
+                    p.targets = targets;
+                    c.dirty = true;
+                }
+            }
+        }
     }
 
     /// Enter copia salvo que haya un botón enfocado, que entonces es quien lo recibe.
@@ -267,6 +312,8 @@ impl App {
         self.decoder.clear();
         self.tools.clear();
         self.new_command = None;
+        self.importing = None;
+        self.new_target.zeroize();
         self.toast = None;
         self.revealed = None;
         self.focus = true;
@@ -534,8 +581,8 @@ impl App {
                 }
             },
         );
-        if undo && let Some((i, e)) = self.toast.take().and_then(|t| t.undo) {
-            lock(&self.core).restore(i, e);
+        if undo && let Some(u) = self.toast.take().and_then(|t| t.undo) {
+            self.undo(u);
         }
     }
 
@@ -570,43 +617,32 @@ impl App {
             _ => return,
         };
         let ctx = ui.ctx().clone();
-        egui::Frame::new().fill(pal().raised).corner_radius(14).inner_margin(8).show(ui, |ui| {
-            ui.horizontal(|ui| {
-                ui.add_space(4.0);
-                ui.label(RichText::new(icon::DOWNLOAD).font(theme::icon_font(18.0)).color(pal().accent));
-                ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                    match state {
-                        State::Available(r) => {
-                            if ui.button(tr("Ahora no")).clicked() {
-                                self.updater.dismiss();
-                            }
-                            if ui.button(tr("Novedades")).clicked() {
-                                self.open(&r.page);
-                            }
-                            if widgets::primary(ui, tr("Descargar y actualizar")).clicked() {
-                                self.updater.install(&ctx, r);
-                            }
-                        }
-                        State::Ready(_) => {
-                            if ui.button(tr("Más tarde")).clicked() {
-                                self.updater.dismiss();
-                            }
-                            if widgets::primary(ui, tr("Reiniciar ahora")).clicked() {
-                                update::restart_on_exit();
-                                self.quit(&ctx);
-                            }
-                        }
-                        State::Failed(_) if widgets::icon_button(ui, icon::CLOSE, tr("Cerrar")).clicked() => {
-                            self.updater.dismiss();
-                        }
-                        _ => {}
-                    }
-                    let left = egui::Layout::left_to_right(egui::Align::Center);
-                    ui.with_layout(left, |ui| ui.add(egui::Label::new(text).wrap()));
-                });
-            });
+        widgets::banner(ui, icon::DOWNLOAD, &text, |ui| match state {
+            State::Available(r) => {
+                if ui.button(tr("Ahora no")).clicked() {
+                    self.updater.dismiss();
+                }
+                if ui.button(tr("Novedades")).clicked() {
+                    self.open(&r.page);
+                }
+                if widgets::primary(ui, tr("Descargar y actualizar")).clicked() {
+                    self.updater.install(&ctx, r);
+                }
+            }
+            State::Ready(_) => {
+                if ui.button(tr("Más tarde")).clicked() {
+                    self.updater.dismiss();
+                }
+                if widgets::primary(ui, tr("Reiniciar ahora")).clicked() {
+                    update::restart_on_exit();
+                    self.quit(&ctx);
+                }
+            }
+            State::Failed(_) if widgets::icon_button(ui, icon::CLOSE, tr("Cerrar")).clicked() => {
+                self.updater.dismiss();
+            }
+            _ => {}
         });
-        ui.add_space(4.0);
     }
 
     /// Abre una carpeta o un enlace con el programa del sistema.
@@ -670,6 +706,10 @@ impl App {
             self.forget(); // El bloqueo automático ocurre en otro hilo.
         }
 
+        if unlocked {
+            self.poll_import(&ctx);
+        }
+
         let full = ui.max_rect();
         // Un clic en la zona transparente se comporta como un clic fuera: oculta la ventana.
         if ui.interact(full, ui.scope_id().with("fuera"), Sense::CLICK).clicked() {
@@ -701,6 +741,7 @@ impl App {
                 ui.multiply_opacity(turn);
                 self.error_ui(ui);
                 self.update_ui(ui);
+                self.paused_ui(ui);
                 match self.tab {
                     Tab::History => self.history_ui(ui),
                     Tab::Commands => self.commands_ui(ui),
@@ -731,6 +772,24 @@ impl eframe::App for App {
                 self.show(ctx);
             }
         }
+        for action in self.tray.as_ref().map(Tray::take).unwrap_or_default() {
+            match action {
+                Action::Open => self.show(ctx),
+                Action::Pause => {
+                    let mut c = lock(&self.core);
+                    c.paused = !c.paused;
+                }
+                Action::Lock => self.lock_now(),
+                Action::Quit => self.quit(ctx),
+            }
+        }
+        if let Some(t) = &mut self.tray {
+            let (paused, unlocked) = {
+                let c = lock(&self.core);
+                (c.paused, c.vault.is_some())
+            };
+            t.sync(paused, unlocked);
+        }
         if self.visible && self.updater.due() && lock(&self.core).config.buscar_actualizaciones {
             self.updater.check(ctx, false);
         }
@@ -745,8 +804,11 @@ impl eframe::App for App {
         [0.0; 4]
     }
 
-    fn ui(&mut self, ui: &mut Ui, _: &mut eframe::Frame) {
+    fn ui(&mut self, ui: &mut Ui, frame: &mut eframe::Frame) {
         self.draw(ui);
+        if std::mem::take(&mut self.pick) {
+            self.import(ui.ctx(), None, Some(frame));
+        }
     }
 
     fn on_exit(&mut self, _: Option<&eframe::glow::Context>) {
@@ -1017,7 +1079,19 @@ mod tests {
         b.app.new_command = Some(NewCommand::default());
         b.only = "3-nuevo";
         b.check("comando nuevo", false);
+        let old = b.app.commands[0].clone();
+        b.app.new_command = Some(NewCommand::edit(&old));
+        b.only = "3-editar";
+        b.check("editar comando", false);
         b.app.new_command = None;
+        // Uno propio, uno cambiado y uno quitado.
+        let changed = Command { comando: "nmap {{ip}}".into(), ..old.clone() };
+        b.app.edit_file(|s| commands::store(s, Some(&old), &changed));
+        b.app.edit_file(|s| commands::remove(s, "Whois: datos del dominio"));
+        b.app.go(Tab::Commands);
+        b.only = "3-modificado";
+        b.check("comando cambiado", true);
+        b.app.toast = None;
 
         b.app.go(Tab::Decode);
         for encode in [false, true] {
@@ -1053,6 +1127,24 @@ mod tests {
         b.app.go(Tab::Project);
         b.only = "6-proyecto";
         b.check("proyecto", false);
+        b.app.show_targets = true;
+        b.only = "6-sin-objetivos";
+        b.check("sin objetivos", false);
+        let found = crate::targets::parse(crate::targets::tests::SCAN).unwrap().0;
+        lock(&core).project_mut().unwrap().merge(found);
+        b.check("objetivo sin elegir", true);
+        for (i, port) in [(0, None), (0, Some(1)), (1, Some(1))] {
+            lock(&core).project_mut().unwrap().choose(i, port);
+            b.only = ["6-objetivos", "6-objetivos-web"][i];
+            b.check("objetivos", true);
+        }
+        b.app.go(Tab::Commands);
+        lock(&core).paused = true;
+        b.only = "3-con-objetivo";
+        b.check("comando con objetivo", true);
+        lock(&core).paused = false;
+        b.app.go(Tab::Project);
+        b.app.show_targets = false;
         lock(&core).vault.as_mut().unwrap().data.projects.push(crate::core::new_project("Otro"));
         b.app.confirm_delete = true;
         b.check("borrar proyecto", false);

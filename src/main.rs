@@ -11,8 +11,10 @@ mod i18n;
 mod instance;
 mod ops;
 mod secrets;
+mod targets;
 mod theme;
 mod tools;
+mod tray;
 mod ui;
 mod update;
 mod vault;
@@ -42,8 +44,10 @@ fn main() -> Result<(), String> {
         core::lock(&core).error = Some(e);
     }
 
+    let (rgba, width, height) = tray::image();
     let viewport = egui::ViewportBuilder::default()
         .with_title("Navaja")
+        .with_icon(egui::IconData { rgba, width, height })
         .with_app_id("navaja")
         .with_inner_size([1060.0, 760.0])
         .with_min_inner_size([960.0, 640.0])
@@ -75,10 +79,16 @@ fn main() -> Result<(), String> {
             }));
             std::thread::spawn(move || instance::listen(listener, token, request));
 
+            let wake = ctx.clone();
+            // Sin bandeja, como en algunos escritorios de Linux, todo lo demás funciona igual.
+            let tray = tray::Tray::new(move || wake.request_repaint()).ok();
+
             let (tx, rx) = mpsc::channel();
             let shared = core.clone();
             let worker = std::thread::spawn(move || core::worker(shared, rx, move || ctx.request_repaint()));
-            Ok(Box::new(app::App::new(&cc.egui_ctx, core, tx, worker, toggle, dir, hotkeys)))
+            let mut app = app::App::new(&cc.egui_ctx, core, tx, worker, toggle, dir, hotkeys);
+            app.tray = tray;
+            Ok(Box::new(app))
         }),
     )
     .map_err(|e| e.to_string())?;

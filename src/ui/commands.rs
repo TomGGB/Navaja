@@ -1,17 +1,30 @@
-use crate::app::{App, Tab};
-use crate::commands::{self, Command};
+use crate::app::{App, Tab, Undo};
+use crate::commands::{self, Command, Origin};
+use crate::config;
 use crate::core::lock;
 use crate::i18n::{tr, trf};
 use crate::theme::{self, icon, pal};
 use crate::widgets::{self, Item, Row, primary};
 use eframe::egui::{self, Key, Modifiers, Ui};
-use std::io::Write;
 
 #[derive(Default)]
 pub struct NewCommand {
     name: String,
     category: String,
     template: String,
+    /// El que se está cambiando; ninguno si es nuevo.
+    old: Option<Command>,
+}
+
+impl NewCommand {
+    pub fn edit(c: &Command) -> Self {
+        NewCommand {
+            name: tr(&c.nombre).into(),
+            category: tr(&c.categoria).into(),
+            template: c.comando.clone(),
+            old: Some(c.clone()),
+        }
+    }
 }
 
 impl App {
@@ -112,7 +125,7 @@ impl App {
             ui,
             0.47,
             |ui| {
-                let (clicked, double) = widgets::list(ui, &rows, selected, scroll);
+                let (clicked, double) = widgets::list(ui, &rows, Some(selected), scroll);
                 picked = clicked;
                 copy.set(copy.get() | double);
             },
@@ -149,7 +162,13 @@ impl App {
 
         let actions = egui::Panel::bottom("acciones").show_separator_line(false).frame(egui::Frame::new());
         actions.show(ui, |ui| {
-            ui.add_space(12.0);
+            ui.add_space(8.0);
+            if !missing.is_empty() {
+                let names = missing.iter().map(|m| tr(m)).collect::<Vec<_>>().join(", ");
+                let t = egui::RichText::new(trf("Falta {}", &[&names])).color(pal().secret);
+                ui.add(egui::Label::new(t).truncate());
+            }
+            ui.add_space(4.0);
             ui.horizontal(|ui| {
                 if primary(ui, tr("Copiar")).clicked() || copy {
                     let secret = names.iter().any(|v| v == "clave") && !missing.iter().any(|v| v == "clave");
@@ -159,14 +178,10 @@ impl App {
                     self.decoder.open(&text, true);
                     self.go(Tab::Decode);
                 }
-                if !missing.is_empty() {
-                    let t = egui::RichText::new(trf(
-                        "Falta {}",
-                        &[&missing.iter().map(|m| tr(m)).collect::<Vec<_>>().join(", ")],
-                    ))
-                    .color(pal().secret);
-                    ui.add(egui::Label::new(t).truncate());
-                }
+                ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                    ui.spacing_mut().item_spacing.x = 0.0;
+                    self.command_buttons(ui, cmd);
+                });
             });
         });
 
@@ -178,11 +193,20 @@ impl App {
                 return;
             }
             ui.add_space(8.0);
-            let project = {
-                let c = lock(&self.core);
-                c.vault.as_ref().and_then(|v| v.data.projects.get(v.data.active)).map(|p| p.name.clone())
-            };
-            ui.label(theme::strong(trf("Datos de {}", &[&project.unwrap_or_default()]), 13.5));
+            let (project, targets) =
+                lock(&self.core).project().map(|p| (p.name.clone(), !p.targets.is_empty())).unwrap_or_default();
+            ui.horizontal(|ui| {
+                let room = if targets { 168.0 } else { 0.0 };
+                let title = egui::Label::new(theme::strong(trf("Datos de {}", &[&project]), 13.5)).truncate();
+                let size = egui::vec2(ui.available_width() - room, 20.0);
+                ui.allocate_ui_with_layout(size, egui::Layout::left_to_right(egui::Align::Center), |ui| {
+                    ui.set_min_width(size.x);
+                    ui.add(title);
+                });
+                self.target_select(ui, 150.0);
+            });
+            // El selector pudo cambiar el objetivo.
+            let values = lock(&self.core).vars();
             // Se editan aquí mismo y quedan guardados en el proyecto.
             egui::Grid::new("datos").num_columns(2).spacing([14.0, 8.0]).show(ui, |ui| {
                 for n in &names {
@@ -205,11 +229,35 @@ impl App {
         });
     }
 
+    /// Editar, volver al original y quitar. Se dibujan de derecha a izquierda.
+    fn command_buttons(&mut self, ui: &mut Ui, cmd: &Command) {
+        if widgets::icon_button(ui, icon::TRASH, tr("Quitar comando")).clicked()
+            && let Some(before) = self.edit_file(|s| commands::remove(s, &cmd.nombre))
+        {
+            self.offer_undo(tr("Comando quitado"), Undo::Commands(before));
+        }
+        if cmd.origin == Origin::Modified
+            && widgets::icon_button(ui, icon::RESTORE, tr("Volver al original")).clicked()
+            && let Some(before) = self.edit_file(|s| commands::restore(s, &cmd.nombre))
+        {
+            self.offer_undo(tr("Comando restaurado"), Undo::Commands(before));
+        }
+        if widgets::icon_button(ui, icon::EDIT, tr("Editar comando")).clicked() {
+            self.new_command = Some(NewCommand::edit(cmd));
+            self.focus = true;
+        }
+    }
+
     fn new_command_ui(&mut self, ui: &mut Ui) {
         let focus = std::mem::take(&mut self.focus);
         let Some(n) = &mut self.new_command else { return };
         ui.set_max_width(640.0);
-        widgets::headline(ui, icon::PLUS, tr("Nuevo comando"), theme::dim(tr("Se guarda en tu biblioteca")));
+        let (glyph, title, detail) = match n.old.as_ref().map(|o| o.origin) {
+            None => (icon::PLUS, tr("Nuevo comando"), tr("Se guarda en tu biblioteca")),
+            Some(Origin::Mine) => (icon::EDIT, tr("Editar comando"), tr("Se guarda en tu biblioteca")),
+            Some(_) => (icon::EDIT, tr("Editar comando"), tr("Podrás volver al original cuando quieras")),
+        };
+        widgets::headline(ui, glyph, title, theme::dim(detail));
         ui.add_space(6.0);
         ui.label(tr("Nombre"));
         let r =
@@ -230,28 +278,24 @@ impl App {
             cancel = ui.button(tr("Cancelar")).clicked();
         });
         if save {
-            let category = n.category.trim();
+            // Los nombres incluidos se muestran traducidos: si no cambian, se guarda la clave original.
+            let typed = n.category.trim();
+            let category = self.commands.iter().map(|c| &c.categoria).find(|c| tr(c) == typed);
+            let old = n.old.clone();
+            let name = old.as_ref().filter(|o| tr(&o.nombre) == n.name.trim()).map(|o| o.nombre.clone());
             let cmd = Command {
-                nombre: n.name.trim().into(),
-                categoria: if category.is_empty() { "Propios".into() } else { category.into() },
+                nombre: name.unwrap_or_else(|| n.name.trim().into()),
+                categoria: if typed.is_empty() { "Propios".into() } else { category.cloned().unwrap_or(typed.into()) },
                 comando: n.template.trim().into(),
+                ..Default::default()
             };
-            // Se añade al final para no tocar los comentarios ni el orden del archivo.
-            let saved = std::fs::OpenOptions::new()
-                .append(true)
-                .create(true)
-                .open(self.dir.join("comandos.toml"))
-                .and_then(|mut f| f.write_all(commands::to_toml(&cmd).as_bytes()));
-            match saved {
-                Ok(()) => {
-                    self.reload();
-                    self.query = cmd.nombre;
-                    self.category = None;
-                    self.selected = 0;
-                    self.notify("Comando guardado");
-                    cancel = true;
-                }
-                Err(e) => self.message = Some(format!("No se pudo guardar el comando: {e}")),
+            if self.edit_file(|s| commands::store(s, old.as_ref(), &cmd)).is_some() {
+                self.category = None;
+                self.selected = self.commands.iter().position(|c| c.nombre == cmd.nombre).unwrap_or(0);
+                self.query.clear();
+                self.scroll = true;
+                self.notify("Comando guardado");
+                cancel = true;
             }
         }
         if cancel {
@@ -259,9 +303,28 @@ impl App {
             self.focus = true;
         }
     }
+
+    /// Cambia `comandos.toml` y vuelve a leerlo. Devuelve el contenido anterior, para deshacer.
+    pub fn edit_file(&mut self, f: impl FnOnce(&str) -> Result<String, String>) -> Option<String> {
+        // Se lee del disco: pudo editarse a mano desde la última carga.
+        match config::read_or_create(&self.dir, "comandos.toml", commands::TEMPLATE) {
+            Ok(before) => self.save_commands(f(&before)).then_some(before),
+            Err(e) => self.save_commands(Err(e)).then(String::new),
+        }
+    }
+
+    pub fn save_commands(&mut self, file: Result<String, String>) -> bool {
+        let path = self.dir.join("comandos.toml");
+        let write = |s: String| crate::vault::write_atomic(&path, s.as_bytes()).map_err(|e| e.to_string());
+        match file.and_then(write) {
+            Ok(()) => self.reload(),
+            Err(e) => self.message = Some(format!("No se pudo guardar el comando: {e}")),
+        }
+        self.message.is_none()
+    }
 }
 
-fn category_icon(category: &str) -> &'static str {
+pub fn category_icon(category: &str) -> &'static str {
     match category {
         "Reconocimiento" => icon::RADAR,
         "DNS" => icon::GLOBE,

@@ -32,7 +32,7 @@ impl App {
             let data = &mut v.data;
             let mut dirty = false;
             egui::ScrollArea::vertical().auto_shrink(false).show(ui, |ui| {
-                ui.horizontal(|ui| {
+                widgets::bar(ui, |ui| {
                     ui.add(
                         widgets::input(&mut self.new_name)
                             .hint_text(tr("Nombre del cliente o proyecto"))
@@ -48,9 +48,20 @@ impl App {
                         dirty = true;
                         note = Some("Proyecto creado y activo");
                     }
+                    ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                        let views = [(false, tr("Datos")), (true, tr("Objetivos"))];
+                        if widgets::segmented(ui, &views, &mut self.show_targets, 230.0) {
+                            self.focus = true;
+                            self.scroll = true;
+                        }
+                    });
                 });
                 ui.add_space(4.0);
                 let active = data.active;
+                if self.show_targets {
+                    dirty |= self.targets_ui(ui, &mut data.projects[active]);
+                    return;
+                }
                 widgets::group(ui, |ui| {
                     let detail = theme::dim(tr("Estos datos rellenan los comandos. Se guardan cifrados."));
                     widgets::headline(ui, icon::PROJECT, &data.projects[active].name, detail);

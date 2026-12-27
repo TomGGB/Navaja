@@ -23,12 +23,27 @@ pub const TEMPLATE: &str = r#"# Tus comandos. Se suman a los que trae Navaja; si
 # comando = '''nmap -p 80,443 {{ip}}'''
 "#;
 
-#[derive(Deserialize, Clone, Debug)]
+#[derive(Clone, Copy, PartialEq, Debug, Default)]
+pub enum Origin {
+    #[default]
+    Mine,
+    Builtin,
+    /// Uno incluido que el usuario cambió.
+    Modified,
+}
+
+#[derive(Deserialize, Clone, Debug, Default)]
 pub struct Command {
     pub nombre: String,
     #[serde(default)]
     pub categoria: String,
+    #[serde(default)]
     pub comando: String,
+    /// Quita de la lista el comando incluido con este nombre.
+    #[serde(default)]
+    pub oculto: bool,
+    #[serde(skip)]
+    pub origin: Origin,
 }
 
 impl Command {
@@ -66,13 +81,99 @@ pub fn builtin() -> Vec<Command> {
 /// La biblioteca incluida más la del usuario.
 pub fn library(user: &str) -> Result<Vec<Command>, String> {
     let mut all = builtin();
-    for c in parse(user)? {
-        match all.iter_mut().find(|a| a.nombre == c.nombre) {
-            Some(a) => *a = c,
+    all.iter_mut().for_each(|c| c.origin = Origin::Builtin);
+    for mut c in parse(user)? {
+        let at = all.iter().position(|a| a.nombre == c.nombre);
+        match at {
+            Some(i) if c.oculto => drop(all.remove(i)),
+            Some(i) => {
+                c.origin = if all[i].origin == Origin::Mine { Origin::Mine } else { Origin::Modified };
+                all[i] = c;
+            }
+            None if c.oculto => {}
             None => all.push(c),
         }
     }
     Ok(all)
+}
+
+/// Comandos incluidos que el usuario quitó.
+pub fn hidden(user: &str) -> usize {
+    parse(user).map_or(0, |all| all.iter().filter(|c| c.oculto).count())
+}
+
+fn is_builtin(name: &str) -> bool {
+    builtin().iter().any(|c| c.nombre == name)
+}
+
+/// Quita del archivo los comandos que cumplan `f`. Lo demás, comentarios incluidos, queda igual.
+fn drop_where(user: &str, f: impl Fn(&str, bool) -> bool) -> Result<String, String> {
+    let mut doc: toml_edit::DocumentMut = user.parse().map_err(|e: toml_edit::TomlError| e.to_string())?;
+    let Some(list) = doc.get_mut("comando").and_then(|c| c.as_array_of_tables_mut()) else {
+        return Ok(user.to_string());
+    };
+    // Las tablas llevan delante los comentarios que las preceden; los de una borrada pasan a la siguiente.
+    let mut kept = toml_edit::ArrayOfTables::new();
+    let mut comments = String::new();
+    for mut t in std::mem::take(list) {
+        let name = t.get("nombre").and_then(|n| n.as_str()).unwrap_or_default();
+        let hidden = t.get("oculto").and_then(|n| n.as_bool()).unwrap_or(false);
+        let prefix = t.decor().prefix().and_then(|p| p.as_str()).unwrap_or_default().to_string();
+        if f(name, hidden) {
+            comments += prefix.trim_end_matches('\n');
+            comments += if prefix.trim().is_empty() { "" } else { "\n" };
+        } else {
+            t.decor_mut().set_prefix(std::mem::take(&mut comments) + &prefix);
+            kept.push(t);
+        }
+    }
+    *list = kept;
+    let mut out = doc.to_string();
+    out += &comments;
+    Ok(out)
+}
+
+fn check(user: String) -> Result<String, String> {
+    library(&user).map(|_| user)
+}
+
+/// Guarda un comando nuevo o los cambios de `old`. Devuelve el archivo con el cambio.
+pub fn store(user: &str, old: Option<&Command>, new: &Command) -> Result<String, String> {
+    let same = old.is_some_and(|o| o.nombre == new.nombre);
+    if !same && library(user)?.iter().any(|c| c.nombre == new.nombre) {
+        return Err("Ya hay un comando con ese nombre".into());
+    }
+    let mut out = drop_where(user, |n, _| n == new.nombre || old.is_some_and(|o| o.nombre == n))?;
+    if let Some(o) = old.filter(|o| !same && is_builtin(&o.nombre)) {
+        out += &hide_mark(&o.nombre);
+    }
+    check(out + &to_toml(new))
+}
+
+/// Quita un comando de la lista. Los incluidos no se pueden borrar del programa: se ocultan.
+pub fn remove(user: &str, name: &str) -> Result<String, String> {
+    let mut out = drop_where(user, |n, _| n == name)?;
+    if is_builtin(name) {
+        out += &hide_mark(name);
+    }
+    check(out)
+}
+
+/// Devuelve un comando incluido a como venía.
+pub fn restore(user: &str, name: &str) -> Result<String, String> {
+    check(drop_where(user, |n, _| n == name)?)
+}
+
+pub fn unhide_all(user: &str) -> Result<String, String> {
+    check(drop_where(user, |_, hidden| hidden)?)
+}
+
+fn quote(s: &str) -> String {
+    toml::Value::String(s.to_string()).to_string()
+}
+
+fn hide_mark(name: &str) -> String {
+    format!("\n[[comando]]\nnombre = {}\noculto = true\n", quote(name))
 }
 
 /// Valor que la plantilla propone para una variable.
@@ -123,8 +224,8 @@ pub fn pieces(template: &str, values: &BTreeMap<String, String>) -> Vec<(String,
 
 /// Bloque TOML para añadir un comando al final de la biblioteca.
 pub fn to_toml(c: &Command) -> String {
-    let s = |v: &str| toml::Value::String(v.to_string()).to_string();
-    format!("\n[[comando]]\nnombre = {}\ncategoria = {}\ncomando = {}\n", s(&c.nombre), s(&c.categoria), s(&c.comando))
+    let (name, category, text) = (quote(&c.nombre), quote(&c.categoria), quote(&c.comando));
+    format!("\n[[comando]]\nnombre = {name}\ncategoria = {category}\ncomando = {text}\n")
 }
 
 /// Todos los términos deben aparecer, en cualquier orden y sin distinguir mayúsculas.
@@ -191,10 +292,50 @@ mod tests {
             nombre: "Con \"comillas\" y ñ".into(),
             categoria: "Web".into(),
             comando: "echo '''a''' \\d \"{{ip}}\"\nsegunda línea".into(),
+            ..Default::default()
         };
         let all = parse(&format!("{TEMPLATE}{}", to_toml(&c))).unwrap();
         let last = all.last().unwrap();
         assert_eq!((&last.nombre, &last.comando), (&c.nombre, &c.comando));
+    }
+
+    #[test]
+    fn editar_borrar_y_restaurar() {
+        let find = |s: &str, n: &str| library(s).unwrap().into_iter().find(|c| c.nombre == n);
+        let total = builtin().len();
+        let new = |n: &str, c: &str| Command {
+            nombre: n.into(),
+            categoria: "Web".into(),
+            comando: c.into(),
+            ..Default::default()
+        };
+        let mine = |n: &str| format!("# nota de {n}{}", to_toml(&new(n, "uno")));
+        let file = format!("{TEMPLATE}{}{}", mine("a"), mine("b"));
+
+        // Uno propio: cambia él y nada más, y los comentarios siguen.
+        let a = find(&file, "a").unwrap();
+        let s = store(&file, Some(&a), &new("a2", "dos")).unwrap();
+        assert!(find(&s, "a").is_none() && find(&s, "a2").unwrap().comando == "dos" && find(&s, "b").is_some());
+        assert!(s.contains("# nota de a") && s.contains("# nota de b") && s.contains("# Tus comandos"), "{s}");
+        assert!(store(&file, Some(&a), &new("b", "x")).is_err(), "no pisa a otro");
+        let s = remove(&remove(&file, "a").unwrap(), "b").unwrap();
+        assert_eq!(library(&s).unwrap().len(), total);
+        assert!(s.contains("# Tus comandos") && s.contains("# nota de b"), "{s}");
+
+        // Uno incluido: se modifica, se renombra, se oculta y vuelve.
+        let old = library("").unwrap()[0].clone();
+        let n = old.nombre.as_str();
+        let s = store("", Some(&old), &new(n, "mío")).unwrap();
+        let edited = find(&s, n).unwrap();
+        assert_eq!((edited.origin, edited.comando.as_str()), (Origin::Modified, "mío"));
+        assert_eq!(find(&restore(&s, n).unwrap(), n).unwrap().origin, Origin::Builtin);
+        let s = store(&s, Some(&edited), &new("otro", "mío")).unwrap();
+        assert!(find(&s, n).is_none() && find(&s, "otro").is_some());
+        assert_eq!((library(&s).unwrap().len(), hidden(&s)), (total, 1));
+        let s = remove(&store(&s, None, &new(n, "de vuelta")).unwrap(), n).unwrap();
+        assert!(find(&s, n).is_none());
+        assert_eq!(find(&unhide_all(&s).unwrap(), n).unwrap().comando, old.comando);
+        assert!(store("roto = [", None, &a).is_err());
     }
 
     #[test]

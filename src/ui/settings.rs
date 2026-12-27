@@ -1,5 +1,6 @@
 use crate::app::App;
 use crate::autostart;
+use crate::commands;
 use crate::config::Tema;
 use crate::core::lock;
 use crate::i18n::{self, LANGS, message, tr, trf};
@@ -147,6 +148,14 @@ impl App {
                         }
                     }
                 });
+                if self.hidden > 0 {
+                    let detail = trf("Quitaste {} de los que trae Navaja", &[&self.hidden]);
+                    setting(ui, icon::RESTORE, tr("Comandos quitados"), &detail, |ui| {
+                        if ui.button(tr("Restaurar")).clicked() && self.edit_file(commands::unhide_all).is_some() {
+                            self.notify("Comandos restaurados");
+                        }
+                    });
+                }
             });
             let about = trf("Navaja {}. Los cambios se guardan solos.", &[&env!("CARGO_PKG_VERSION")]);
             ui.label(theme::dim(about).size(12.5));

@@ -38,6 +38,11 @@ pub fn set(code: &str) {
     LANG.set(i);
 }
 
+/// Nombre del idioma en uso.
+pub fn name() -> &'static str {
+    LANGS[LANG.get()].1
+}
+
 fn lookup(lang: usize, s: &str) -> Option<&'static str> {
     TABLE.get(s)?.get(lang.checked_sub(1)?).copied().filter(|t| !t.is_empty())
 }

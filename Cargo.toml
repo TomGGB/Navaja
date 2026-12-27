@@ -1,6 +1,6 @@
 [package]
 name = "navaja"
-version = "0.4.1"
+version = "0.5.0"
 edition = "2024"
 description = "Portapapeles cifrado, paleta de comandos y decodificador para pentesters"
 license = "MIT"
@@ -43,6 +43,10 @@ encoding_rs = "0.8"
 serde_yaml_ng = "0.10"
 unicode-normalization = "0.1"
 sys-locale = "0.3"
+# Resultados de Nmap, edición de comandos.toml sin perder comentarios y elegir archivos.
+roxmltree = "0.21"
+toml_edit = "0.25"
+rfd = { version = "0.18", default-features = false }
 
 [target.'cfg(windows)'.dependencies]
 # En Windows, el TLS del sistema; en Linux, rustls.
@@ -50,9 +54,13 @@ ureq = { version = "3", default-features = false, features = ["native-tls"] }
 windows-sys = { version = "0.61", features = ["Win32_System_DataExchange", "Win32_Foundation", "Win32_System_Registry", "Win32_UI_WindowsAndMessaging"] }
 # La misma versión que usa eframe, para quitar el marco que Windows dibuja en la ventana.
 winit = { version = "0.30", default-features = false }
+tray-icon = { version = "0.29", default-features = false }
 
 [target.'cfg(not(windows))'.dependencies]
 ureq = { version = "3", default-features = false, features = ["rustls"] }
+rfd = { version = "0.18", default-features = false, features = ["xdg-portal"] }
+# Habla con el escritorio por D-Bus: no necesita GTK.
+tray-icon = { version = "0.29", default-features = false, features = ["ksni"] }
 
 # Argon2 sin optimizar tarda segundos: se optimiza también en debug.
 [profile.dev]

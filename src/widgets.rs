@@ -163,16 +163,54 @@ pub fn tile(ui: &Ui, rect: Rect, glyph: &str, color: Color32) {
 
 /// Icono, título y detalle que encabezan una tarjeta.
 pub fn headline(ui: &mut Ui, glyph: &str, title: &str, detail: RichText) {
-    ui.horizontal(|ui| {
-        let (rect, _) = ui.allocate_exact_size(vec2(44.0, 44.0), Sense::hover());
-        tile(ui, rect, glyph, pal().accent);
-        ui.vertical(|ui| {
-            ui.spacing_mut().item_spacing.y = 1.0;
-            ui.add_space(3.0);
-            ui.add(egui::Label::new(strong(title, 17.0)).truncate());
-            ui.add(egui::Label::new(detail.size(12.5)).truncate());
+    headline_with(ui, glyph, title, detail, |_| {});
+}
+
+/// Como `headline`, con botones al final de la línea. Se dibujan de derecha a izquierda.
+pub fn headline_with(ui: &mut Ui, glyph: &str, title: &str, detail: RichText, buttons: impl FnOnce(&mut Ui)) {
+    let (row, _) = ui.allocate_exact_size(vec2(ui.available_width(), 44.0), Sense::hover());
+    let place = |r: Rect, l| egui::UiBuilder::new().max_rect(r).layout(l);
+    let right = egui::Layout::right_to_left(egui::Align::Center);
+    let used = ui
+        .scope_builder(place(row, right), |ui| {
+            ui.spacing_mut().item_spacing.x = 0.0;
+            buttons(ui);
+        })
+        .response
+        .rect;
+    tile(ui, Rect::from_min_size(row.min, vec2(44.0, 44.0)), glyph, pal().accent);
+    let text = row.with_min_x(row.left() + 52.0).with_max_x(used.left().min(row.right()));
+    ui.scope_builder(place(text, egui::Layout::top_down(egui::Align::Min)), |ui| {
+        ui.spacing_mut().item_spacing.y = 1.0;
+        ui.add_space(3.0);
+        ui.add(egui::Label::new(strong(title, 17.0)).truncate());
+        ui.add(egui::Label::new(detail.size(12.5)).truncate());
+    });
+}
+
+/// Fila de controles de distinta altura, centrados entre sí.
+pub fn bar(ui: &mut Ui, add: impl FnOnce(&mut Ui)) {
+    let size = vec2(ui.available_width(), 42.0);
+    ui.allocate_ui_with_layout(size, egui::Layout::left_to_right(egui::Align::Center), |ui| {
+        ui.set_min_height(42.0);
+        add(ui);
+    });
+}
+
+/// Franja con un aviso y sus botones, que se dibujan de derecha a izquierda.
+pub fn banner(ui: &mut Ui, glyph: &str, text: &str, buttons: impl FnOnce(&mut Ui)) {
+    egui::Frame::new().fill(pal().raised).corner_radius(14).inner_margin(8).show(ui, |ui| {
+        ui.horizontal(|ui| {
+            ui.add_space(4.0);
+            ui.label(RichText::new(glyph).font(icon_font(18.0)).color(pal().accent));
+            ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                buttons(ui);
+                let left = egui::Layout::left_to_right(egui::Align::Center);
+                ui.with_layout(left, |ui| ui.add(egui::Label::new(text).wrap()));
+            });
         });
     });
+    ui.add_space(4.0);
 }
 
 /// Mensaje centrado para listas vacías.
@@ -286,7 +324,7 @@ pub struct Row {
 }
 
 /// Lista con grupos. Devuelve (fila pulsada, si fue doble clic).
-pub fn list(ui: &mut Ui, rows: &[Row], selected: usize, scroll: bool) -> (Option<usize>, bool) {
+pub fn list(ui: &mut Ui, rows: &[Row], selected: Option<usize>, scroll: bool) -> (Option<usize>, bool) {
     const H: f32 = 56.0;
     const HEAD: f32 = 30.0;
     let p = pal();
@@ -305,14 +343,16 @@ pub fn list(ui: &mut Ui, rows: &[Row], selected: usize, scroll: bool) -> (Option
         let origin = ui.max_rect().min;
         let width = ui.available_width() - 8.0;
         let at = |top: f32| Rect::from_min_size(origin + vec2(0.0, top), vec2(width, H - 2.0));
-        if scroll {
-            let mut target = at(tops[selected]);
-            target.min.y -= if rows[selected].header.is_some() { HEAD } else { 0.0 };
-            ui.scroll_to_rect(target, None);
+        if let Some(s) = selected {
+            if scroll {
+                let mut target = at(tops[s]);
+                target.min.y -= if rows[s].header.is_some() { HEAD } else { 0.0 };
+                ui.scroll_to_rect(target, None);
+            }
+            // Un único marco viaja de fila en fila.
+            let glided = glide(ui.ctx(), ui.scope_id().with("marco"), tops[s], 0.12);
+            ui.painter().rect(at(glided), 16, p.card, Stroke::new(1.5, p.accent), StrokeKind::Inside);
         }
-        // Un único marco viaja de fila en fila.
-        let glided = glide(ui.ctx(), ui.scope_id().with("marco"), tops[selected], 0.12);
-        ui.painter().rect(at(glided), 16, p.card, Stroke::new(1.5, p.accent), StrokeKind::Inside);
         for (i, row) in rows.iter().enumerate() {
             if tops[i] + H < view.min.y || tops[i] - HEAD > view.max.y {
                 continue;
@@ -323,7 +363,7 @@ pub fn list(ui: &mut Ui, rows: &[Row], selected: usize, scroll: bool) -> (Option
                 ui.painter().text(pos, Align2::LEFT_CENTER, h, strong_font(12.5), p.dim);
             }
             let r = ui.interact(rect, ui.scope_id().with(("fila", i)), Sense::CLICK);
-            if r.hovered() && i != selected {
+            if r.hovered() && selected != Some(i) {
                 ui.painter().rect_filled(rect, 16, p.card);
             }
             let icon_rect = Rect::from_min_size(rect.min + vec2(7.0, 7.0), vec2(40.0, 40.0));
@@ -341,7 +381,7 @@ pub fn list(ui: &mut Ui, rows: &[Row], selected: usize, scroll: bool) -> (Option
             if row.pinned {
                 paint_icon(ui, pos2(rect.right() - 20.0, rect.center().y), icon::PIN, 16.0, p.accent);
             }
-            r.widget_info(|| WidgetInfo::selected(Role::ListBoxOption, true, i == selected, &row.main));
+            r.widget_info(|| WidgetInfo::selected(Role::ListBoxOption, true, selected == Some(i), &row.main));
             if r.clicked() {
                 clicked = Some(i);
             }

@@ -45,6 +45,8 @@ impl Drop for Entry {
 pub struct Project {
     pub name: String,
     pub vars: BTreeMap<String, String>,
+    #[serde(default)]
+    pub targets: Vec<crate::targets::Target>,
 }
 
 #[derive(Serialize, Deserialize, Default)]
@@ -125,8 +127,8 @@ impl Vault {
     }
 }
 
-/// Escribe en un temporal y renombra, para no dejar la bóveda a medias si se corta la luz.
-fn write_atomic(path: &Path, bytes: &[u8]) -> std::io::Result<()> {
+/// Escribe en un temporal y renombra, para no dejar el archivo a medias si se corta la luz.
+pub fn write_atomic(path: &Path, bytes: &[u8]) -> std::io::Result<()> {
     let tmp = path.with_extension("tmp");
     let mut o = std::fs::OpenOptions::new();
     o.write(true).create(true).truncate(true);

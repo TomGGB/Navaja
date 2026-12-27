@@ -126,6 +126,9 @@ pub mod icon {
     pub const LINK: &str = "\u{e2e2}";
     pub const TEXT: &str = "\u{e6ee}";
     pub const LOCK: &str = "\u{e308}";
+    pub const EDIT: &str = "\u{e3b4}";
+    pub const PAUSE: &str = "\u{e39e}";
+    pub const RESTORE: &str = "\u{e038}";
     pub const POWER: &str = "\u{e3da}";
     pub const MINUS: &str = "\u{e32a}";
     pub const CHECK: &str = "\u{e182}";

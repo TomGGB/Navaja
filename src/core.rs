@@ -21,6 +21,8 @@ pub struct Core {
     pub dirty: bool,
     pub error: Option<String>,
     pub last_use: Instant,
+    /// Pausa pedida por el usuario: lo que se copie mientras tanto no se guarda.
+    pub paused: bool,
     /// Textos que hay que quitar del portapapeles del sistema al llegar su hora.
     clears: Vec<(Zeroizing<String>, Instant)>,
 }
@@ -34,7 +36,7 @@ pub fn lock(s: &Shared) -> MutexGuard<'_, Core> {
 
 impl Core {
     pub fn new(config: Config) -> Self {
-        Core { vault: None, config, dirty: false, error: None, last_use: Instant::now(), clears: vec![] }
+        Core { vault: None, config, dirty: false, error: None, last_use: Instant::now(), paused: false, clears: vec![] }
     }
 
     fn ttl(&self) -> Duration {
@@ -49,7 +51,7 @@ impl Core {
 
     /// Guarda un texto recién copiado en otra aplicación.
     pub fn capture(&mut self, text: &str, now: Instant) {
-        if self.vault.is_none() || text.trim().is_empty() || text.len() > MAX_TEXT {
+        if self.paused || self.vault.is_none() || text.trim().is_empty() || text.len() > MAX_TEXT {
             return;
         }
         let ttl = self.ttl();
@@ -129,13 +131,18 @@ impl Core {
     }
 
     pub fn set_var(&mut self, name: &str, value: String) {
-        if let Some(v) = &mut self.vault {
-            let active = v.data.active;
-            if let Some(p) = v.data.projects.get_mut(active) {
-                p.vars.insert(name.into(), value);
-                self.dirty = true;
-            }
+        if let Some(p) = self.project_mut() {
+            p.vars.insert(name.into(), value);
+            self.dirty = true;
         }
+    }
+
+    pub fn project(&self) -> Option<&Project> {
+        self.vault.as_ref().and_then(|v| v.data.projects.get(v.data.active))
+    }
+
+    pub fn project_mut(&mut self) -> Option<&mut Project> {
+        self.vault.as_mut().and_then(|v| v.data.projects.get_mut(v.data.active))
     }
 
     /// Quita las entradas caducadas del historial.
@@ -152,7 +159,7 @@ impl Core {
     }
 
     pub fn vars(&self) -> BTreeMap<String, String> {
-        self.vault.as_ref().and_then(|v| v.data.projects.get(v.data.active)).map(|p| p.vars.clone()).unwrap_or_default()
+        self.project().map(|p| p.vars.clone()).unwrap_or_default()
     }
 
     pub fn ensure_project(&mut self) {
@@ -190,7 +197,7 @@ impl Core {
 
 pub fn new_project(name: &str) -> Project {
     let vars = ["ip", "dominio", "url", "puerto", "lhost", "lport", "usuario", "clave", "wordlist"];
-    Project { name: name.into(), vars: vars.iter().map(|v| (v.to_string(), String::new())).collect() }
+    Project { name: name.into(), vars: vars.iter().map(|v| (v.to_string(), String::new())).collect(), targets: vec![] }
 }
 
 /// Bucle del portapapeles. Es el único hilo que lo toca.
@@ -359,6 +366,10 @@ mod tests {
             c.capture(t, now);
         }
         assert_eq!(texts(&c), ["f", "e", "d", "b"], "lo fijado sobrevive al límite");
+        c.paused = true;
+        c.capture("en pausa", now);
+        assert_eq!(texts(&c)[0], "f");
+        c.paused = false;
         c.vault = None;
         c.capture("bloqueada", now);
         assert!(c.vault.is_none());
